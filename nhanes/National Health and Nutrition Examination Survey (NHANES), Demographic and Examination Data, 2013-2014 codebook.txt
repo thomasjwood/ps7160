@@ -1,0 +1,2268 @@
+Data File: NHANES 2013-2014 Demographic and Examination Data (CDC components: DEMO_H, BPX_H, BMX_H, DXXFEM_H, OHXDEN_H, OHXREF_H) (Full Data Codebook)
+
+1) SEQN
+[Demographics: Demographic Variables and Sample Weights (DEMO_H)] Respondent sequence number
+RANGE: 73557 to 83731
+	N	Mean	Std. Deviation
+Total	10175	78644	2937.414
+
+
+2) SDDSRVYR
+Data release cycle
+RANGE: 8 to 8
+	N	Mean	Std. Deviation
+Total	10175	8	0
+8) NHANES 2013-2014 public release	10175	100.0
+
+
+3) RIDSTATR
+Interview/Examination status
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10175	1.964	0.185
+1) Interviewed only	362	3.6
+2) Both interviewed and MEC examined	9813	96.4
+
+
+4) RIAGENDR
+Gender
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10175	1.508	0.5
+1) Male	5003	49.2
+2) Female	5172	50.8
+
+
+5) RIDAGEYR
+Age in years at screening
+RANGE: 0 to 80
+	N	Mean	Std. Deviation
+Total	10175	31.484	24.422
+80) 80 years of age and over	352	3.5
+
+
+6) RIDAGEMN
+Age in months at screening - 0 to 24 mos
+RANGE: 0 to 24
+	N	Mean	Std. Deviation
+Total	673	10.342	6.885
+Missing	9502
+
+
+7) RIDRETH1
+Race/Hispanic origin
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	10175	3.092	1.263
+1) Mexican American	1730	17.0
+2) Other Hispanic	960	9.4
+3) Non-Hispanic White	3674	36.1
+4) Non-Hispanic Black	2267	22.3
+5) Other Race - Including Multi-Racial	1544	15.2
+
+
+8) RIDRETH3
+Race/Hispanic origin w/ NH Asian
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	10175	3.29	1.613
+1) Mexican American	1730	17.0
+2) Other Hispanic	960	9.4
+3) Non-Hispanic White	3674	36.1
+4) Non-Hispanic Black	2267	22.3
+6) Non-Hispanic Asian	1074	10.6
+7) Other Race - Including Multi-Racial	470	4.6
+
+
+9) RIDEXMON
+Six month time period
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9813	1.509	0.5
+1) November 1 through April 30	4823	49.1
+2) May 1 through October 31	4990	50.9
+Missing	362
+
+
+10) RIDEXAGM
+Age in months at exam - 0 to 19 years
+RANGE: 0 to 239
+	N	Mean	Std. Deviation
+Total	4213	107.479	69.775
+Missing	5962
+
+
+11) DMQMILIZ
+Served active duty in US Armed Forces
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	6261	1.914	0.289
+1) Yes	543	8.7
+2) No	5717	91.3
+7) Refused	1	0.0
+Missing	3914
+
+
+12) DMQADFC
+Served in a foreign country
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	543	1.494	0.595
+1) Yes	282	51.9
+2) No	260	47.9
+9) Don't Know	1	0.2
+Missing	9632
+
+
+13) DMDBORN4
+Country of birth
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	10175	1.227	1.831
+1) Born in 50 US states or Washington, DC	8262	81.2
+2) Others	1908	18.8
+77) Refused	4	0.0
+99) Don't Know	1	0.0
+
+
+14) DMDCITZN
+Citizenship status
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10171	1.098	0.341
+1) Citizen by birth or naturalization	9220	90.6
+2) Not a citizen of the US	944	9.3
+7) Refused	4	0.0
+9) Don't Know	3	0.0
+Missing	4
+
+
+15) DMDYRSUS
+Length of time in US
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1908	8.838	17.594
+1) Less than 1 year	70	3.7
+2) 1 year or more, but less than 5 years	170	8.9
+3) 5 year or more, but less than 10 years	234	12.3
+4) 10 year or more, but less than 15 years	298	15.6
+5) 15 year or more, but less than 20 years	210	11.0
+6) 20 year or more, but less than 30 years	342	17.9
+7) 30 year or more, but less than 40 years	246	12.9
+8) 40 year or more, but less than 50 years	146	7.7
+9) 50 years or more	106	5.6
+77) Refused	41	2.1
+99) Don't Know	45	2.4
+Missing	8267
+
+
+16) DMDEDUC3
+Education level - Children/Youth 6-19
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	2803	6.162	5.862
+0) Never attended / kindergarten only	277	9.9
+1) 1st grade	237	8.5
+2) 2nd grade	231	8.2
+3) 3rd grade	215	7.7
+4) 4th grade	234	8.3
+5) 5th grade	212	7.6
+6) 6th grade	178	6.4
+7) 7th grade	203	7.2
+8) 8th grade	189	6.7
+9) 9th grade	194	6.9
+10) 10th grade	162	5.8
+11) 11th grade	186	6.6
+12) 12th grade, no diploma	45	1.6
+13) High school graduate	137	4.9
+14) GED or equivalent	9	0.3
+15) More than high school	81	2.9
+55) Less than 5th grade	3	0.1
+66) Less than 9th grade	9	0.3
+99) Don't Know	1	0.0
+Missing	7372
+
+
+17) DMDEDUC2
+Education level - Adults 20+
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5769	3.519	1.236
+1) Less than 9th grade	455	7.9
+2) 9-11th grade (Includes 12th grade with no diploma)	791	13.7
+3) High school graduate/GED or equivalent	1303	22.6
+4) Some college or AA degree	1770	30.7
+5) College graduate or above	1443	25.0
+7) Refused	2	0.0
+9) Don't Know	5	0.1
+Missing	4406
+
+
+18) DMDMARTL
+Marital status
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	5769	2.572	2.626
+1) Married	2965	51.4
+2) Widowed	436	7.6
+3) Divorced	659	11.4
+4) Separated	177	3.1
+5) Never married	1112	19.3
+6) Living with partner	417	7.2
+77) Refused	2	0.0
+99) Don't Know	1	0.0
+Missing	4406
+
+
+19) RIDEXPRG
+Pregnancy status at exam
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1309	2.022	0.348
+1) Yes, positive lab pregnancy test or self-reported pregnant at exam	65	5.0
+2) The participant was not pregnant at exam	1150	87.9
+3) Cannot ascertain if the participant is pregnant at exam	94	7.2
+Missing	8866
+
+
+20) SIALANG
+Language of SP Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10175	1.106	0.307
+1) English	9100	89.4
+2) Spanish	1075	10.6
+
+
+21) SIAPROXY
+Proxy used in SP Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10174	1.631	0.483
+1) Yes	3757	36.9
+2) No	6417	63.1
+Missing	1
+
+
+22) SIAINTRP
+Interpreter used in SP Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10175	1.966	0.18
+1) Yes	342	3.4
+2) No	9833	96.6
+
+
+23) FIALANG
+Language of Family Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10054	1.063	0.244
+1) English	9417	93.7
+2) Spanish	637	6.3
+Missing	121
+
+
+24) FIAPROXY
+Proxy used in Family Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10054	1.999	0.036
+1) Yes	13	0.1
+2) No	10041	99.9
+Missing	121
+
+
+25) FIAINTRP
+Interpreter used in Family Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10054	1.969	0.173
+1) Yes	311	3.1
+2) No	9743	96.9
+Missing	121
+
+
+26) MIALANG
+Language of MEC Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7311	1.056	0.229
+1) English	6904	94.4
+2) Spanish	407	5.6
+Missing	2864
+
+
+27) MIAPROXY
+Proxy used in MEC Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7312	1.993	0.081
+1) Yes	48	0.7
+2) No	7264	99.3
+Missing	2863
+
+
+28) MIAINTRP
+Interpreter used in MEC Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7313	1.966	0.181
+1) Yes	247	3.4
+2) No	7066	96.6
+Missing	2862
+
+
+29) AIALANGA
+Language of ACASI Interview
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	6317	1.099	0.336
+1) English	5762	91.2
+2) Spanish	482	7.6
+3) Asian languages	73	1.2
+Missing	3858
+
+
+30) DMDHHSIZ
+Total number of people in the Household
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	10175	3.875	1.722
+1) 1	817	8.0
+2) 2	1787	17.6
+3) 3	1779	17.5
+4) 4	2100	20.6
+5) 5	1781	17.5
+6) 6	985	9.7
+7) 7 or more people in the Household	926	9.1
+
+
+31) DMDFMSIZ
+Total number of people in the Family
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	10175	3.73	1.775
+1) 1	1297	12.7
+2) 2	1610	15.8
+3) 3	1737	17.1
+4) 4	2027	19.9
+5) 5	1723	16.9
+6) 6	961	9.4
+7) 7 or more people in the Family	820	8.1
+
+
+32) DMDHHSZA
+# of children 5 years or younger in HH
+RANGE: 0 to 3
+	N	Mean	Std. Deviation
+Total	10175	0.543	0.815
+0) 0	6417	63.1
+1) 1	2341	23.0
+2) 2	1068	10.5
+3) 3 or more	349	3.4
+
+
+33) DMDHHSZB
+# of children 6-17 years old in HH
+RANGE: 0 to 4
+	N	Mean	Std. Deviation
+Total	10175	1.008	1.193
+0) 0	4907	48.2
+1) 1	2099	20.6
+2) 2	1814	17.8
+3) 3	887	8.7
+4) 4 or more	468	4.6
+
+
+34) DMDHHSZE
+# of adults 60 years or older in HH
+RANGE: 0 to 3
+	N	Mean	Std. Deviation
+Total	10175	0.397	0.705
+0) 0	7384	72.6
+1) 1	1612	15.8
+2) 2	1114	10.9
+3) 3 or more	65	0.6
+
+
+35) DMDHRGND
+HH ref person's gender
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10175	1.5	0.5
+1) Male	5088	50.0
+2) Female	5087	50.0
+
+
+36) DMDHRAGE
+HH ref person's age in years
+RANGE: 18 to 80
+	N	Mean	Std. Deviation
+Total	10175	45.958	15.636
+80) 80 years of age and over	360	3.5
+
+
+37) DMDHRBR4
+HH ref person's country of birth
+RANGE: 1 to 77
+	N	Mean	Std. Deviation
+Total	9878	1.393	2.677
+1) Born in 50 US states or Washington, DC	6894	69.8
+2) Others	2972	30.1
+77) Refused	12	0.1
+Missing	297
+
+
+38) DMDHREDU
+HH ref person's education level
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9881	3.502	1.251
+1) Less Than 9th Grade	785	7.9
+2) 9-11th Grade (Includes 12th grade with no diploma)	1405	14.2
+3) High School Grad/GED or Equivalent	2282	23.1
+4) Some College or AA degree	2969	30.0
+5) College Graduate or above	2413	24.4
+7) Refused	9	0.1
+9) Don't Know	18	0.2
+Missing	294
+
+
+39) DMDHRMAR
+HH ref person's marital status
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	10052	2.735	5.923
+1) Married	5843	58.1
+2) Widowed	532	5.3
+3) Divorced	1087	10.8
+4) Separated	396	3.9
+5) Never married	1340	13.3
+6) Living with partner	801	8.0
+77) Refused	46	0.5
+99) Don't Know	7	0.1
+Missing	123
+
+
+40) DMDHSEDU
+HH ref person's spouse's education level
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5342	3.613	1.322
+1) Less Than 9th Grade	496	9.3
+2) 9-11th Grade (Includes 12th grade with no diploma)	632	11.8
+3) High School Grad/GED or Equivalent	1063	19.9
+4) Some College or AA degree	1470	27.5
+5) College Graduate or above	1664	31.1
+7) Refused	1	0.0
+9) Don't Know	16	0.3
+Missing	4833
+
+
+41) WTINT2YR
+Full sample 2 year interview weight
+RANGE: 3697.772 to 167884.5
+	N	Mean	Std. Deviation
+Total	10175	30585.18	26948.43
+
+
+42) WTMEC2YR
+Full sample 2 year MEC exam weight
+RANGE: 0 to 171395.3
+	N	Mean	Std. Deviation
+Total	10175	30585.18	27941
+0) Not MEC Examined	362	3.6
+
+
+43) SDMVPSU
+Masked variance pseudo-PSU
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10175	1.484	0.5
+
+
+44) SDMVSTRA
+Masked variance pseudo-stratum
+RANGE: 104 to 118
+	N	Mean	Std. Deviation
+Total	10175	110.927	4.26
+
+
+45) INDHHIN2
+Annual household income
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	10042	10.885	13.879
+1) $ 0 to $ 4,999	273	2.7
+2) $ 5,000 to $ 9,999	407	4.1
+3) $10,000 to $14,999	639	6.4
+4) $15,000 to $19,999	658	6.6
+5) $20,000 to $24,999	880	8.8
+6) $25,000 to $34,999	1185	11.8
+7) $35,000 to $44,999	913	9.1
+8) $45,000 to $54,999	764	7.6
+9) $55,000 to $64,999	521	5.2
+10) $65,000 to $74,999	378	3.8
+12) $20,000 and Over	323	3.2
+13) Under $20,000	133	1.3
+14) $75,000 to $99,999	860	8.6
+15) $100,000 and Over	1781	17.7
+77) Refused	252	2.5
+99) Don't know	75	0.7
+Missing	133
+
+
+46) INDFMIN2
+Annual family income
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	10052	10.506	13.643
+1) $ 0 to $ 4,999	375	3.7
+2) $ 5,000 to $ 9,999	467	4.6
+3) $10,000 to $14,999	691	6.9
+4) $15,000 to $19,999	706	7.0
+5) $20,000 to $24,999	897	8.9
+6) $25,000 to $34,999	1182	11.8
+7) $35,000 to $44,999	913	9.1
+8) $45,000 to $54,999	740	7.4
+9) $55,000 to $64,999	502	5.0
+10) $65,000 to $74,999	381	3.8
+12) $20,000 and Over	219	2.2
+13) Under $20,000	129	1.3
+14) $75,000 to $99,999	835	8.3
+15) $100,000 and Over	1701	16.9
+77) Refused	246	2.4
+99) Don't know	68	0.7
+Missing	123
+
+
+47) INDFMPIR
+Ratio of family income to poverty
+RANGE: 0 to 5
+	N	Mean	Std. Deviation
+Total	9390	2.252	1.635
+5) Value greater than or equal to 5.00	1416	15.1
+Missing	785
+
+
+48) PEASCST1
+[Examination: Blood Pressure (BPX_H)] Blood Pressure Status
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	9813	1.065	0.354
+1) Complete	9493	96.7
+2) Partial	3	0.0
+3) Not done	317	3.2
+Missing	362
+
+
+49) PEASCTM1
+Blood Pressure Time in Seconds
+RANGE: 7 to 2868
+	N	Mean	Std. Deviation
+Total	9508	660.584	275.432
+Missing	667
+
+
+50) PEASCCT1
+Blood Pressure Comment
+RANGE: 1 to 122
+	N	Mean	Std. Deviation
+Total	320	57.828	30.788
+1) Safety exclusion	4	1.2
+2) SP refusal	16	5.0
+3) No time	7	2.2
+4) Physical limitation	14	4.4
+5) Communication problem	1	0.3
+6) Equipment failure	1	0.3
+7) SP ill/emergency	12	3.8
+56) Came late/left early	184	57.5
+72) Error (technician/software/supply)	3	0.9
+84) SP with child	4	1.2
+99) Other, specify	69	21.6
+122) Language barrier	5	1.6
+Missing	9855
+
+
+51) BPXCHR
+60 sec HR (30 sec HR * 2)
+RANGE: 60 to 178
+	N	Mean	Std. Deviation
+Total	1961	105.535	21.516
+Missing	8214
+
+
+52) BPAARM
+Arm selected
+RANGE: 1 to 8
+	N	Mean	Std. Deviation
+Total	7535	1.008	0.117
+1) Right	7480	99.3
+2) Left	54	0.7
+8) Could not obtain	1	0.0
+Missing	2640
+
+
+53) BPACSZ
+Coded cuff size
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	7542	3.675	0.786
+1) Infant (6X12)	2	0.0
+2) Child (9X17)	450	6.0
+3) Adult (12X22)	2590	34.3
+4) Large (15X32)	3452	45.8
+5) Thigh (18X35)	1048	13.9
+Missing	2633
+
+
+54) BPXPLS
+60 sec. pulse (30 sec. pulse * 2)
+RANGE: 40 to 180
+	N	Mean	Std. Deviation
+Total	7549	74.416	12.368
+Missing	2626
+
+
+55) BPXPULS
+Pulse regular or irregular?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9511	1.014	0.116
+1) Regular	9381	98.6
+2) Irregular	130	1.4
+Missing	664
+
+
+56) BPXPTY
+Pulse type
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7564	1.004	0.066
+1) Radial	7531	99.6
+2) Brachial	33	0.4
+Missing	2611
+
+
+57) BPXML1
+MIL: maximum inflation levels (mm Hg)
+RANGE: 100 to 888
+	N	Mean	Std. Deviation
+Total	7553	144.674	36.584
+888) Could not obtain	14	0.2
+Missing	2622
+
+
+58) BPXSY1
+Systolic: Blood pres (1st rdg) mm Hg
+RANGE: 66 to 228
+	N	Mean	Std. Deviation
+Total	7172	118.124	18.078
+Missing	3003
+
+
+59) BPXDI1
+Diastolic: Blood pres (1st rdg) mm Hg
+RANGE: 0 to 122
+	N	Mean	Std. Deviation
+Total	7172	65.77	14.96
+Missing	3003
+
+
+60) BPAEN1
+Enhancement used first reading
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7539	1.989	0.106
+1) Yes	85	1.1
+2) No	7454	98.9
+Missing	2636
+
+
+61) BPXSY2
+Systolic: Blood pres (2nd rdg) mm Hg
+RANGE: 66 to 230
+	N	Mean	Std. Deviation
+Total	7409	118.231	18.181
+Missing	2766
+
+
+62) BPXDI2
+Diastolic: Blood pres (2nd rdg) mm Hg
+RANGE: 0 to 116
+	N	Mean	Std. Deviation
+Total	7409	65.238	15.7
+Missing	2766
+
+
+63) BPAEN2
+Enhancement used second reading
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7537	1.954	0.21
+1) Yes	347	4.6
+2) No	7190	95.4
+Missing	2638
+
+
+64) BPXSY3
+Systolic: Blood pres (3rd rdg) mm Hg
+RANGE: 62 to 228
+	N	Mean	Std. Deviation
+Total	7408	117.999	18.08
+Missing	2767
+
+
+65) BPXDI3
+Diastolic: Blood pres (3rd rdg) mm Hg
+RANGE: 0 to 118
+	N	Mean	Std. Deviation
+Total	7408	65.036	16.233
+Missing	2767
+
+
+66) BPAEN3
+Enhancement used third reading
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7537	1.963	0.188
+1) Yes	276	3.7
+2) No	7261	96.3
+Missing	2638
+
+
+67) BPXSY4
+Systolic: Blood pres (4th rdg) mm Hg
+RANGE: 80 to 212
+	N	Mean	Std. Deviation
+Total	515	125.666	22.608
+Missing	9660
+
+
+68) BPXDI4
+Diastolic: Blood pres (4th rdg) mm Hg
+RANGE: 0 to 128
+	N	Mean	Std. Deviation
+Total	515	69.014	15.806
+Missing	9660
+
+
+69) BPAEN4
+Enhancement used fourth reading
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	562	1.879	0.326
+1) Yes	68	12.1
+2) No	494	87.9
+Missing	9613
+
+
+70) BMDSTATS
+[Examination: Body Measures (BMX_H)] Body Measures Component Status Code
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	9813	1.14	0.499
+1) Complete data for age group	9003	91.7
+2) Partial: Only height and weight obtained	317	3.2
+3) Other partial exam	423	4.3
+4) No body measures exam data	70	0.7
+Missing	362
+
+
+71) BMXWT
+Weight (kg)
+RANGE: 3.1 to 222.6
+	N	Mean	Std. Deviation
+Total	9723	62.599	32.332
+Missing	452
+
+
+72) BMIWT
+Weight Comment
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	384	2.966	0.481
+1) Could not obtain	17	4.4
+3) Clothing	346	90.1
+4) Medical appliance	21	5.5
+Missing	9791
+
+
+73) BMXRECUM
+Recumbent Length (cm)
+RANGE: 48.6 to 115.1
+	N	Mean	Std. Deviation
+Total	1065	81.631	14.219
+Missing	9110
+
+
+74) BMIRECUM
+Recumbent Length Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	31	1	0
+1) Could not obtain	31	100.0
+Missing	10144
+
+
+75) BMXHEAD
+Head Circumference (cm)
+RANGE: 33.8 to 46.8
+	N	Mean	Std. Deviation
+Total	229	41.567	2.526
+Missing	9946
+
+
+76) BMIHEAD
+Head Circumference Comment
+RANGE: (no data)
+	N	Mean	Std. Deviation
+Total	0		
+Missing	10175
+
+
+77) BMXHT
+Standing Height (cm)
+RANGE: 79.7 to 202.6
+	N	Mean	Std. Deviation
+Total	9067	155.884	23.176
+Missing	1108
+
+
+78) BMIHT
+Standing Height Comment
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	221	2.647	0.764
+1) Could not obtain	39	17.6
+3) Not straight	182	82.4
+Missing	9954
+
+
+79) BMXBMI
+Body Mass Index (kg/m**2)
+RANGE: 12.1 to 82.9
+	N	Mean	Std. Deviation
+Total	9055	25.678	7.955
+Missing	1120
+
+
+80) BMDBMIC
+BMI Category - Children/Youth
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	3523	2.489	0.826
+1) Underweight	132	3.7
+2) Normal weight	2167	61.5
+3) Overweight	595	16.9
+4) Obese	629	17.9
+Missing	6652
+
+
+81) BMXLEG
+Upper Leg Length (cm)
+RANGE: 24.4 to 51.9
+	N	Mean	Std. Deviation
+Total	7402	38.578	4.048
+Missing	2773
+
+
+82) BMILEG
+Upper Leg Length Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	350	1	0
+1) Could not obtain	350	100.0
+Missing	9825
+
+
+83) BMXARML
+Upper Arm Length (cm)
+RANGE: 9.9 to 47.9
+	N	Mean	Std. Deviation
+Total	9301	33.141	7.409
+Missing	874
+
+
+84) BMIARML
+Upper Arm Length Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	368	1	0
+1) Could not obtain	368	100.0
+Missing	9807
+
+
+85) BMXARMC
+Arm Circumference (cm)
+RANGE: 10.4 to 59.4
+	N	Mean	Std. Deviation
+Total	9301	28.486	7.962
+Missing	874
+
+
+86) BMIARMC
+Arm Circumference Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	372	1	0
+1) Could not obtain	372	100.0
+Missing	9803
+
+
+87) BMXWAIST
+Waist Circumference (cm)
+RANGE: 40.2 to 177.9
+	N	Mean	Std. Deviation
+Total	8661	87.272	22.543
+Missing	1514
+
+
+88) BMIWAIST
+Waist Circumference Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	439	1	0
+1) Could not obtain	439	100.0
+Missing	9736
+
+
+89) BMXSAD1
+Sagittal Abdominal Diameter 1st (cm)
+RANGE: 10 to 40.2
+	N	Mean	Std. Deviation
+Total	7218	21.108	4.965
+Missing	2957
+
+
+90) BMXSAD2
+Sagittal Abdominal Diameter 2nd (cm)
+RANGE: 10.2 to 40.2
+	N	Mean	Std. Deviation
+Total	7218	21.09	4.972
+Missing	2957
+
+
+91) BMXSAD3
+Sagittal Abdominal Diameter 3rd (cm)
+RANGE: 10.9 to 35.6
+	N	Mean	Std. Deviation
+Total	358	22.228	5.053
+Missing	9817
+
+
+92) BMXSAD4
+Sagittal Abdominal Diameter 4th (cm)
+RANGE: 11 to 35.6
+	N	Mean	Std. Deviation
+Total	358	22.204	5.057
+Missing	9817
+
+
+93) BMDAVSAD
+Average Sagittal Abdominal Diameter (cm)
+RANGE: 10.1 to 40.1
+	N	Mean	Std. Deviation
+Total	7218	21.114	4.964
+Missing	2957
+
+
+94) BMDSADCM
+Sagittal Abdominal Diameter Comment
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	484	1.176	0.669
+1) Could not obtain	444	91.7
+2) SP unable to comply with exam instruction	19	3.9
+3) SP discomfort	1	0.2
+4) Use of positioning cushion	16	3.3
+5) Other	4	0.8
+Missing	9691
+
+
+95) DXAFMRST
+[Examination: Dual-Energy X-ray Absorptiometry - Femur (DXXFEM_H)] Femur scan status
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	3708	1.482	1.245
+1) Femur scan completed, all data are valid	3127	84.3
+2) Femur scan completed, but all data are invalid	176	4.7
+3) Femur not scanned, pregnant	3	0.1
+4) Femur not scanned, weight > 450 lbs	1	0.0
+5) Femur not scanned, other reason	401	10.8
+Missing	6467
+
+
+96) DXXFMBCC
+Total femur BMD invalidity code
+RANGE: 0 to 6
+	N	Mean	Std. Deviation
+Total	3303	0.313	1.328
+0) Valid data	3127	94.7
+4) Body parts out of scan region	3	0.1
+6) Other (includes panniculus, participant motion, unknown artifact)	169	5.1
+Missing	6872
+
+
+97) DXXOFBMD
+Total femur BMD
+RANGE: 0.362 to 1.563
+	N	Mean	Std. Deviation
+Total	3127	0.947	0.156
+Missing	7048
+
+
+98) DXXOFBMC
+Total femur BMC
+RANGE: 12.7 to 79.51
+	N	Mean	Std. Deviation
+Total	3127	35.717	9.597
+Missing	7048
+
+
+99) DXXOFA
+Total femur area
+RANGE: 23.88 to 83.09
+	N	Mean	Std. Deviation
+Total	3127	37.389	6.24
+Missing	7048
+
+
+100) DXXNKBMD
+Femoral neck BMD
+RANGE: 0.386 to 1.361
+	N	Mean	Std. Deviation
+Total	3127	0.781	0.147
+Missing	7048
+
+
+101) DXXNKBMC
+Femoral neck BMC
+RANGE: 1.72 to 8.11
+	N	Mean	Std. Deviation
+Total	3127	4.095	0.935
+Missing	7048
+
+
+102) DXXNKA
+Femoral neck area
+RANGE: 3.08 to 7.1
+	N	Mean	Std. Deviation
+Total	3127	5.23	0.578
+Missing	7048
+
+
+103) DXXTRBMD
+Trochanter BMD
+RANGE: 0.291 to 1.216
+	N	Mean	Std. Deviation
+Total	3127	0.714	0.128
+Missing	7048
+
+
+104) DXXTRBMC
+Trochanter BMC
+RANGE: 3.3 to 20.45
+	N	Mean	Std. Deviation
+Total	3127	8.634	2.463
+Missing	7048
+
+
+105) DXXTRA
+Trochanter area
+RANGE: 6.77 to 22.47
+	N	Mean	Std. Deviation
+Total	3127	12.014	2.224
+Missing	7048
+
+
+106) DXXINBMD
+Intertrochanter BMD
+RANGE: 0.389 to 1.802
+	N	Mean	Std. Deviation
+Total	3127	1.132	0.185
+Missing	7048
+
+
+107) DXXINBMC
+Intertrochanter BMC
+RANGE: 7.08 to 65.7
+	N	Mean	Std. Deviation
+Total	3127	22.988	6.618
+Missing	7048
+
+
+108) DXXINA
+Intertrochanter area
+RANGE: 11.82 to 61.47
+	N	Mean	Std. Deviation
+Total	3127	20.146	4.022
+Missing	7048
+
+
+109) DXXWDBMD
+Wards triangle BMD
+RANGE: 0.162 to 1.402
+	N	Mean	Std. Deviation
+Total	3127	0.609	0.177
+Missing	7048
+
+
+110) DXXWDBMC
+Wards triangle BMC
+RANGE: 0.18 to 1.81
+	N	Mean	Std. Deviation
+Total	3127	0.722	0.232
+Missing	7048
+
+
+111) DXXWDA
+Wards triangle area
+RANGE: 0.82 to 1.31
+	N	Mean	Std. Deviation
+Total	3127	1.179	0.087
+Missing	7048
+
+
+112) DXAFMRK
+Calculated K for femur
+RANGE: 1.121 to 1.174
+	N	Mean	Std. Deviation
+Total	3127	1.145	0.009
+Missing	7048
+
+
+113) DXAFMRD0
+Calculated DO for femur
+RANGE: 36.571 to 54.264
+	N	Mean	Std. Deviation
+Total	3127	46.298	2.38
+Missing	7048
+
+
+114) OHDEXSTS
+[Examination: Oral Health - Dentition (OHXDEN_H)] Overall Oral Health Exam Status
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	9422	1.132	0.46
+1) Complete	8633	91.6
+2) Partial	333	3.5
+3) Not Done	456	4.8
+Missing	753
+
+
+115) OHDDESTS
+Dentition Status Code
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	9422	1.097	0.429
+1) Complete	8964	95.1
+2) Partial	2	0.0
+3) Not Done	456	4.8
+Missing	753
+
+
+116) OHXIMP
+Dental Implant: yes / no?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	4319	1.967	0.178
+1) Yes	142	3.3
+2) No	4177	96.7
+Missing	5856
+
+
+117) OHX01TC
+Tooth Count:  #1
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	3.707	0.719
+2) Permanent tooth present	1339	14.9
+4) Tooth not present	7578	84.5
+5) Permanent dental root fragment present	51	0.6
+Missing	1207
+
+
+118) OHX02TC
+Tooth Count:  #2
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.885	1.007
+2) Permanent tooth present	5037	56.2
+3) Dental implant	6	0.1
+4) Tooth not present	3844	42.9
+5) Permanent dental root fragment present	81	0.9
+Missing	1207
+
+
+119) OHX03TC
+Tooth Count:  #3
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.624	0.947
+2) Permanent tooth present	6221	69.4
+3) Dental implant	16	0.2
+4) Tooth not present	2612	29.1
+5) Permanent dental root fragment present	119	1.3
+Missing	1207
+
+
+120) OHX04TC
+Tooth Count:  #4
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.168	0.983
+1) Primary tooth (deciduous) present	1878	20.9
+2) Permanent tooth present	5439	60.6
+3) Dental implant	14	0.2
+4) Tooth not present	1542	17.2
+5) Permanent dental root fragment present	95	1.1
+Missing	1207
+
+
+121) OHX05TC
+Tooth Count:  #5
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.171	0.987
+1) Primary tooth (deciduous) present	1875	20.9
+2) Permanent tooth present	5436	60.6
+3) Dental implant	11	0.1
+4) Tooth not present	1542	17.2
+5) Permanent dental root fragment present	104	1.2
+Missing	1207
+
+
+122) OHX06TC
+Tooth Count:  #6
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.02	0.851
+1) Primary tooth (deciduous) present	1982	22.1
+2) Permanent tooth present	5934	66.2
+3) Dental implant	6	0.1
+4) Tooth not present	980	10.9
+5) Permanent dental root fragment present	66	0.7
+Missing	1207
+
+
+123) OHX07TC
+Tooth Count:  #7
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.101	0.834
+1) Primary tooth (deciduous) present	1438	16.0
+2) Permanent tooth present	6391	71.3
+3) Dental implant	13	0.1
+4) Tooth not present	1051	11.7
+5) Permanent dental root fragment present	75	0.8
+Missing	1207
+
+
+124) OHX08TC
+Tooth Count:  #8
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.103	0.795
+1) Primary tooth (deciduous) present	1253	14.0
+2) Permanent tooth present	6648	74.1
+3) Dental implant	9	0.1
+4) Tooth not present	1004	11.2
+5) Permanent dental root fragment present	54	0.6
+Missing	1207
+
+
+125) OHX09TC
+Tooth Count:  #9
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.104	0.794
+1) Primary tooth (deciduous) present	1238	13.8
+2) Permanent tooth present	6666	74.3
+3) Dental implant	15	0.2
+4) Tooth not present	990	11.0
+5) Permanent dental root fragment present	59	0.7
+Missing	1207
+
+
+126) OHX10TC
+Tooth Count:  #10
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.1	0.831
+1) Primary tooth (deciduous) present	1426	15.9
+2) Permanent tooth present	6415	71.5
+3) Dental implant	6	0.1
+4) Tooth not present	1048	11.7
+5) Permanent dental root fragment present	73	0.8
+Missing	1207
+
+
+127) OHX11TC
+Tooth Count:  #11
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.017	0.851
+1) Primary tooth (deciduous) present	1991	22.2
+2) Permanent tooth present	5942	66.3
+3) Dental implant	10	0.1
+4) Tooth not present	946	10.5
+5) Permanent dental root fragment present	79	0.9
+Missing	1207
+
+
+128) OHX12TC
+Tooth Count:  #12
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.172	0.992
+1) Primary tooth (deciduous) present	1885	21.0
+2) Permanent tooth present	5422	60.5
+3) Dental implant	11	0.1
+4) Tooth not present	1531	17.1
+5) Permanent dental root fragment present	119	1.3
+Missing	1207
+
+
+129) OHX13TC
+Tooth Count:  #13
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.175	0.995
+1) Primary tooth (deciduous) present	1889	21.1
+2) Permanent tooth present	5406	60.3
+3) Dental implant	14	0.2
+4) Tooth not present	1536	17.1
+5) Permanent dental root fragment present	123	1.4
+Missing	1207
+
+
+130) OHX14TC
+Tooth Count:  #14
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.62	0.945
+2) Permanent tooth present	6235	69.5
+3) Dental implant	16	0.2
+4) Tooth not present	2603	29.0
+5) Permanent dental root fragment present	114	1.3
+Missing	1207
+
+
+131) OHX15TC
+Tooth Count:  #15
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.89	1.01
+2) Permanent tooth present	5025	56.0
+3) Dental implant	3	0.0
+4) Tooth not present	3844	42.9
+5) Permanent dental root fragment present	96	1.1
+Missing	1207
+
+
+132) OHX16TC
+Tooth Count:  #16
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	3.711	0.715
+2) Permanent tooth present	1321	14.7
+4) Tooth not present	7596	84.7
+5) Permanent dental root fragment present	51	0.6
+Missing	1207
+
+
+133) OHX17TC
+Tooth Count:  #17
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	3.669	0.758
+2) Permanent tooth present	1516	16.9
+4) Tooth not present	7387	82.4
+5) Permanent dental root fragment present	65	0.7
+Missing	1207
+
+
+134) OHX18TC
+Tooth Count:  #18
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.907	1.011
+2) Permanent tooth present	4943	55.1
+3) Dental implant	10	0.1
+4) Tooth not present	3919	43.7
+5) Permanent dental root fragment present	96	1.1
+Missing	1207
+
+
+135) OHX19TC
+Tooth Count:  #19
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.688	0.97
+2) Permanent tooth present	5927	66.1
+3) Dental implant	32	0.4
+4) Tooth not present	2886	32.2
+5) Permanent dental root fragment present	123	1.4
+Missing	1207
+
+
+136) OHX20TC
+Tooth Count:  #20
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.102	0.926
+1) Primary tooth (deciduous) present	1894	21.1
+2) Permanent tooth present	5710	63.7
+3) Dental implant	8	0.1
+4) Tooth not present	1265	14.1
+5) Permanent dental root fragment present	91	1.0
+Missing	1207
+
+
+137) OHX21TC
+Tooth Count:  #21
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.047	0.857
+1) Primary tooth (deciduous) present	1867	20.8
+2) Permanent tooth present	5984	66.7
+3) Dental implant	6	0.1
+4) Tooth not present	1052	11.7
+5) Permanent dental root fragment present	59	0.7
+Missing	1207
+
+
+138) OHX22TC
+Tooth Count:  #22
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	1.955	0.724
+1) Primary tooth (deciduous) present	1813	20.2
+2) Permanent tooth present	6464	72.1
+3) Dental implant	8	0.1
+4) Tooth not present	650	7.2
+5) Permanent dental root fragment present	33	0.4
+Missing	1207
+
+
+139) OHX23TC
+Tooth Count:  #23
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.008	0.673
+1) Primary tooth (deciduous) present	1286	14.3
+2) Permanent tooth present	7012	78.2
+3) Dental implant	5	0.1
+4) Tooth not present	644	7.2
+5) Permanent dental root fragment present	21	0.2
+Missing	1207
+
+
+140) OHX24TC
+Tooth Count:  #24
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.028	0.653
+1) Primary tooth (deciduous) present	1097	12.2
+2) Permanent tooth present	7206	80.4
+3) Dental implant	1	0.0
+4) Tooth not present	648	7.2
+5) Permanent dental root fragment present	16	0.2
+Missing	1207
+
+
+141) OHX25TC
+Tooth Count:  #25
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.029	0.659
+1) Primary tooth (deciduous) present	1104	12.3
+2) Permanent tooth present	7189	80.2
+3) Dental implant	3	0.0
+4) Tooth not present	651	7.3
+5) Permanent dental root fragment present	21	0.2
+Missing	1207
+
+
+142) OHX26TC
+Tooth Count:  #26
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.012	0.68
+1) Primary tooth (deciduous) present	1286	14.3
+2) Permanent tooth present	6995	78.0
+3) Dental implant	4	0.0
+4) Tooth not present	658	7.3
+5) Permanent dental root fragment present	25	0.3
+Missing	1207
+
+
+143) OHX27TC
+Tooth Count:  #27
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	1.956	0.725
+1) Primary tooth (deciduous) present	1807	20.1
+2) Permanent tooth present	6467	72.1
+3) Dental implant	10	0.1
+4) Tooth not present	648	7.2
+5) Permanent dental root fragment present	36	0.4
+Missing	1207
+
+
+144) OHX28TC
+Tooth Count:  #28
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.045	0.856
+1) Primary tooth (deciduous) present	1865	20.8
+2) Permanent tooth present	5995	66.8
+3) Dental implant	7	0.1
+4) Tooth not present	1037	11.6
+5) Permanent dental root fragment present	64	0.7
+Missing	1207
+
+
+145) OHX29TC
+Tooth Count:  #29
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.106	0.925
+1) Primary tooth (deciduous) present	1873	20.9
+2) Permanent tooth present	5723	63.8
+3) Dental implant	12	0.1
+4) Tooth not present	1272	14.2
+5) Permanent dental root fragment present	88	1.0
+Missing	1207
+
+
+146) OHX30TC
+Tooth Count:  #30
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.682	0.969
+2) Permanent tooth present	5961	66.5
+3) Dental implant	24	0.3
+4) Tooth not present	2857	31.9
+5) Permanent dental root fragment present	126	1.4
+Missing	1207
+
+
+147) OHX31TC
+Tooth Count:  #31
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	2.895	1.01
+2) Permanent tooth present	5000	55.8
+3) Dental implant	14	0.2
+4) Tooth not present	3854	43.0
+5) Permanent dental root fragment present	100	1.1
+Missing	1207
+
+
+148) OHX32TC
+Tooth Count:  #32
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	8968	3.663	0.762
+2) Permanent tooth present	1541	17.2
+4) Tooth not present	7367	82.1
+5) Permanent dental root fragment present	60	0.7
+Missing	1207
+
+
+149) OHX02CTC
+Coronal Caries: Tooth Count #2
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+150) OHX03CTC
+Coronal Caries: Tooth Count #3
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+151) OHX04CTC
+Coronal Caries: Tooth Count #4
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+152) OHX05CTC
+Coronal Caries: Tooth Count #5
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+153) OHX06CTC
+Coronal Caries: Tooth Count #6
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+154) OHX07CTC
+Coronal Caries: Tooth Count #7
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+155) OHX08CTC
+Coronal Caries: Tooth Count #8
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+156) OHX09CTC
+Coronal Caries: Tooth Count #9
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+157) OHX10CTC
+Coronal Caries: Tooth Count #10
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+158) OHX11CTC
+Coronal Caries: Tooth Count #11
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+159) OHX12CTC
+Coronal Caries: Tooth Count #12
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+160) OHX13CTC
+Coronal Caries: Tooth Count #13
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+161) OHX14CTC
+Coronal Caries: Tooth Count #14
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+162) OHX15CTC
+Coronal Caries: Tooth Count #15
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+163) OHX18CTC
+Coronal Caries: Tooth Count #18
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+164) OHX19CTC
+Coronal Caries: Tooth Count #19
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+165) OHX20CTC
+Coronal Caries: Tooth Count #20
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+166) OHX21CTC
+Coronal Caries: Tooth Count #21
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+167) OHX22CTC
+Coronal Caries: Tooth Count #22
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+168) OHX23CTC
+Coronal Caries: Tooth Count #23
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+169) OHX24CTC
+Coronal Caries: Tooth Count #24
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+170) OHX25CTC
+Coronal Caries: Tooth Count #25
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+171) OHX26CTC
+Coronal Caries: Tooth Count #26
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+172) OHX27CTC
+Coronal Caries: Tooth Count #27
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+173) OHX28CTC
+Coronal Caries: Tooth Count #28
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+174) OHX29CTC
+Coronal Caries: Tooth Count #29
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+175) OHX30CTC
+Coronal Caries: Tooth Count #30
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+176) OHX31CTC
+Coronal Caries: Tooth Count #31
+RANGE: (text)
+	N
+Total	8965
+Missing	1210
+
+
+177) OHX02CSC
+Coronal Caries:  Surface condition #2
+RANGE: (text)
+	N
+Total	2375
+Missing	7800
+
+
+178) OHX03CSC
+Coronal Caries:  Surface condition #3
+RANGE: (text)
+	N
+Total	2931
+Missing	7244
+
+
+179) OHX04CSC
+Coronal Caries:  Surface condition #4
+RANGE: (text)
+	N
+Total	2032
+Missing	8143
+
+
+180) OHX05CSC
+Coronal Caries:  Surface condition #5
+RANGE: (text)
+	N
+Total	1670
+Missing	8505
+
+
+181) OHX06CSC
+Coronal Caries:  Surface condition #6
+RANGE: (text)
+	N
+Total	618
+Missing	9557
+
+
+182) OHX07CSC
+Coronal Caries:  Surface condition #7
+RANGE: (text)
+	N
+Total	877
+Missing	9298
+
+
+183) OHX08CSC
+Coronal Caries:  Surface condition #8
+RANGE: (text)
+	N
+Total	918
+Missing	9257
+
+
+184) OHX09CSC
+Coronal Caries:  Surface condition #9
+RANGE: (text)
+	N
+Total	885
+Missing	9290
+
+
+185) OHX10CSC
+Coronal Caries:  Surface condition #10
+RANGE: (text)
+	N
+Total	917
+Missing	9258
+
+
+186) OHX11CSC
+Coronal Caries:  Surface condition #11
+RANGE: (text)
+	N
+Total	673
+Missing	9502
+
+
+187) OHX12CSC
+Coronal Caries:  Surface condition #12
+RANGE: (text)
+	N
+Total	1666
+Missing	8509
+
+
+188) OHX13CSC
+Coronal Caries:  Surface condition #13
+RANGE: (text)
+	N
+Total	2008
+Missing	8167
+
+
+189) OHX14CSC
+Coronal Caries:  Surface condition #14
+RANGE: (text)
+	N
+Total	2942
+Missing	7233
+
+
+190) OHX15CSC
+Coronal Caries:  Surface condition #15
+RANGE: (text)
+	N
+Total	2377
+Missing	7798
+
+
+191) OHX18CSC
+Coronal Caries:  Surface condition #18
+RANGE: (text)
+	N
+Total	2642
+Missing	7533
+
+
+192) OHX19CSC
+Coronal Caries:  Surface condition #19
+RANGE: (text)
+	N
+Total	2928
+Missing	7247
+
+
+193) OHX20CSC
+Coronal Caries:  Surface condition #20
+RANGE: (text)
+	N
+Total	2032
+Missing	8143
+
+
+194) OHX21CSC
+Coronal Caries:  Surface condition #21
+RANGE: (text)
+	N
+Total	1234
+Missing	8941
+
+
+195) OHX22CSC
+Coronal Caries:  Surface condition #22
+RANGE: (text)
+	N
+Total	341
+Missing	9834
+
+
+196) OHX23CSC
+Coronal Caries:  Surface condition #23
+RANGE: (text)
+	N
+Total	178
+Missing	9997
+
+
+197) OHX24CSC
+Coronal Caries:  Surface condition #24
+RANGE: (text)
+	N
+Total	126
+Missing	10049
+
+
+198) OHX25CSC
+Coronal Caries:  Surface condition #25
+RANGE: (text)
+	N
+Total	141
+Missing	10034
+
+
+199) OHX26CSC
+Coronal Caries:  Surface condition #26
+RANGE: (text)
+	N
+Total	165
+Missing	10010
+
+
+200) OHX27CSC
+Coronal Caries:  Surface condition #27
+RANGE: (text)
+	N
+Total	317
+Missing	9858
+
+
+201) OHX28CSC
+Coronal Caries:  Surface condition #28
+RANGE: (text)
+	N
+Total	1293
+Missing	8882
+
+
+202) OHX29CSC
+Coronal Caries:  Surface condition #29
+RANGE: (text)
+	N
+Total	2053
+Missing	8122
+
+
+203) OHX30CSC
+Coronal Caries:  Surface condition #30
+RANGE: (text)
+	N
+Total	2955
+Missing	7220
+
+
+204) OHX31CSC
+Coronal Caries:  Surface condition #31
+RANGE: (text)
+	N
+Total	2735
+Missing	7440
+
+
+205) OHX02SE
+Dental Sealants:  #2
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+206) OHX03SE
+Dental Sealants:  #3
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+207) OHX04SE
+Dental Sealants:  #4
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+208) OHX05SE
+Dental Sealants:  #5
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+209) OHX07SE
+Dental Sealants:  #7
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+210) OHX10SE
+Dental Sealants:  #10
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+211) OHX12SE
+Dental Sealants:  #12
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+212) OHX13SE
+Dental Sealants:  #13
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+213) OHX14SE
+Dental Sealants:  #14
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+214) OHX15SE
+Dental Sealants:  #15
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+215) OHX18SE
+Dental Sealants:  #18
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+216) OHX19SE
+Dental Sealants:  #19
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+217) OHX20SE
+Dental Sealants:  #20
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+218) OHX21SE
+Dental Sealants:  #21
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+219) OHX28SE
+Dental Sealants:  #28
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+220) OHX29SE
+Dental Sealants:  #29
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+221) OHX30SE
+Dental Sealants:  #30
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+222) OHX31SE
+Dental Sealants:  #31
+RANGE: (text)
+	N
+Total	3264
+Missing	6911
+
+
+223) OHDRCSTS
+Recommendation Care Status Code
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	9422	1.103	0.442
+1) Complete	8938	94.9
+3) Not Done	484	5.1
+Missing	753
+
+
+224) OHAREC
+Overall recommendation for care
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	8938	3.558	0.587
+1) See a dentist immediately	2	0.0
+2) See a dentist within the next 2 weeks	433	4.8
+3) See a dentist at your earliest convenience	3080	34.5
+4) Continue your regular routine care	5423	60.7
+Missing	1237
+
+
+225) OHAROCDT
+Decayed teeth
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	2325	1.006	0.075
+1) Yes	2312	99.4
+2) No	13	0.6
+Missing	7850
+
+
+226) OHAROCGP
+Gum disease/problem
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	1880	1.006	0.08
+1) Yes	1868	99.4
+2) No	12	0.6
+Missing	8295
+
+
+227) OHAROCOH
+Oral hygiene
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	1767	1.002	0.041
+1) Yes	1764	99.8
+2) No	3	0.2
+Missing	8408
+
+
+228) OHAROCCI
+Impression of soft tissue condition
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	37	1.297	0.463
+1) Yes	26	70.3
+2) No	11	29.7
+Missing	10138
+
+
+229) OHAROCDE
+Denture/Partial Denture/Plates
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	374	1.016	0.126
+1) Yes	368	98.4
+2) No	6	1.6
+Missing	9801
+
+
+230) OHARNF
+No significant findings
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	5448	1.004	0.066
+1) Yes	5424	99.6
+2) No	24	0.4
+Missing	4727
+
+
+231) OHAROTH
+Some other finding (specify w/referral)
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	2	1	0
+1) Yes	2	100.0
+Missing	10173
+
+
+232) OHAPOS
+Was participant exam position recumbent
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	8573	1.032	0.175
+1) Yes	8301	96.8
+2) No	272	3.2
+Missing	1602
+
+

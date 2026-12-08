@@ -1,0 +1,2611 @@
+Data File: RELLAND(Full Data Codebook)
+
+1) WEIGHT
+Sample weight for all landline respondents (Recommended for use in all analyses)
+RANGE: 0.8259 to 7.221456
+	N	Mean	Std. Deviation
+Total	35556	2.483	1.211
+
+
+2) PSRAID
+Unique ID
+RANGE: 10000001 to 90000877
+	N	Mean	Std. Deviation
+Total	35556	17764534.562	13610760.832
+
+
+3) INT_DATE
+Interview date
+RANGE: 50807 to 81307
+	N	Mean	Std. Deviation
+Total	35556	65607.54	8389.737
+
+
+4) LANG
+Language of interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	35556	1.033	0.179
+1) English	34381	96.7
+2) Spanish	1175	3.3
+
+
+5) TYPE
+Type of sample used
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	35556	1.015	0.123
+1) RDD	35009	98.5
+2) Callback	547	1.5
+
+
+6) CREGION
+Census region
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	35556	2.581	1.011
+1) Northeast	6556	18.4
+2) Midwest	9078	25.5
+3) South	12643	35.6
+4) West	7279	20.5
+
+
+7) STATE
+State from FIPS
+RANGE: 1 to 56
+	N	Mean	Std. Deviation
+Total	35556	28.548	15.71
+1) Alabama	681	1.9
+4) Arizona	578	1.6
+5) Arkansas	378	1.1
+6) California	3574	10.1
+8) Colorado	590	1.7
+9) Connecticut	369	1.0
+10) Delaware	110	0.3
+11) District of Columbia	79	0.2
+12) Florida	1694	4.8
+13) Georgia	967	2.7
+16) Idaho	196	0.6
+17) Illinois	1340	3.8
+18) Indiana	924	2.6
+19) Iowa	487	1.4
+20) Kansas	421	1.2
+21) Kentucky	599	1.7
+22) Louisiana	528	1.5
+23) Maine	245	0.7
+24) Maryland	677	1.9
+25) Massachusetts	748	2.1
+26) Michigan	1275	3.6
+27) Minnesota	789	2.2
+28) Mississippi	333	0.9
+29) Missouri	879	2.5
+30) Montana	190	0.5
+31) Nebraska	247	0.7
+32) Nevada	252	0.7
+33) New Hampshire	189	0.5
+34) New Jersey	932	2.6
+35) New Mexico	228	0.6
+36) New York	1933	5.4
+37) North Carolina	1166	3.3
+38) North Dakota	112	0.3
+39) Ohio	1654	4.7
+40) Oklahoma	465	1.3
+41) Oregon	521	1.5
+42) Pennsylvania	1896	5.3
+44) Rhode Island	113	0.3
+45) South Carolina	570	1.6
+46) South Dakota	126	0.4
+47) Tennessee	837	2.4
+48) Texas	2266	6.4
+49) Utah	323	0.9
+50) Vermont	131	0.4
+51) Virginia	997	2.8
+53) Washington	745	2.1
+54) West Virginia	296	0.8
+55) Wisconsin	824	2.3
+56) Wyoming	82	0.2
+
+
+8) USR
+Community type - alpha
+RANGE:  to 
+	N	Mean	Std. Deviation
+Total	35556		
+
+
+9) USR1
+Community type - numeric
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	35556	1.921	0.707
+1) Urban	10409	29.3
+2) Suburban	17556	49.4
+3) Rural	7591	21.3
+
+
+10) FORM
+Form split
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	35556	1.498	0.5
+1) Form A	17841	50.2
+2) Form B	17715	49.8
+
+
+11) DENSITY3
+Population density (quintiles)
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.781	1.386
+1) Lowest	8465	23.8
+2)	7945	22.3
+3)	7491	21.1
+4)	6281	17.7
+5) Highest	5361	15.1
+9) Missing	13	0.0
+
+
+12) Q1
+All in all, are you satisfied or dissatisfied with the way things are going in this country today?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.2	1.843
+1) Satisfied	9042	25.4
+2) Dissatisfied	24206	68.1
+9) Don't know/Refused (Vol.)	2308	6.5
+
+
+13) Q1A
+IF SATISFIED OR DISSATISFIED (1,2 IN Q.1) ASK: Would you say that's very [satisfied/dissatisfied] or just somewhat [satisfied/dissatisfied]?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	33248	1.642	1.145
+1) Very	16403	49.3
+2) Somewhat	16203	48.7
+9) Don't know/Refused (Vol.)	642	1.9
+Missing	2308
+
+
+14) Q2
+All in all, are you satisfied or dissatisfied with the way things are going in your personal life?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.285	1.199
+1) Satisfied	30910	86.9
+2) Dissatisfied	3863	10.9
+9) Don't know/Refused (Vol.)	783	2.2
+
+
+15) Q2A
+IF SATISFIED OR DISSATISFIED (1,2 IN Q.2) ASK: Would you say that's very [satisfied/dissatisfied] or just somewhat [satisfied/dissatisfied]?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	34773	1.45	1.09
+1) Very	23224	66.8
+2) Somewhat	10965	31.5
+9) Don't know/Refused (Vol.)	584	1.7
+Missing	783
+
+
+16) Q3A
+Next, please tell me how satisfied you are with the following things. (First/next), how satisfied are you with your standard of living -- what you can do or buy?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.941	1.202
+1) Very satisfied	14531	40.9
+2) Somewhat satisfied	13891	39.1
+3) Somewhat dissatisfied	4154	11.7
+4) Very dissatisfied	2516	7.1
+9) Don't know/Refused (Vol.)	464	1.3
+
+
+17) Q3B
+Next, please tell me how satisfied you are with the following things. (First/next), how satisfied are you with your family life?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.457	1.252
+1) Very satisfied	26828	75.5
+2) Somewhat satisfied	6237	17.5
+3) Somewhat dissatisfied	1126	3.2
+4) Very dissatisfied	635	1.8
+9) Don't know/Refused (Vol.)	730	2.1
+
+
+18) Q3C
+Next, please tell me how satisfied you are with the following things. (First/next), how satisfied are you with the way the political system is working in this country?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.376	1.457
+1) Very satisfied	1883	5.3
+2) Somewhat satisfied	7223	20.3
+3) Somewhat dissatisfied	8984	25.3
+4) Very dissatisfied	16086	45.2
+9) Don't know/Refused (Vol.)	1380	3.9
+
+
+19) Q3D
+Next, please tell me how satisfied you are with the following things. (First/next), how satisfied are you with your personal safety from things like crime and terrorism?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.202	1.476
+1) Very satisfied	11961	33.6
+2) Somewhat satisfied	13954	39.2
+3) Somewhat dissatisfied	4965	14.0
+4) Very dissatisfied	3714	10.4
+9) Don't know/Refused (Vol.)	962	2.7
+
+
+20) Q5A
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.008	1.685
+1) The government should do more to protect morality in society	13365	37.6
+2) I worry the government is getting too involved in the issue	19093	53.7
+3) Neither/Both equally (Vol.)	1339	3.8
+9) Don't know/Refused (Vol.)	1759	4.9
+
+
+21) Q5B
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.934	1.77
+1) Homosexuality is a way of life that should be accepted by society	17391	48.9
+2) Homosexuality is a way of life that should be discouraged by society	14396	40.5
+3) Neither/Both equally (Vol.)	1887	5.3
+9) Don't know/Refused (Vol.)	1882	5.3
+
+
+22) Q5C
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.459	1.08
+1) Most people who want to get ahead can make it if they're willing to work hard	23915	67.3
+2) Hard work and determination are no guarantee of success for most people	10291	28.9
+3) Neither/Both equally (Vol.)	796	2.2
+9) Don't know/Refused (Vol.)	554	1.6
+
+
+23) Q5D
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.75	1.608
+1) The government should do more to help needy Americans, even if it means going deeper into debt	21016	59.1
+2) The government today can't afford to do much more to help the needy	11108	31.2
+3) Neither/Both equally (Vol.)	1980	5.6
+9) Don't know/Refused (Vol.)	1452	4.1
+
+
+24) Q5E
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.12	1.725
+1) Stricter environmental laws and regulations cost too many jobs and hurt the economy	10512	29.6
+2) Stricter environmental laws and regulations are worth the cost	21855	61.5
+3) Neither/Both equally (Vol.)	1259	3.5
+9) Don't know/Refused (Vol.)	1930	5.4
+
+
+25) Q5F
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.082	1.5
+1) The best way to ensure peace is through military strength	10209	28.7
+2) Good diplomacy is the best way to ensure peace	20367	57.3
+3) Neither/Both equally (Vol.)	3625	10.2
+9) Don't know/Refused (Vol.)	1355	3.8
+
+
+26) Q5G
+Now I'm going to read you a few pairs of statements. For each pair, tell me whether the FIRST statement or the SECOND statement comes closer to your own views -- even if neither is exactly right.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.821	1.15
+1) It's best for the future of our country to be active in world affairs	13709	38.6
+2) We should pay less attention to problems overseas and concentrate on problems here at home	18387	51.7
+3) Neither/Both equally (Vol.)	2814	7.9
+9) Don't know/Refused (Vol.)	646	1.8
+
+
+27) Q6
+If you had to choose, would you rather have a smaller government providing fewer services, or a bigger government providing more services?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.062	1.988
+1) Smaller government, less services	16980	47.8
+2) Bigger government, more services	14306	40.2
+3) Depends (Vol.)	1782	5.0
+9) Don't know/Refused (Vol.)	2488	7.0
+
+
+28) Q7
+On another subject, do you think abortion should be . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.827	1.866
+1) Legal in all cases	6380	17.9
+2) Legal in most cases	12185	34.3
+3) Illegal in most cases	9566	26.9
+4) Illegal in all cases	5148	14.5
+9) Don't know/Refused (Vol.)	2277	6.4
+
+
+29) Q8
+Some people seem to follow what's going on in government and public affairs most of the time, whether there's an election or not. Others aren't that interested. Would you say you follow what's going on in government and public affairs . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.667	1.065
+1) Most of the time	20620	58.0
+2) Some of the time	9618	27.1
+3) Only now and then	3186	9.0
+4) Hardly at all	1867	5.3
+9) Don't know/Refused (Vol.)	265	0.7
+
+
+30) Q8A
+[IF DON'T FOLLOW POLITICS (Q.8=4,9), INSERT: When you do think about; IF FOLLOW POLITICS (Q.8=1-3), INSERT When you think about] government and public affairs, which of the following factors most influences your thinking?  Would you say it's . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.182	2.087
+1) Your personal experience	12402	34.9
+2) The views of your friends and family	1948	5.5
+3) What you have seen or read in the media	6581	18.5
+4) Your religious beliefs	4915	13.8
+5) Your education	4915	13.8
+6) Something else	3433	9.7
+9) Don't know/Refused (Vol.)	1362	3.8
+
+
+31) Q9
+In your opinion, should churches and other houses of worship keep out of political matters - or should they express their views on day-to-day social and political questions?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.838	1.615
+1) Should keep out	16743	47.1
+2) Should express views	17243	48.5
+9) Don't know/Refused (Vol.)	1570	4.4
+
+
+32) Q10A
+Now, as I read some statements on a few different topics, please tell me if you completely agree, mostly agree, mostly disagree or completely disagree with each one. I often feel that my values are threatened by Hollywood and the entertainment industry.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.776	1.467
+1) Completely agree	7196	20.2
+2) Mostly agree	8478	23.8
+3) Mostly disagree	9324	26.2
+4) Completely disagree	9687	27.2
+9) Don't know/Refused (Vol.)	871	2.4
+
+
+33) Q10B
+There are clear and absolute standards for what is right and wrong.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.069	1.399
+1) Completely agree	13309	37.4
+2) Mostly agree	13942	39.2
+3) Mostly disagree	5144	14.5
+4) Completely disagree	2302	6.5
+9) Don't know/Refused (Vol.)	859	2.4
+
+
+34) Q10C
+Evolution is the best explanation for the origins of human life on earth.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.017	1.944
+1) Completely agree	7209	20.3
+2) Mostly agree	9676	27.2
+3) Mostly disagree	5824	16.4
+4) Completely disagree	10476	29.5
+9) Don't know/Refused (Vol.)	2371	6.7
+
+
+35) Q10D
+When it comes to questions of right and wrong, which of the following do you look to most for guidance? Would you say . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.563	1.571
+1) Religious teachings and beliefs	10833	30.5
+2) Philosophy and reason	3367	9.5
+3) Practical experience and common sense	18234	51.3
+4) Scientific information	1845	5.2
+9) Don't know/Refused (Vol.)	1277	3.6
+
+
+36) MARITAL
+Are you currently married, living with a partner, divorced, separated, widowed, or have you never been married?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.492	2.01
+1) Married	20430	57.5
+2) Living with a partner	1753	4.9
+3) Divorced	3742	10.5
+4) Separated	683	1.9
+5) Widowed	3705	10.4
+6) Never been married	4995	14.0
+9) Don't know/Refused (Vol.)	248	0.7
+
+
+37) HISP
+Are you, yourself, of Hispanic origin or descent, such as Mexican, Puerto Rican, Cuban, or some other Spanish background?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.951	0.602
+1) Yes	3151	8.9
+2) No	32205	90.6
+9) Don't know/Refused (Vol.)	200	0.6
+
+
+38) RACE
+[INTERVIEWER: IF RESPONDENT ANSWERED 1 'HISPANIC' IN HISP, ASK: Are you white Hispanic, black Hispanic, or some other race? IF NON-HISPANIC ASK:] What is your race? Are you white, black, Asian, or some other?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.404	1.246
+1) White	29351	82.5
+2) Black	3346	9.4
+3) Asian	813	2.3
+4) Other/mixed race	1392	3.9
+9) Don't know/Refused (Vol.)	654	1.8
+
+
+39) Q16
+What is your present religion, if any? Are you Protestant, Roman Catholic, Mormon, Orthodox such as Greek or Russian Orthodox, Jewish, Muslim, Buddhist, Hindu, atheist, agnostic, something else, or nothing in particular? INTERVIEWER: IF R VOLUNTEERS 'nothing in particular, none, no religion, etc.' BEFORE REACHING END OF LIST, PROMPT WITH: 'and would you say that's atheist, agnostic, or just nothing in particular?'] THOSE ANSWERING 'SOMETHING ELSE' WERE ASKED TO SPECIFY AFFILIATION; VERBATIM RESPONSES WERE RECORDED BY INTERVIEWER AND BACKCODED BY FORUM ANALYSTS
+RANGE: 1 to 40019
+	N	Mean	Std. Deviation
+Total	35556	349.788	3701.629
+1) Protestant	18353	51.6
+2) Roman Catholic	8047	22.6
+3) Mormon (Church of Jesus Christ of Latter-day Saints/LDS)	581	1.6
+4) Orthodox (Greek, Russian, or some other orthodox church)	363	1.0
+5) Jewish (Judaism)	682	1.9
+6) Muslim (Islam)	116	0.3
+7) Buddhist	411	1.2
+8) Hindu	257	0.7
+9) Atheist (do not believe in God)	515	1.4
+10) Agnostic (not sure if there is a God)	826	2.3
+12) Nothing in particular	3707	10.4
+13) Christian (Vol.)	584	1.6
+14) Unitarian (Universalist) (Vol.)	154	0.4
+15) Mixed Christians (e.g., Catholic AND Protestant) (Vol.)	6	0.0
+16) Mixed Christian and non-Christian (Vol.)	16	0.0
+17) Messianic Jews (Jews for Jesus) (Vol.)	11	0.0
+18) Mixed non-Christians (Vol.)	7	0.0
+19) Hebrew Israelite/African Hebrew Israelites (Vol.)	1	0.0
+20) Baha'i (Vol.)	9	0.0
+21) Native American Religions (Vol.)	34	0.1
+23) Shinto (Vol.)	2	0.0
+24) Tao (Vol.)	7	0.0
+25) Rastafarian (Vol.)	4	0.0
+26) Sikh (Vol.)	4	0.0
+27) Zoroastrianism (Vol.)	4	0.0
+29) Siddha Yoga (Vol.)	2	0.0
+30) New Age (Vol.)	4	0.0
+31) Wicca (Wiccan) (Vol.)	39	0.1
+32) Pagan (Vol.)	43	0.1
+33) Humanist (Vol.)	6	0.0
+34) Scientology (Vol.)	4	0.0
+35) Deist (Vol.)	18	0.1
+36) Eclectic, 'a bit of everything,' own beliefs (Vol.)	28	0.1
+37) New Thought (Vol.)	2	0.0
+38) Theosophy (Vol.)	1	0.0
+39) Pantheist (Vol.)	10	0.0
+40) Spiritual but not religious (Vol.)	65	0.2
+41) Liberal faith (Vol.)	24	0.1
+42) Asatru (Old Norse form of Paganism) (Vol.)	2	0.0
+43) Druid (Vol.)	4	0.0
+44) Transcendental meditation/Meditation (Vol.)	4	0.0
+45) Shamanism (non-Western) (Vol.)	2	0.0
+46) Eckankar (Vol.)	4	0.0
+47) Self realization (Vol.)	1	0.0
+48) Satanism (Vol.)	1	0.0
+49) Animism (Vol.)	1	0.0
+53) New Apostolic Church (Vol.)	3	0.0
+54) Nihilist (Vol.)	1	0.0
+60) Armenian Catholic (Vol.)	2	0.0
+61) Greek rite Catholic (Vol.)	1	0.0
+62) Maronite Catholic (Vol.)	1	0.0
+63) National Catholic; Polish National Catholic (Vol.)	2	0.0
+64) Old Catholic (Vol.)	1	0.0
+94) Not interpretable	22	0.1
+99) Don't know/Refused (Vol.)	250	0.7
+40001) Christian Scientists (Vol.)	16	0.0
+40002) Religious science (Vol.)	19	0.1
+40004) Spiritualist (Vol.)	19	0.1
+40005) Unity; Unity Church Christ Church Unity (Vol.)	26	0.1
+40009) Metaphysical (Vol.)	9	0.0
+40010) Indian Shaker Church (Vol.)	1	0.0
+40011) Unification Church (Moonies) (Vol.)	1	0.0
+40017) Jehovah's Witness (Vol.)	213	0.6
+40018) International Bible Students (Vol.)	2	0.0
+40019) Lutheran Orthodox Church/The Catholic Church - Lutheran Rite (Vol.)	1	0.0
+
+
+40) CHR
+IF SOMETHING ELSE OR DK/REF (Q.16 = 11, 99) ASK: Do you think of yourself as a Christian or not? [for religion back-coding purposes only] IF R NAMED A NON-CHRISTIAN RELIGION IN PREVIOUS QUESTION (e.g. Native American, Wiccan, Pagan, etc.), DO NOT READ (ENTER 'NO' CODE 2)
+RANGE: 2 to 9
+	N	Mean	Std. Deviation
+Total	250	5.08	3.482
+2) No	140	56.0
+9) Don't know/Refused (Vol.)	110	44.0
+Missing	35306
+
+
+41) Q17
+IF PROTESTANT OR CHRISTIAN UNSPECIFIED OR SOMETHING ELSE/CHRISTIAN (Q.16=1, 13 OR [Q.16=11 AND CHR=1]), ASK: As far as your present religion, what denomination or church, if any, do you identify with most closely? Just stop me when I get to the right one. Are you Baptist, Methodist, Lutheran, Presbyterian, Pentecostal, Episcopalian or Anglican, Church of Christ or Disciples of Christ, Congregational or United Church of Christ, Holiness, Reformed, Church of God, nondenominational or independent church, something else or none in particular?
+RANGE: 1 to 105
+	N	Mean	Std. Deviation
+Total	18353	5.357	10.152
+1) Baptist	5914	32.2
+2) Methodist	2657	14.5
+3) Nondenominational or independent church	1550	8.4
+4) Lutheran	1926	10.5
+5) Presbyterian	1164	6.3
+6) Pentecostal (Assemblies of God, Four-Square Gospel)	1345	7.3
+7) Episcopalian or Anglican	706	3.8
+8) Church of Christ, or Disciples of Christ (Christian Church)	776	4.2
+9) Congregational or United Church of Christ	345	1.9
+10) Holiness (Nazarenes, Wesleyan Church, Salvation Army)	411	2.2
+11) Reformed (include Reformed Church in America; Christian Reformed; Calvinist)	106	0.6
+15) Just a Protestant (Vol.)	83	0.5
+16) Just a Christian (Vol.)	490	2.7
+17) Or none in particular	324	1.8
+18) Seventh-Day Adventist (Vol.)	135	0.7
+19) Mixed Protestants (Vol.)	10	0.1
+20) Church of the Brethren (Vol.)	15	0.1
+22) Brethren in Christ (Vol.)	3	0.0
+23) Brethren (not further specified) (Vol.)	22	0.1
+24) Mennonite Brethren (Vol.)	2	0.0
+27) Mennonite (not further specified) (Vol.)	31	0.2
+28) Moravian Church (Vol.)	9	0.0
+29) United Brethren in Christ, United Brethren (Vol.)	5	0.0
+30) Evangelical (Vol.)	43	0.2
+31) 'Born again,' 'Bible-believer,' etc. (Vol.)	9	0.0
+35) Evangelical Covenant Church ('Covenant') (Vol.)	10	0.1
+36) Evangelical Free Church ('Free Church') (Vol.)	18	0.1
+37) Pietist (Vol.)	1	0.0
+38) Evangelical Free Mission Church (Vol.)	1	0.0
+39) Church of God Winebrenner Fellowship (Vol.)	1	0.0
+40) Society of Friends (Vol.)	4	0.0
+42) Friends, Quaker (not further specified) (Vol.)	41	0.2
+52) Bible, Gospel, Missionary churches (Vol.)	34	0.2
+53) 'Fundamentalist' not further specified (Vol.)	3	0.0
+75) Metropolitan Community Church (Vol.)	2	0.0
+78) Ecumenical (Vol.)	1	0.0
+80) Sacred Name Churches (Yahweh Assembly; Yahwists) (Vol.)	4	0.0
+81) Amish (Vol.)	4	0.0
+86) Evangelical Bible Church (Vol.)	1	0.0
+87) Advent Christian (Vol.)	1	0.0
+88) Apostolic Christian Church (Vol.)	2	0.0
+90) 'Charismatic,' 'Spirit filled' (Vol.)	3	0.0
+93) Electronic ministries (Vol.)	3	0.0
+94) Not interpretable (Vol.)	3	0.0
+99) Don't know/Refused (Vol.)	124	0.7
+101) Worldwide Church of God (Vol.)	4	0.0
+102) Church of God in Abrahamic Faith (Vol.)	2	0.0
+103) Church of God of the 7th Day (Vol.)	1	0.0
+104) Church of God General Conference (Vol.)	3	0.0
+105) Philadelphia Church of God (Vol.)	1	0.0
+Missing	17203
+
+
+42) Q17A
+IF BAPTIST AND NON-BLACK (Q.17=1 & RACE=1, 3-9), ASK: Which of the following Baptist churches, if any, do you identify with most closely? The Southern Baptist Convention, the American Baptist Churches in the U.S.A., an independent Baptist church, or some other Baptist church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4458	12.581	29.999
+1) Southern Baptist Convention	2383	53.5
+2) American Baptist Churches in USA	396	8.9
+3) Independent Baptist	912	20.5
+4) Baptist General Conference; Swedish Baptist (Vol.)	21	0.5
+5) Baptist Missionary Association (Vol.)	64	1.4
+6) Conservative Baptist Assoc. of America (Vol.)	24	0.5
+7) Free Will Baptist (Vol.)	70	1.6
+8) General Association of Regular Baptists (Vol.)	30	0.7
+9) American Baptist Association (Vol.)	2	0.0
+10) Baptist Bible Fellowship (Vol.)	3	0.1
+11) Primitive Baptist (Vol.)	12	0.3
+12) Reformed Baptist (Calvinist) (Vol.)	5	0.1
+13) Cooperative Baptist Fellowship; Baptist Alliance (Vol.)	14	0.3
+14) Fundamentalist Baptist (Vol.)	12	0.3
+15) Seventh-Day Baptist (Vol.)	3	0.1
+16) Missionary Baptist - not Baptist Missionary Association (Vol.)	1	0.0
+17) Baptist General Convention of Texas (Vol.)	4	0.1
+18) Liberal/Progressive Baptist (Vol.)	1	0.0
+19) North American Baptist (Vol.)	3	0.1
+20) Slavic Evangelical Baptist Church (Vol.)	1	0.0
+21) Full Gospel Baptist Association (Vol.)	1	0.0
+22) Evangelical Baptist (Vol.)	1	0.0
+23) United Baptist Church (Vol.)	1	0.0
+24) Hispanic Baptist (Vol.)	1	0.0
+25) Evangelical Free Baptist (Vol.)	1	0.0
+26) National Baptist Convention (Vol.)	1	0.0
+93) Electronic ministries (Vol.)	1	0.0
+94) Not interpretable (Vol.)	2	0.0
+95) Name of congregation (Vol.)	9	0.2
+97) Baptist, not further specified (just a Baptist) (Vol.)	307	6.9
+99) Don't know/Refused (Vol.)	172	3.9
+Missing	31098
+
+
+43) Q17B
+IF BAPTIST AND BLACK (Q.17=1 AND RACE=2), ASK: Which of the following Baptist churches, if any, do you identify with most closely? The National Baptist Convention, the Progressive Baptist Convention, or some other Baptist church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1456	31.578	43.691
+1) National Baptist Convention	548	37.6
+2) Progressive Baptist Convention	75	5.2
+3) Independent Baptist (Vol.)	121	8.3
+4) Southern Baptist Convention (Vol.)	156	10.7
+5) American Baptist (Vol.)	15	1.0
+6) Black Baptist (Vol.)	9	0.6
+7) Christian Baptist Church of God (Vol.)	3	0.2
+8) Evangelical Baptist (Vol.)	3	0.2
+9) Missionary Baptist (Vol.)	51	3.5
+10) Free Will Baptist (Vol.)	5	0.3
+11) Full Gospel (Vol.)	11	0.8
+12) Fundamentalist Baptist (Vol.)	1	0.1
+13) Primitive Baptist (Vol.)	4	0.3
+14) National/Progressive Baptist Convention (Vol.)	2	0.1
+15) Cooperative Baptist Fellowship; Baptist Alliance (Vol.)	1	0.1
+16) Liberal/Progressive Baptist (Vol.)	1	0.1
+17) General Association of Regular Baptists (Vol.)	1	0.1
+18) International Baptist (Vol.)	1	0.1
+19) Baptist Bible church (Vol.)	4	0.3
+94) Not interpretable (Vol.)	4	0.3
+95) Name of congregation (Vol.)	4	0.3
+97) Baptist, not further specified (just a Baptist) (Vol.)	333	22.9
+99) Don't know/Refused (Vol.)	103	7.1
+Missing	34100
+
+
+44) Q17C
+IF METHODIST AND NON-BLACK (Q.17=2 AND RACE=1, 3-9), ASK: Which of the following Methodist churches, if any, do you identify with most closely? The United Methodist Church, Free Methodist Church, or some other Methodist church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	2414	8.809	26.237
+1) United Methodist Church	2196	91.0
+3) African Methodist Episcopal (Vol.)	9	0.4
+4) Primitive Methodist (Vol.)	2	0.1
+5) Congregational Methodist (Vol.)	1	0.0
+6) Traditional Methodist (Vol.)	2	0.1
+7) AME Zion (Vol.)	1	0.0
+8) Evangelical Methodist (Vol.)	2	0.1
+10) Evangelical United Brethren (Vol.)	2	0.1
+11) Independent Methodist (Vol.)	4	0.2
+12) Missionary Methodist (Vol.)	1	0.0
+97) Methodist, not further specified (just a Methodist) (Vol.)	144	6.0
+99) Don't know/Refused (Vol.)	50	2.1
+Missing	33142
+
+
+45) Q17D
+IF METHODIST AND BLACK (Q.17=2 AND RACE=2), ASK: Which of the following Methodist churches, if any, do you identify with most closely? The African Methodist Episcopal Church, the African Methodist Episcopal Church Zion, the Christian Methodist Episcopal Church, or some other Methodist church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	243	13.444	31.003
+1) African Methodist Episcopal	118	48.6
+2) African Methodist Episcopal Zion	19	7.8
+3) Christian Methodist Episcopal Church	31	12.8
+4) United Methodist Church (Vol.)	43	17.7
+6) Black Methodist (Vol.)	1	0.4
+7) Missionary Methodist (Vol.)	1	0.4
+8) Reformed Methodist (Vol.)	1	0.4
+97) Methodist, not further specified (just a Methodist) (Vol.)	23	9.5
+99) Don't know/Refused (Vol.)	6	2.5
+Missing	35313
+
+
+46) Q17E
+IF NONDENOMINATIONAL OR INDEPENDENT CHURCH (Q.17=3): Which of the following kinds of nondenominational churches, if any, do you identify with most closely? An evangelical church, fundamentalist church, charismatic church, inter-denominational church, or some other kind of church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1550	33.119	44.303
+1) Nondenominational evangelical	413	26.6
+2) Nondenominational fundamentalist	103	6.6
+3) Nondenominational charismatic	172	11.1
+4) Interdenominational	288	18.6
+5) Community church (Vol.)	38	2.5
+6) Non-denominational Protestant (Vol.)	1	0.1
+7) Non-denominational Christian (Vol.)	30	1.9
+8) Federated or union church (Vol.)	3	0.2
+10) Emergent church (Vol.)	1	0.1
+12) Association of Bridge Churches (Vol.)	1	0.1
+13) Liberal nondenominational (Vol.)	1	0.1
+93) Electronic ministries (Vol.)	1	0.1
+95) Name of congregation (Vol.)	14	0.9
+97) Nondenominational not further specified (just nondenominational) (Vol.)	378	24.4
+99) Don't know/Refused (Vol.)	106	6.8
+Missing	34006
+
+
+47) Q17F
+IF LUTHERAN (Q.17=4), ASK: Which of the following Lutheran churches, if any, do you identify with most closely? The Evangelical Lutheran Church in America, the Lutheran Church Missouri Synod, or some other Lutheran church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1926	20.355	38.081
+1) Evangelical Lutheran Church in America (ELCA)	869	45.1
+2) Lutheran Church, Missouri Synod	588	30.5
+3) Lutheran Church, Wisconsin Synod (Vol.)	63	3.3
+4) American Lutheran Church (Vol.)	14	0.7
+5) Lutheran Brethren (Vol.)	3	0.2
+6) Church of the Lutheran Confession (Vol.)	1	0.1
+7) Free Lutheran (Vol.)	3	0.2
+8) Latvian Evangelical Lutheran Church in America (Vol.)	2	0.1
+9) Apostolic Lutheran Church in American (Vol.)	4	0.2
+10) Lutheran Congregations in Mission for Christ (Vol.)	1	0.1
+94) Not interpretable (Vol.)	3	0.2
+95) Name of congregation (Vol.)	5	0.3
+97) Lutheran, not further specified (just a Lutheran) (Vol.)	289	15.0
+99) Don't know/Refused (Vol.)	81	4.2
+Missing	33630
+
+
+48) Q17G
+IF PRESBYTERIAN (Q.17=5), ASK: Which of the following Presbyterian churches, if any, do you identify with most closely? The Presbyterian Church U.S.A., Presbyterian Church in America, or some other Presbyterian church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1164	32.826	44.919
+1) Presbyterian Church USA	544	46.7
+2) Presbyterian Church in America	168	14.4
+3) Associate Reformed Presbyterian (Vol.)	13	1.1
+4) Cumberland Presbyterian Church (Vol.)	11	0.9
+5) Orthodox Presbyterian (Vol.)	8	0.7
+6) Evangelical Presbyterian (Vol.)	12	1.0
+7) Reformed Presbyterian (Vol.)	3	0.3
+8) Scotch Presbyterian (Vol.)	2	0.2
+9) Congregational Presbyterian (Vol.)	1	0.1
+10) United Presbyterian (Vol.)	13	1.1
+11) Bible Presbyterian Church (Vol.)	1	0.1
+12) World Presbyterian Board (Vol.)	1	0.1
+13) Liberal Presbyterian (Vol.)	1	0.1
+14) Community Presbyterian Church in America (Vol.)	2	0.2
+15) Conservative Presbyterian Church (Vol.)	1	0.1
+16) Asian Presbyterian (Vol.)	2	0.2
+17) Hispanic Presbyterian (Vol.)	1	0.1
+18) Independent Presbyterian (Vol.)	3	0.3
+19) Presbyterian Church of Canada (Vol.)	1	0.1
+94) Not interpretable (Vol.)	2	0.2
+97) Presbyterian, not further specified (just a Presbyterian) (Vol.)	228	19.6
+99) Don't know/Refused (Vol.)	146	12.5
+Missing	34392
+
+
+49) Q17H
+IF PENTECOSTAL AND NON-BLACK (Q.17=6 AND RACE=1, 3-9), ASK: Which of the following Pentecostal churches, if any, do you identify with most closely? The Assemblies of God, Church of God Cleveland Tennessee, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1084	20.521	35.759
+1) Assemblies of God	472	43.5
+2) Church of God Cleveland TN	121	11.2
+3) Four Square Gospel (or Four Square) (Vol.)	26	2.4
+4) Pentecostal Church of God (Vol.)	28	2.6
+5) Pentecostal Holiness Church (Vol.)	43	4.0
+6) Church of God in Christ (Vol.)	38	3.5
+7) Church of God of the Apostolic Faith (Vol.)	13	1.2
+8) Assembly of Christian Churches (Vol.)	9	0.8
+10) United Pentecostal Church International (Vol.)	26	2.4
+11) Church of God of Prophecy (Vol.)	3	0.3
+12) Vineyard Fellowship (Vol.)	4	0.4
+13) Open Bible Standard Churches (Vol.)	3	0.3
+14) Full Gospel (Vol.)	12	1.1
+15) Calvary Chapel (Vol.)	9	0.8
+16) Apostolic Pentecostal (Vol.)	24	2.2
+17) Church of God (not further specified) (Vol.)	7	0.6
+18) Hispanic Pentecostal (Vol.)	9	0.8
+19) Nondenominational, independent Pentecostal (Vol.)	37	3.4
+20) Missionary church (Vol.)	2	0.2
+22) Elim Fellowship (Vol.)	1	0.1
+23) International Pentecostal Church of Christ (Vol.)	2	0.2
+24) Evangelical Pentecostal (Vol.)	4	0.4
+25) Church of God of Kentucky (Vol.)	1	0.1
+26) Church of God of the Midwest (Vol.)	1	0.1
+93) Electronic ministries (Vol.)	1	0.1
+94) Not interpretable (Vol.)	2	0.2
+95) Name of congregation (Vol.)	3	0.3
+97) Pentecostal, not further specified (just a Pentecostal) (Vol.)	127	11.7
+99) Don't know/Refused (Vol.)	56	5.2
+Missing	34472
+
+
+50) Q17I
+IF PENTECOSTAL AND BLACK (Q.17=6 AND RACE=2), ASK: Which of the following Pentecostal churches, if any, do you identify with most closely? The Church of God in Christ, Church of God of the Apostolic Faith, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	261	16.571	33.104
+1) Church of God in Christ	122	46.7
+2) Church of God of the Apostolic Faith	39	14.9
+3) Assemblies of God (Vol.)	8	3.1
+4) Church of God (Cleveland TN) (Vol.)	3	1.1
+5) Four Square Gospel (or Four Square) (Vol.)	2	0.8
+6) Pentecostal Church of God (Vol.)	4	1.5
+7) Pentecostal Holiness Church (Vol.)	11	4.2
+8) Apostolic Pentecostal (Vol.)	18	6.9
+9) World Gospel Mission (Vol.)	1	0.4
+10) Church of God in Christ Holiness (Vol.)	1	0.4
+11) Hispanic Church (Vol.)	1	0.4
+12) New Testament Church of God (Vol.)	1	0.4
+13) Nondenominational, independent Pentecostal (Vol.)	8	3.1
+15) United Pentecostal Church International (Vol.)	1	0.4
+16) Full Gospel (Vol.)	1	0.4
+17) United House of Prayer for All People (Vol.)	1	0.4
+18) Church of God of Prophecy (Vol.)	2	0.8
+94) Not interpretable (Vol.)	1	0.4
+95) Name of congregation (Vol.)	1	0.4
+97) Pentecostal, not further specified (just a Pentecostal) (Vol.)	25	9.6
+99) Don't know/Refused (Vol.)	10	3.8
+Missing	35295
+
+
+51) Q17J
+IF EPISCOPALIAN OR ANGLICAN (Q.17=7), ASK: Which of the following Episcopalian or Anglican Churches, if any, do you identify with most closely? The Episcopal Church in the USA, the Anglican Church, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	706	13.296	31.91
+1) Episcopal Church in the USA	474	67.1
+2) Anglican Church (Church of England)	134	19.0
+3) Anglican Orthodox Church (Vol.)	5	0.7
+4) Reformed Episcopal Church (Vol.)	1	0.1
+5) Conservative Anglican (Vol.)	3	0.4
+6) Church of Ireland (Vol.)	1	0.1
+97) Episcopalian, not further specified (just Episcopalian) (Vol.)	44	6.2
+98) Anglican, not further specified (just Anglican) (Vol.)	19	2.7
+99) Don't know/Refused (Vol.)	25	3.5
+Missing	34850
+
+
+52) Q17K
+IF CHRISTIAN CHURCH, CHURCH OF CHRIST, DISCIPLES OF CHRIST (Q.17=8), ASK: Which of the following Christian churches, if any, do you identify with most closely? The Church of Christ, Disciples of Christ, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	776	7.957	24.556
+1) Church of Christ	564	72.7
+2) Disciples of Christ	137	17.7
+3) Christian Churches and Churches of Christ (Vol.)	21	2.7
+95) Name of congregation (Vol.)	1	0.1
+97) Christian Church, not further specified (Vol.)	34	4.4
+99) Don't know/Refused (Vol.)	19	2.4
+Missing	34780
+
+
+53) Q17L
+IF CONGREGATIONAL OR UNITED CHURCH OF CHRIST (Q.17=9), ASK: Which of the following congregational churches, if any, do you identify with most closely? The United Church of Christ, Conservative Congregational Christian, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	345	19.617	37.986
+1) United Church of Christ	248	71.9
+2) Conservative Congregational Christian	25	7.2
+4) National Association of Congregational Christian Churches (Vol.)	3	0.9
+5) Evangelical Congregational (Vol.)	1	0.3
+6) Independent Congregational Church (Vol.)	2	0.6
+94) Not interpretable (Vol.)	1	0.3
+97) Congregational, not further specified (just Congregationalist) (Vol.)	44	12.8
+99) Don't know/Refused (Vol.)	21	6.1
+Missing	35211
+
+
+54) Q17M
+IF HOLINESS (Q.17=10), ASK: Which of the following Holiness churches, if any, do you identify with most closely? The Church of the Nazarene, the Wesleyan Church, the Free Methodist Church, or something else?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	411	11.331	25.934
+1) Church of the Nazarene	103	25.1
+2) Wesleyan Church	42	10.2
+3) Free Methodist Church	103	25.1
+4) Christian and Missionary Alliance (Vol.)	23	5.6
+5) Church of God (Anderson, Indiana) (Vol.)	56	13.6
+6) Salvation Army (Vol.)	8	1.9
+7) Wesleyan Methodist Church (Vol.)	13	3.2
+8) Church of God of Findlay, OH (Vol.)	1	0.2
+10) Pilgrim Holiness Church (Vol.)	1	0.2
+11) Independent Holiness (Vol.)	12	2.9
+12) Apostolic Holiness Church (Vol.)	7	1.7
+13) World Gospel Mission, Holiness Missionary (Vol.)	2	0.5
+14) Free Holiness (Vol.)	1	0.2
+15) Holiness Baptist (Vol.)	4	1.0
+16) Church of God of Michigan (Vol.)	1	0.2
+95) Name of congregation (Vol.)	2	0.5
+97) Holiness, not further specified (just Holiness) (Vol.)	29	7.1
+99) Don't know/Refused (Vol.)	3	0.7
+Missing	35145
+
+
+55) Q17N
+IF REFORMED (Q.17=11), ASK: Which of the following Reformed churches, if any, do you identify with most closely? The Reformed Church in America, the Christian Reformed Church, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	106	15.368	33.439
+1) Reformed Church in America	44	41.5
+2) Christian Reformed Church	39	36.8
+3) Free Hungarian Reformed Church (Vol.)	1	0.9
+4) Congregational Union of Scotland (Vol.)	1	0.9
+5) Sovereign Grace (Vol.)	2	1.9
+6) United Reformed Churches of North America (Vol.)	1	0.9
+8) Evangelical Reformed (Vol.)	2	1.9
+9) Evangelical Association of Reformed and Congregational Churches (Vol.)	1	0.9
+97) Reformed, not further specified (just Reformed) (Vol.)	13	12.3
+99) Don't know/Refused (Vol.)	2	1.9
+Missing	35450
+
+
+56) Q17Q
+IF MORMON OR LATTER-DAY SAINTS (Q.16=3), ASK: Which of the following Mormon churches, if any, do you identify with most closely? The Church of Jesus Christ of the Latter-day Saints, the Community of Christ, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	581	3.83	16.231
+1) The Church of Jesus Christ of Latter-day Saints	556	95.7
+2) Community of Christ	8	1.4
+97) Mormon, not further specified (just a Mormon) (Vol.)	15	2.6
+99) Don't know/Refused (Vol.)	2	0.3
+Missing	34975
+
+
+57) Q17R
+IF ORTHODOX (Q.16=4), ASK: Which of the following Orthodox churches, if any, do you identify with most closely? The Greek Orthodox Church, Russian Orthodox, Orthodox Church in America, or some other church?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	363	8.826	22.822
+1) Greek Orthodox	168	46.3
+2) Russian Orthodox	69	19.0
+3) Orthodox Church in America	27	7.4
+4) Armenian Orthodox (Vol.)	16	4.4
+5) Eastern Orthodox (Vol.)	8	2.2
+6) Serbian Orthodox (Vol.)	13	3.6
+7) Rumanian Orthodox (Vol.)	3	0.8
+8) Syrian Orthodox (Vol.)	2	0.6
+10) Ukrainian Orthodox (Vol.)	3	0.8
+11) Antiochian Orthodox Church (Vol.)	6	1.7
+12) Albanian Orthodox (Vol.)	1	0.3
+13) Ethiopian Orthodox (Vol.)	6	1.7
+14) Coptic/Egyptian Orthodox (Vol.)	17	4.7
+15) Macedonian Orthodox (Vol.)	2	0.6
+95) Name of congregation (Vol.)	1	0.3
+97) Orthodox, not further specified (just Orthodox) (Vol.)	15	4.1
+99) Don't know/Refused (Vol.)	6	1.7
+Missing	35193
+
+
+58) Q17S
+IF JEWISH (Q.16=5), ASK: Which Jewish group do you identify with most closely? Reform, Conservative, Orthodox, or something else?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	682	12.339	30.172
+1) Reform	315	46.2
+2) Conservative	219	32.1
+3) Orthodox	53	7.8
+4) Reconstructionist (Vol.)	10	1.5
+5) Multiple traditions (Vol.)	3	0.4
+6) Jewish Renewal (Vol.)	1	0.1
+7) Post-denominational (Vol.)	3	0.4
+8) Traditional (Vol.)	2	0.3
+94) Not interpretable (Vol.)	2	0.3
+97) Jewish, not further specified (just Jewish) (Vol.)	48	7.0
+98) Culturally Jewish (Vol.)	13	1.9
+99) Don't know/Refused (Vol.)	13	1.9
+Missing	34874
+
+
+59) Q17T
+IF MUSLIM (Q.16=6), ASK: Which of the following Muslim groups, if any, do you identify with most closely? Sunni, Shia, or something else?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	116	25.595	41.707
+1) Sunni	62	53.4
+2) Shia	16	13.8
+3) Nation of Islam (Vol.)	3	2.6
+4) Moor (Vol.)	1	0.9
+5) World Islamic League (Vol.)	1	0.9
+6) Moorish Science Temple of America (Vol.)	1	0.9
+7) Wahhabism (Vol.)	1	0.9
+8) Orthodox (Vol.)	1	0.9
+9) Al-Islam (Vol.)	1	0.9
+97) Muslim, not further specified (just a Muslim) (Vol.)	22	19.0
+99) Don't know/Refused (Vol.)	7	6.0
+Missing	35440
+
+
+60) Q17U
+IF BUDDHIST (Q.16=7), ASK: Which of the following Buddhist groups, if any, do you identify with most closely? Theravada (such as Vipassana) Buddhism, Mahayana Buddhism (such as Zen), Vajrayana Buddhism (such as Tibetan), or something else?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	411	36.608	45.644
+1) Theravada (Vipassana) Buddhism	43	10.5
+2) Mahayana (Zen) Buddhism	128	31.1
+3) Vajrayana (Tibetan) Buddhism	70	17.0
+4) Nichiren Buddhism, Soka Gakki (SGI) (Vol.)	10	2.4
+5) Manjushri (Japanese) Buddhism (Vol.)	1	0.2
+6) American Buddhism (Vol.)	2	0.5
+7) Liberal interfaith Buddhism (Vol.)	4	1.0
+8) Jodo Shinshu (Vol.)	3	0.7
+9) Mahamaya (Vol.)	1	0.2
+10) Shaman Buddhist (Vol.)	1	0.2
+94) Not interpretable (Vol.)	3	0.7
+97) Buddhist, not further specified (just a Buddhist) (Vol.)	114	27.7
+99) Don't know/Refused (Vol.)	31	7.5
+Missing	35145
+
+
+61) Q17V
+IF HINDU (Q.16=8), ASK: Which of the following Hindu groups, if any, do you identify with most closely? Vaishnava Hinduism or Shaivite Hinduism, or is it something else?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	257	50.214	47.358
+1) Vaishnava Hinduism	51	19.8
+2) Shaivite Hinduism	47	18.3
+3) Shaktism Hinduism (Vol.)	3	1.2
+4) Jainism (Vol.)	8	3.1
+5) Kshatriya (Vol.)	1	0.4
+6) Vedanta (Vol.)	1	0.4
+7) Brahmin (Vol.)	3	1.2
+8) Liberal Hinduism (Vol.)	4	1.6
+9) Kali (Vol.)	1	0.4
+10) Sindhi (Vol.)	3	1.2
+11) Hari Krishna (Vol.)	2	0.8
+12) Multiple traditions (Vol.)	3	1.2
+13) BAPS (Vol.)	1	0.4
+94) Not interpretable (Vol.)	4	1.6
+97) Hindu, not further specified (just Hindu) (Vol.)	102	39.7
+98) Cultural Hindu (Vol.)	2	0.8
+99) Don't know/Refused (Vol.)	21	8.2
+Missing	35299
+
+
+62) Q18
+IF CHRISTIAN (Q.16=1-4, 13 OR CHR=1), ASK: Would you describe yourself as a 'born-again' or evangelical Christian, or not?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	28279	1.856	1.56
+1) Yes	12244	43.3
+2) No	14868	52.6
+9) Don't know/Refused (Vol.)	1167	4.1
+Missing	7277
+
+
+63) DENOM
+DENOM is a created variable that combines responses from Q.16-Q.17v into a single variable.  For Protestants who gave a vague affiliation, classifications were made based on responses to RACE and Q.18.  For details on how respondents were classified into Protestant traditions, see Appendix 2 of the Religious Landscape Survey report, 'Classification of Protestant Denominations.'
+RANGE: 101 to 9999
+	N	Mean	Std. Deviation
+Total	35556	1490.873	1335.925
+101) Southern Baptist Convention	2539	7.1
+102) Independent Baptist in the Evangelical Tradition	912	2.6
+103) Baptist General Conference; Swedish Baptist	21	0.1
+104) Baptist Missionary Association	64	0.2
+105) Conservative Baptist Association of America	24	0.1
+106) Free Will Baptist	75	0.2
+107) General Association of Regular Baptists	31	0.1
+108) American Baptist Association	2	0.0
+109) Baptist Bible Fellowship	3	0.0
+110) Primitive Baptist in the Evangelical Tradition	12	0.0
+111) Reformed Baptist (Calvinist)	5	0.0
+112) Fundamentalist Baptist in the Evangelical Tradition	12	0.0
+113) Seventh-Day Baptist	3	0.0
+114) Missionary Baptist in the Evangelical Tradition- not Baptist Missionary Association	1	0.0
+115) Baptist General Convention of Texas	4	0.0
+116) North American Baptist	3	0.0
+117) Slavic Evangelical Baptist Church	1	0.0
+118) Full Gospel Baptist Association	1	0.0
+119) Evangelical Baptist	1	0.0
+120) United Baptist Church	1	0.0
+121) Evangelical Free Baptist	1	0.0
+122) Electronic ministries	1	0.0
+131) Other Baptist denomination in the Evangelical Tradition	1	0.0
+132) Baptist not further specified (just a Baptist) in the Evangelical Tradition	183	0.5
+133) Baptist - Ambiguous affiliation in the Evangelical Tradition	107	0.3
+134) American Baptist Churches in the USA	411	1.2
+135) Cooperative Baptist Fellowship; Baptist Alliance	15	0.0
+136) Liberal/Progressive Baptist	2	0.0
+165) Baptist not further specified (just a Baptist) in the Mainline Tradition	124	0.3
+166) Baptist - Ambiguous affiliation in the Mainline Tradition	76	0.2
+167) National Baptist Convention	549	1.5
+168) Progressive Baptist Convention	75	0.2
+169) Independent Baptist in the Historically Black Protestant Tradition	121	0.3
+170) Black Baptist	9	0.0
+171) Christian Baptist Church of God	3	0.0
+172) Evangelical Baptist in the Historically Black Protestant Tradition	3	0.0
+173) Missionary Baptist in the Historically Black Protestant Tradition	51	0.1
+174) Full Gospel Baptist in the Historically Black Protestant Tradition	11	0.0
+175) Fundamentalist Baptist in the Historically Black Protestant Tradition	1	0.0
+176) Primitive Baptist in the Historically Black Protestant Tradition	4	0.0
+177) National/Progressive Baptist Convention	2	0.0
+178) International Baptist	1	0.0
+179) Baptist Bible Church in the Historically Black Protestant Tradition	4	0.0
+198) Baptist not further specified (just a Baptist) in the Historically Black Protestant Tradition	333	0.9
+199) Baptist - Ambiguous Affiliation in the Historically Black Protestant Tradition	111	0.3
+201) Primitive Methodist	2	0.0
+202) Congregational Methodist	1	0.0
+203) Traditional Methodist	2	0.0
+204) Evangelical Methodist	2	0.0
+205) Independent Methodist	4	0.0
+206) Missionary Methodist in the Evangelical Tradition	1	0.0
+232) Methodist not further specified (just a Methodist) in the Evangelical Tradition	30	0.1
+233) Methodist - Ambiguous Affiliation in the Evangelical Tradition	12	0.0
+234) United Methodist Church	2239	6.3
+235) Evangelical United Brethren	2	0.0
+265) Methodist not further specified (just a Methodist) in the Mainline Tradition	114	0.3
+266) Methodist - Ambiguous Affiliation in the Mainline Tradition	38	0.1
+267) African Methodist Episcopal	127	0.4
+268) African Methodist Episcopal Zion	20	0.1
+269) Christian Methodist Episcopal Church	31	0.1
+270) Black Methodist	1	0.0
+271) Reformed Methodist	1	0.0
+272) Missionary Methodist in the Historically Black Protestant Tradition	1	0.0
+298) Methodist not further specified (just a Methodist) in the Hist. Black Protestant Tradition	23	0.1
+299) Methodist - Ambiguous Affiliation in the Historically Black Protestant Tradition	6	0.0
+301) Nondenominational evangelical	413	1.2
+302) Nondenominational fundamentalist	103	0.3
+303) Nondenominational charismatic	172	0.5
+304) Nondenominational Protestant	1	0.0
+305) Nondenominational Christian	30	0.1
+306) Association of Bridge Churches	1	0.0
+308) Nondenominational electronic ministries	1	0.0
+309) Interdenominational in the Evangelical Tradition	186	0.5
+310) Community Church in the Evangelical Tradition	25	0.1
+311) Federated or union church in the Evangelical Tradition	1	0.0
+332) Nondenominational not further specified (just Nondenominational) in Evang. Tradition	183	0.5
+333) Nondenominational - Ambiguous affiliation in the Evangelical Tradition	61	0.2
+334) Interdenominational in the Mainline Tradition	102	0.3
+335) Community church in the Mainline Tradition	13	0.0
+336) Federated or union church in the Mainline Tradition	2	0.0
+338) Emergent church	1	0.0
+339) Liberal Nondenominational	1	0.0
+365) Nondenominational not further specified (just Nondenominational) in Mainline Tradition	150	0.4
+366) Nondenominational - Ambiguous affiliation in the mainline Tradition	37	0.1
+398) Nondenominational not further specified (just Nondenom.) in Hist. Black Prot. Tradition	45	0.1
+399) Nondenominational Protestant - Ambiguous Affiliation in Hist. Black Prot. Tradition	22	0.1
+401) Lutheran Church, Missouri Synod	588	1.7
+402) Lutheran Church, Wisconsin Synod	63	0.2
+403) Lutheran Brethren	3	0.0
+404) Church of the Lutheran Confession	1	0.0
+405) Free Lutheran	3	0.0
+406) Apostolic Lutheran Church in America	4	0.0
+407) Lutheran Congregations in Mission for Christ	1	0.0
+432) Lutheran not further specified (just a Lutheran) in the Evangelical Tradition	60	0.2
+433) Lutheran - Ambiguous affiliation in the Evangelical Tradition	17	0.0
+434) Evangelical Lutheran Church in America (ELCA)	869	2.4
+435) American Lutheran Church	14	0.0
+436) Latvian Evangelical Lutheran Church in America	2	0.0
+465) Lutheran not further specified (just a Lutheran) in the Mainline Tradition	229	0.6
+466) Lutheran - Ambiguous affiliation in the Mainline Tradition	72	0.2
+501) Presbyterian Church in America	168	0.5
+502) Associate Reformed Presbyterian	13	0.0
+503) Cumberland Presbyterian Church	11	0.0
+504) Orthodox Presbyterian	8	0.0
+505) Evangelical Presbyterian	12	0.0
+506) Reformed Presbyterian	3	0.0
+507) Congregational Presbyterian	1	0.0
+508) Bible Presbyterian Church	1	0.0
+509) World Presbyterian Board	1	0.0
+510) Conservative Presbyterian Church	1	0.0
+511) Independent Presbyterian	3	0.0
+512) Community Presbyterian Church in America	2	0.0
+532) Presbyterian not further specified (just a Presbyterian) in the Evangelical Tradition	51	0.1
+533) Presbyterian - Ambiguous affiliation in the Evangelical Tradition	45	0.1
+534) Presbyterian Church USA	544	1.5
+535) Scotch Presbyterian	2	0.0
+536) United Presbyterian	13	0.0
+537) Liberal Presbyterian	1	0.0
+539) Presbyterian Church of Canada	1	0.0
+564) Other Presbyterian in the Mainline Tradition	3	0.0
+565) Presbyterian not further specified (just a Presbyterian) in the Mainline Tradition	177	0.5
+566) Presbyterian - Ambiguous affiliation in the Mainline Tradition	103	0.3
+601) Assemblies of God	480	1.3
+602) Church of God Cleveland Tennessee	124	0.3
+603) Four Square Gospel	28	0.1
+604) Pentecostal Church of God	32	0.1
+605) Pentecostal Holiness Church	54	0.2
+606) Assembly of Christian Churches	9	0.0
+608) Church of God of Prophecy	5	0.0
+609) Vineyard Fellowship	4	0.0
+610) Open Bible Standard Churches	3	0.0
+611) Full Gospel in the Evangelical Tradition	12	0.0
+612) Calvary Chapel	9	0.0
+613) Apostolic Pentecostal in the Evangelical Tradition	24	0.1
+614) Church of God not further specified	7	0.0
+615) Hispanic Pentecostal in the Evangelical Tradition	9	0.0
+616) Nondenominational, Independent Pentecostal in the Evangelical Tradition	37	0.1
+617) Missionary church	2	0.0
+618) Elim Fellowship	1	0.0
+619) International Pentecostal Church of Christ	2	0.0
+620) Evangelical Pentecostal	4	0.0
+621) Church of God of Kentucky	1	0.0
+622) Church of God of the Midwest	1	0.0
+623) Pentecostal Electronic ministries	1	0.0
+624) Church of God of the Apostolic Faith	52	0.1
+632) Pentecostal not further specified (just a Pentecostal) in the Evangelical Tradition	127	0.4
+633) Pentecostal- Ambiguous affiliation in the Evangelical Tradition	61	0.2
+667) Church of God in Christ	160	0.4
+669) Apostolic Pentecostal in the Historically Black Protestant Tradition	18	0.1
+670) World Gospel Mission	1	0.0
+671) Church of God in Christ Holiness	1	0.0
+672) Hispanic Pentecostal in the Historically Black Protestant Tradition	1	0.0
+673) New Testament Church of God	1	0.0
+674) Nondenominational, Independent Pentecostal in the Hist. Black Protestant Tradition	8	0.0
+676) United Pentecostal Church International	27	0.1
+677) Full Gospel in the Historically Black Protestant Tradition	1	0.0
+678) United House of Prayer for All People	1	0.0
+698) Pentecostal not further specified (just a Pentecostal) in the Hist. Black Prot. Tradition\	25	0.1
+699) Pentecostal- Ambiguous affiliation in the Historically Black Protestant Tradition	12	0.0
+701) Anglican Orthodox Church	5	0.0
+702) Reformed Episcopal Church	1	0.0
+703) Conservative Anglican	3	0.0
+732) Anglican not further specified (just an Episcopalian) in the Evangelical Tradition	20	0.1
+733) Anglican - Ambiguous affiliation in the Evangelical Tradition	5	0.0
+734) Episcopal Church in the USA	474	1.3
+735) Anglican Church (Church of England)	134	0.4
+736) Church of Ireland	1	0.0
+765) Anglican not further specified (just an Episcopalian) in the Mainline Tradition	43	0.1
+766) Anglican - Ambiguous affiliation in the Mainline Tradition	20	0.1
+801) Church of Christ	564	1.6
+802) Christian Churches and Churches of Christ	21	0.1
+832) Restorationist not further specified in the Evangelical Tradition	18	0.1
+833) Restorationist - Ambiguous affiliation in the Evangelical Tradition	16	0.0
+834) Disciples of Christ	137	0.4
+865) Restorationist not further specified in the Mainline Tradition	16	0.0
+866) Restorationist - Ambiguous affiliation in the Mainline Tradition	4	0.0
+901) Conservative Congregational Christian	25	0.1
+903) National Association of Congregational Christian Churches	3	0.0
+904) Evangelical Congregational	1	0.0
+905) Independent Congregational Church	2	0.0
+932) Congregationalist not further specified (just a Congregationalist) in Evang. Tradition	10	0.0
+933) Congregationalist - Ambiguous affiliation in the Evangelical Tradition	4	0.0
+934) United Church of Christ	248	0.7
+965) Congregationalist not further specified (just a Congregationalist) in Mainline Tradition	34	0.1
+966) Congregationalist - Ambiguous affiliation in the Mainline Tradition	18	0.1
+1001) Church of the Nazarene	103	0.3
+1002) Wesleyan Church	42	0.1
+1003) Free Methodist Church	103	0.3
+1004) Christian and Missionary Alliance/Alliance	23	0.1
+1005) Church of God (Anderson, Indiana)	56	0.2
+1006) Salvation Army	8	0.0
+1007) Wesleyan Methodist Church	13	0.0
+1008) Church of God of Findlay, OH	1	0.0
+1010) Pilgrim Holiness Church	1	0.0
+1011) World Gospel Mission/Holiness Missionary	2	0.0
+1012) Free Holiness	1	0.0
+1013) Church of God of Michigan	1	0.0
+1032) Holiness not further specified (just Holiness) in the Evangelical Tradition	16	0.0
+1033) Holiness - Ambiguous affiliation in the Evangelical Tradition	4	0.0
+1067) Independent Holiness in the Historically Black Protestant Tradition	12	0.0
+1068) Apostolic Holiness Church	7	0.0
+1069) Holiness Baptist	4	0.0
+1098) Holiness not further specified (just Holiness) in the Historically Black Prot. Tradition	13	0.0
+1099) Holiness - Ambiguous affiliation in the Historically Black Protestant Tradition	1	0.0
+1101) Christian Reformed Church	39	0.1
+1102) Sovereign Grace	2	0.0
+1103) United Reformed Churches of North America	1	0.0
+1104) Evangelical Reformed	2	0.0
+1105) Evangelical Association of Reformed and Congregational Churches	1	0.0
+1132) Reformed not further specified (just Reformed) in the Evangelical Tradition	9	0.0
+1133) Reformed - Ambiguous affiliation in the Evangelical Tradition	1	0.0
+1134) Reformed Church in America	44	0.1
+1135) Free Hungarian Reformed Church	1	0.0
+1136) Congregational Union of Scotland	1	0.0
+1165) Reformed not further specified (just Reformed) in the Mainline Tradition	4	0.0
+1166) Reformed - Ambiguous affiliation in the Mainline Tradition	1	0.0
+1201) Seventh-Day Adventist	135	0.4
+1202) Advent Christian	1	0.0
+1203) Sacred Name Churches (e.g., Yahweh Assembly, Yahwists)	4	0.0
+1204) Worldwide Church of God	4	0.0
+1205) Church of God in Abrahamic Faith	2	0.0
+1206) Church of God of the 7th Day	1	0.0
+1207) Church of God General Conference	3	0.0
+1208) Philadelphia Church of God	1	0.0
+1302) Brethren in Christ	3	0.0
+1303) Brethren (not further specified) in the Evangelical Tradition	13	0.0
+1304) Mennonite Brethren	2	0.0
+1307) Mennonite (not further specified)	31	0.1
+1308) Amish	4	0.0
+1310) United Brethren in Christ/United Brethren	5	0.0
+1311) Apostolic Christian Church	2	0.0
+1334) Church of the Brethren	15	0.0
+1335) Moravian Church	9	0.0
+1366) Brethren (not further specified) in the Mainline Tradition	9	0.0
+1401) Evangelical Covenant Church	10	0.0
+1402) Evangelical Free Church	18	0.1
+1403) Pietist	1	0.0
+1404) Evangelical Free Mission Church	1	0.0
+1405) Church of God Winebrenner Fellowship	1	0.0
+1534) Society of Friends	4	0.0
+1535) Friends, Quaker (not further specified)	41	0.1
+1601) Evangelical (not further specified)	43	0.1
+1602) Born again/Bible Believer	9	0.0
+1603) Evangelical Bible Church	1	0.0
+1606) Bible/Gospel/Missionary churches	34	0.1
+1607) Fundamentalist (not further specified)	3	0.0
+1608) Charismatic/Spirit-filled	3	0.0
+1609) Electronic ministries	3	0.0
+1801) Protestant non-specific in the Evangelical Tradition	619	1.7
+1834) Protestant non-specific/other in the Mainline Tradition	853	2.4
+1835) Metropolitan Community Church	2	0.0
+1867) Protestant non-specific in the Historically Black Protestant Tradition	147	0.4
+2000) Catholic	8054	22.7
+2101) Church of Jesus Christ of Latter-day Saints	556	1.6
+2102) Community of Christ	8	0.0
+2132) Mormon not further specified	15	0.0
+2133) Mormon - ambiguous affiliation	2	0.0
+2201) Greek Orthodox	168	0.5
+2202) Russian Orthodox	69	0.2
+2203) Orthodox Church in America	27	0.1
+2204) Armenian Orthodox	16	0.0
+2205) Eastern Orthodox	8	0.0
+2206) Serbian Orthodox	13	0.0
+2207) Rumanian Orthodox	3	0.0
+2208) Syrian Orthodox	2	0.0
+2210) Ukrainian Orthodox	3	0.0
+2211) Antiochian Orthodox Church	6	0.0
+2212) Albanian Orthodox	1	0.0
+2213) Ethiopian Orthodox	6	0.0
+2214) Coptic/Egyptian Orthodox Church	17	0.0
+2215) Macedonian Orthodox	2	0.0
+2232) Orthodox not further specified (just Orthodox)	15	0.0
+2233) Orthodox ambiguous affiliation	7	0.0
+2301) Christian Science	16	0.0
+2302) Religious science	19	0.1
+2304) Spiritualist	19	0.1
+2305) Unity/Unity Church/Christ Church Unity	26	0.1
+2309) Metaphysical	9	0.0
+2401) Jehovah's Witness	213	0.6
+2402) International Bible Students	2	0.0
+2501) Unification Church	1	0.0
+2502) Orthodox Lutheran Church (Lutheran Church/Catholic Rite)	1	0.0
+2503) Hebrew Israelite/African Hebrew Israelite	1	0.0
+2504) Messianic Jew	11	0.0
+2505) New Apostolic Church	3	0.0
+2506) Mixed Christians (e.g., Catholic AND Protestant affiliation)	6	0.0
+2507) Mixed Christians and non-Christians (e.g., Protestant AND Buddhist)	16	0.0
+2508) Indian Shaker Church	1	0.0
+2601) Reform Jewish	315	0.9
+2602) Conservative Jewish	219	0.6
+2603) Orthodox Jewish	53	0.1
+2604) Reconstructionist Jewish	10	0.0
+2605) Jewish - Mulitple traditions	3	0.0
+2606) Jewish Renewal	1	0.0
+2607) Post Denominational Jewish	3	0.0
+2608) Traditional Jewish	2	0.0
+2609) Culturally Jewish	13	0.0
+2632) Jewish not further specified (just Jewish)	48	0.1
+2633) Jewish - ambiguous affiliation	15	0.0
+2701) Sunni	62	0.2
+2702) Shia	16	0.0
+2703) Nation of Islam/Black Muslim	3	0.0
+2704) Moor	1	0.0
+2705) World Islamic League	1	0.0
+2706) Moorish Science Temple of America	1	0.0
+2707) Wahhabism	1	0.0
+2708) Orthodox Muslim	1	0.0
+2709) Al-Islam	1	0.0
+2732) Muslim not further specified (just a Muslim)	22	0.1
+2733) Muslim - ambiguous affiliation	7	0.0
+2801) Theravada (Vipassana) Buddhism	43	0.1
+2802) Mahayana (Zen) Buddhism	128	0.4
+2803) Vajrayana (Tibetan) Buddhism	70	0.2
+2804) Nichiren Buddhism, Soka Gakki (SGI)	10	0.0
+2805) Manjushri (Japanese) Buddhism	1	0.0
+2806) American Buddhism	2	0.0
+2807) Liberal interfaith Buddhism	4	0.0
+2808) Jodo Shinshu	3	0.0
+2809) Mahamaya	1	0.0
+2810) Shaman Buddhist	1	0.0
+2832) Buddhist not further specified (just a Buddhist)	114	0.3
+2833) Buddhist ambiguous affiliation	34	0.1
+2901) Vaishnava Hinduism	51	0.1
+2902) Shaivite Hinduism	47	0.1
+2903) Shaktism Hinduism	3	0.0
+2904) Jainism	8	0.0
+2905) Kshatriya	1	0.0
+2906) Vedanta	1	0.0
+2907) Brahmin	3	0.0
+2908) Liberal Hinduism	4	0.0
+2909) Kali	1	0.0
+2910) Sindhi	3	0.0
+2911) Hari Krishna	2	0.0
+2912) Hindu - Multiple traditions	3	0.0
+2913) BAPS	1	0.0
+2914) Cultural Hindu	2	0.0
+2932) Hindu not further specified (just a Hindu)	102	0.3
+2933) Hindu ambiguous affiliation	25	0.1
+3001) New Age	4	0.0
+3002) Wica (Wiccan)	39	0.1
+3003) Pagan	43	0.1
+3004) Asatru	2	0.0
+3005) Druid	4	0.0
+3006) Scientology	4	0.0
+3007) New Thought	2	0.0
+3008) Theosophy	1	0.0
+3009) Pantheist	10	0.0
+3010) Transcendental meditation/Meditation	4	0.0
+3011) Eckankar	4	0.0
+3012) Satanism	1	0.0
+3034) Unitarian (Universalist)	154	0.4
+3035) Humanist	6	0.0
+3036) Deist	18	0.1
+3037) Liberal faith	24	0.1
+3038) Self realization	1	0.0
+3039) Nihilist	1	0.0
+3040) Spiritual but not religious	65	0.2
+3041) Eclectic/Bit of everything/Own beliefs	28	0.1
+3067) Native American Religions	34	0.1
+3101) Bahai	9	0.0
+3104) Shinto	2	0.0
+3105) Tao	7	0.0
+3106) Rastafarian	4	0.0
+3107) Sikh	4	0.0
+3108) Zoroastrianism	4	0.0
+3110) Siddhayoga	2	0.0
+3111) Shamanism (non-Western)	2	0.0
+3112) Animism	1	0.0
+3113) Mixed non-Christians	7	0.0
+3201) Atheist	515	1.4
+3202) Agnostic	826	2.3
+3203) Nothing in particular	3707	10.4
+9999) Don't know/refused (no information on religious affiliation)	272	0.8
+
+
+64) FAMILY
+FAMILY is a created variable that combines categories from DENOM into a reduced set of categories.
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	35556	101.358	126.104
+1) Baptist in the Evangelical Tradition	4008	11.3
+2) Methodist in the Evangelical Tradition	54	0.2
+3) Nondenominational Protestant in the Evangelical Tradition	1177	3.3
+4) Lutheran in the Evangelical Tradition	740	2.1
+5) Presbyterian in the Evangelical Tradition	320	0.9
+6) Pentecostal in the Evangelical Tradition	1089	3.1
+7) Anglican/Episcopalian in the Evangelical Tradition	34	0.1
+8) Restorationist in the Evangelical Tradition	619	1.7
+9) Congregationalist in the Evangelical Tradition	45	0.1
+10) Holiness in the Evangelical Tradition	374	1.1
+11) Reformed in the Evangelical Tradition	55	0.2
+12) Adventist in the Evangelical Tradition	151	0.4
+13) Anabaptist in the Evangelical Tradition	60	0.2
+14) Pietist in the Evangelical Tradition	31	0.1
+16) Other Evangelical/Fundamentalist in the Evangelical Tradition	96	0.3
+18) Protestant non-specific in the Evangelical Tradition	619	1.7
+34) Baptist in the Mainline Tradition	628	1.8
+35) Methodist in the Mainline Tradition	2393	6.7
+36) Nondenominational Protestant in the Mainline Tradition	306	0.9
+37) Lutheran in the Mainline Tradition	1186	3.3
+38) Presbyterian in the Mainline Tradition	844	2.4
+39) Anglican/Episcopalian in the Mainline Tradition	672	1.9
+40) Restorationist in the Mainline Tradition	157	0.4
+41) Congregationalist in the Mainline Tradition	300	0.8
+42) Reformed in the Mainline Tradition	51	0.1
+43) Anabaptist in the Mainline Tradition	33	0.1
+44) Friends in the Mainline Tradition	45	0.1
+45) Protestant other/non-specific in the Mainline Tradition	855	2.4
+67) Baptist in the Historically Black Protestant Tradition	1278	3.6
+68) Methodist in the Historically Black Protestant Tradition	210	0.6
+69) Pentecostal in the Historically Black Protestant Tradition	256	0.7
+70) Holiness in the Historically Black Protestant Tradition	37	0.1
+71) Nondenominational Protestant in the Historically Black Protestant Tradition	67	0.2
+72) Protestant non-specific in the Historically Black Protestant Tradition	147	0.4
+101) Catholic	8054	22.7
+102) Mormon	581	1.6
+103) Orthodox	363	1.0
+104) Jehovah's Witness	215	0.6
+105) Metaphysical	89	0.3
+106) Other Christian	40	0.1
+201) Jewish	682	1.9
+202) Muslim	116	0.3
+203) Buddhist	411	1.2
+204) Hindu	257	0.7
+205) Other world religions	42	0.1
+206) Unitarians and other liberal faiths	297	0.8
+207) New Age	118	0.3
+208) Native American religions	34	0.1
+301) Atheist	515	1.4
+302) Agnostic	826	2.3
+303) Nothing in particular	3707	10.4
+999) Don't know/Refused (no information on religious affiliation)	272	0.8
+
+
+65) RELTRAD
+RELTRAD is a created variable that combines categories from FAMILY into a reduced set of categories. These are the main religious tradition categories used throughout the Religious Landscape Survey reports.
+RANGE: 1100 to 900000
+	N	Mean	Std. Deviation
+Total	35556	28770.619	84366.104
+1100) Evangelical Protestant Churches	9472	26.6
+1200) Mainline Protestant Churches	7470	21.0
+1300) Historically Black Protestant Churches	1995	5.6
+10000) Catholic	8054	22.7
+20000) Mormon	581	1.6
+30000) Orthodox	363	1.0
+40001) Jehovah's Witness	215	0.6
+40002) Other Christian	129	0.4
+50000) Jewish	682	1.9
+60000) Muslim	116	0.3
+70000) Buddhist	411	1.2
+80000) Hindu	257	0.7
+90001) Other world religions	42	0.1
+90002) Other faiths	449	1.3
+100000) Unaffiliated	5048	14.2
+900000) Don't know/Refused (no information on religious affiliation)	272	0.8
+
+
+66) PROTFAM
+PROTFAM is a created variable that combines categories from FAMILY into a reduced set of categories.
+RANGE: 0 to 18
+	N	Mean	Std. Deviation
+Total	35556	2.583	4.345
+0) Not Protestant	16619	46.7
+1) Baptist	5914	16.6
+2) Methodist	2657	7.5
+3) Non-denominational Protestant	1550	4.4
+4) Lutheran	1926	5.4
+5) Presbyterian	1164	3.3
+6) Pentecostal	1345	3.8
+7) Anglican/Episcopalian	706	2.0
+8) Restorationist	776	2.2
+9) Congregationalist	345	1.0
+10) Holiness	411	1.2
+11) Reformed	106	0.3
+12) Adventist	151	0.4
+13) Anabaptist	93	0.3
+14) Pietist	31	0.1
+15) Friends	45	0.1
+16) Other Evangelical/Fundamentalist	96	0.3
+18) Protestant, non-specific	1621	4.6
+
+
+67) Q19A
+IF CHRISTIAN (Q.16=1-4, 13 OR CHR=1), ASK: And would you describe yourself as a Pentecostal (IF q.16=2: Catholic/IF q.16=1, 3, 4, 13 or CHR=1: Christian), or not?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	28279	2.392	1.888
+1) Yes	3439	12.2
+2) No	22764	80.5
+9) Don't know/Refused (Vol.)	2076	7.3
+Missing	7277
+
+
+68) Q19B
+IF CHRISTIAN (Q.16=1-4, 13 OR CHR=1), ASK: And would you describe yourself as a Charismatic (IF Q.16=2: Catholic/IF Q.16=1, 3, 4, 13 or CHR=1: Christian), or not?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	28279	2.603	2.379
+1) Yes	6360	22.5
+2) No	18573	65.7
+9) Don't know/Refused (Vol.)	3346	11.8
+Missing	7277
+
+
+69) Q20
+Aside from weddings and funerals, how often do you attend religious services... more than once a week, once a week, once or twice a month, a few times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.24	1.673
+1) More than once a week	5792	16.3
+2) Once a week	9127	25.7
+3) Once or twice a month	5246	14.8
+4) A few times a year	6185	17.4
+5) Seldom	5354	15.1
+6) Never	3592	10.1
+9) Don't know/Refused (Vol.)	260	0.7
+
+
+70) Q21
+How important is religion in your life - very important, somewhat important, not too important, or not at all important?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.714	1.15
+1) Very important	20547	57.8
+2) Somewhat important	9092	25.6
+3) Not too important	3114	8.8
+4) Not at all important	2468	6.9
+9) Don't know/Refused (Vol.)	335	0.9
+
+
+71) Q27
+IF WORSHIP MORE THAN SELDOM (Q.20=1-4), ASK: About how many people belong to the church or house of worship where you attend religious services most often? Just your best estimate will do. Would you say . . 
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26350	2.444	1.432
+1) Less than 100	5070	19.2
+2) Between 100 and 500	11815	44.8
+3) Between 500 and 2000	5962	22.6
+4) More than 2000	2744	10.4
+9) Don't know/Refused (Vol.)	759	2.9
+Missing	9206
+
+
+72) Q28A
+IF WORSHIP MORE THAN SELDOM (Q.20=1-4), ASK: And still thinking about the church or house of worship where you attend religious services most often, please tell me how often, if ever, you do each of the following.  How often do you participate in a choir or other musical program there? Would you say at least once a week, once or twice a month, several times a year, seldom or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26350	4.255	1.434
+1) At least once a week	3215	12.2
+2) Once or twice a month	986	3.7
+3) Several times a year	1055	4.0
+4) Seldom	2214	8.4
+5) Never	18752	71.2
+9) Don't know/Refused (Vol.)	128	0.5
+Missing	9206
+
+
+73) Q28B
+IF WORSHIP MORE THAN SELDOM (Q.20=1-4), ASK: And still thinking about the church or house of worship where you attend religious services most often, please tell me how often, if ever, you do each of the following.  How often do you do community volunteer work through your place of worship? Would you say at least once a week, once or twice a month, several times a year, seldom or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26350	3.523	1.462
+1) At least once a week	3012	11.4
+2) Once or twice a month	4002	15.2
+3) Several times a year	5374	20.4
+4) Seldom	4924	18.7
+5) Never	8838	33.5
+9) Don't know/Refused (Vol.)	200	0.8
+Missing	9206
+
+
+74) Q28C
+IF WORSHIP MORE THAN SELDOM (Q.20=1-4), ASK: And still thinking about the church or house of worship where you attend religious services most often, please tell me how often, if ever, you do each of the following.  How often do you work with children or youth there? Would you say at least once a week, once or twice a month, several times a year, seldom or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26350	3.783	1.551
+1) At least once a week	4056	15.4
+2) Once or twice a month	2219	8.4
+3) Several times a year	2733	10.4
+4) Seldom	4290	16.3
+5) Never	12907	49.0
+9) Don't know/Refused (Vol.)	145	0.6
+Missing	9206
+
+
+75) Q28D
+IF WORSHIP MORE THAN SELDOM (Q.20=1-4), ASK: And still thinking about the church or house of worship where you attend religious services most often, please tell me how often, if ever, you do each of the following.  How often do you participate in social activities, such as meals, club meetings, or other gatherings there? Would you say at least once a week, once or twice a month, several times a year, seldom or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26350	3.064	1.43
+1) At least once a week	3933	14.9
+2) Once or twice a month	6702	25.4
+3) Several times a year	5637	21.4
+4) Seldom	4494	17.1
+5) Never	5437	20.6
+9) Don't know/Refused (Vol.)	147	0.6
+Missing	9206
+
+
+76) Q29
+Are you or your family official members of a local church or house of worship?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.414	0.806
+1) Yes	22635	63.7
+2) No	12663	35.6
+9) Don't know/Refused (Vol.)	258	0.7
+
+
+77) Q30
+Do you believe in God or a universal spirit?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.21	1.093
+1) Yes	32913	92.6
+2) No	1643	4.6
+3) Other (Vol.)	360	1.0
+9) Don't know/Refused (Vol.)	640	1.8
+
+
+78) Q31
+IF BELIEVE IN GOD/UNIVERSAL SPIRIT (Q.30=1), ASK: How certain are you about this belief? Are you absolutely certain, fairly certain, not too certain, or not at all certain?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	32913	1.316	0.855
+1) Absolutely certain	25667	78.0
+2) Fairly certain	5816	17.7
+3) Not too certain	915	2.8
+4) Not at all certain	274	0.8
+9) Don't know/Refused (Vol.)	241	0.7
+Missing	2643
+
+
+79) Q32
+IF BELIEVE IN GOD/UNIVERSAL SPIRIT (Q.30=1), ASK: Which comes closest to your view of God? God is a person with whom people can have a relationship or God is an impersonal force?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	32913	1.653	1.557
+1) God is a person	21589	65.6
+2) God is an impersonal force	8583	26.1
+3) Both/neither/other (Vol.)	1503	4.6
+9) Don't know/Refused (Vol.)	1238	3.8
+Missing	2643
+
+
+80) Q33
+Do you believe in life after death?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.741	1.995
+1) Yes	26451	74.4
+2) No	6179	17.4
+3) Other (Vol.)	539	1.5
+9) Don't know/Refused (Vol.)	2387	6.7
+
+
+81) Q34
+IF BELIEVE IN LIFE AFTER DEATH (Q.33=1), ASK: How certain are you about this belief? Are you absolutely certain, fairly certain, not too certain, or not at all certain?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26451	1.426	0.906
+1) Absolutely certain	18305	69.2
+2) Fairly certain	6501	24.6
+3) Not too certain	1189	4.5
+4) Not at all certain	253	1.0
+9) Don't know/Refused (Vol.)	203	0.8
+Missing	9105
+
+
+82) Q34A
+IF BUDDHIST (Q.16=7), ASK: Do you believe in nirvana, the ultimate state transcending pain and desire in which individual consciousness ends?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	411	2.496	2.858
+1) Yes	258	62.8
+2) No	81	19.7
+3) Other (Vol.)	7	1.7
+9) Don't know/Refused (Vol.)	65	15.8
+Missing	35145
+
+
+83) Q34B
+IF BELIEVE IN NIRVANA (Q.34a=1), ASK: How certain are you about this belief? Are you absolutely certain, fairly certain, not too certain, or not at all certain?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	258	1.733	0.888
+1) Absolutely certain	102	39.5
+2) Fairly certain	136	52.7
+3) Not too certain	17	6.6
+4) Not at all certain	1	0.4
+9) Don't know/Refused (Vol.)	2	0.8
+Missing	35298
+
+
+84) Q34C
+IF HINDU (Q.16=8), ASK: Do you believe in reincarnation, that people will be reborn in this world again and again?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	257	2.035	2.244
+1) Yes	157	61.1
+2) No	72	28.0
+3) Other (Vol.)	5	1.9
+9) Don't know/Refused (Vol.)	23	8.9
+Missing	35299
+
+
+85) Q34D
+IF BELIEVE IN REINCARNATION (Q.34c=1), ASK: How certain are you about this belief? Are you absolutely certain, fairly certain, not too certain, or not at all certain?
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	157	1.573	0.736
+1) Absolutely certain	89	56.7
+2) Fairly certain	47	29.9
+3) Not too certain	20	12.7
+4) Not at all certain	1	0.6
+Missing	35399
+
+
+86) Q35
+Do you think there is a heaven, where people who have led good lives are eternally rewarded?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.752	1.946
+1) Yes	25775	72.5
+2) No	6275	17.6
+3) Other (Vol.)	1264	3.6
+9) Don't know/Refused (Vol.)	2242	6.3
+
+
+87) Q36
+Do you think there is a hell, where people who have led bad lives and die without being sorry are eternally punished?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.058	2.196
+1) Yes	20461	57.5
+2) No	10938	30.8
+3) Other (Vol.)	1095	3.1
+9) Don't know/Refused (Vol.)	3062	8.6
+
+
+88) Q37
+Which comes closest to your view? [Holy book: If Christian or no Q.16ion (Q.16=1-4, 9, 10, 12, 13 OR CHR=1) insert 'the Bible'; If Jewish (Q.16=5), insert 'the Torah'; If Muslim (Q.16=6), insert, 'the Koran'; If other non-Christian affiliations (Q.16=7,8,14 OR (Q.16=11 AND CHR=2,9)), insert 'the Holy Scripture'; IF DK/REF IN RELIGION (Q.16=99) AND CHR=2,9, insert 'the Bible']
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.716	1.617
+1) [Holy book] is the word of God	22243	62.6
+2) [Holy book] is a book written by men and is not the word of God	9963	28.0
+3) Other (Vol.)	1887	5.3
+9) Don't know/Refused (Vol.)	1463	4.1
+
+
+89) Q38
+IF BELIEVE HOLY BOOK IS WORD OF GOD (Q.37=1), ASK: And would you say that . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	22243	1.736	1.391
+1) [Holy book] is to be taken literally, word for word	11149	50.1
+2) Not everything in [Holy book] should be taken literally, word for word	9841	44.2
+3) Other (Vol.)	582	2.6
+9) Don't know/Refused (Vol.)	671	3.0
+Missing	13313
+
+
+90) Q39A
+Here are a few statements. For each one, please tell me if you completely agree with it, mostly agree with it, mostly disagree with it, or completely disagree with it. Miracles still occur today as in ancient times.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.042	1.592
+1) Completely agree	16344	46.0
+2) Mostly agree	11446	32.2
+3) Mostly disagree	3658	10.3
+4) Completely disagree	2913	8.2
+9) Don't know/Refused (Vol.)	1195	3.4
+
+
+91) Q39B
+Angels and demons are active in the world.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.415	1.886
+1) Completely agree	13671	38.4
+2) Mostly agree	10059	28.3
+3) Mostly disagree	4763	13.4
+4) Completely disagree	5153	14.5
+9) Don't know/Refused (Vol.)	1910	5.4
+
+
+92) Q39C
+Religion causes more problems in society than it solves.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.125	1.601
+1) Completely agree	4903	13.8
+2) Mostly agree	6922	19.5
+3) Mostly disagree	9881	27.8
+4) Completely disagree	12385	34.8
+9) Don't know/Refused (Vol.)	1465	4.1
+
+
+93) Q40Z
+IF HAS A RELIGIOUS AFFILIATION (Q.16=1-8, 11, 13-14 OR CHR=1), ASK: Now, as I read a pair of statements, tell me whether the FIRST statement or the SECOND statement comes closer to your own views even if neither is exactly right. My religion is the one, true faith leading to eternal life, OR many religions can lead to eternal life.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	30236	2.071	1.446
+1) My religion is the one, true faith leading to eternal life	6617	21.9
+2) Many religions can lead to eternal life	21701	71.8
+3) Neither/Both equally (Vol.)	775	2.6
+9) Don't know/Refused (Vol.)	1143	3.8
+Missing	5320
+
+
+94) Q40B
+IF HAS A RELIGIOUS AFFILIATION (Q.16=1-8, 11, 13-14 OR CHR=1), ASK: Now, as I read a pair of statements, tell me whether the FIRST statement or the SECOND statement comes closer to your own views even if neither is exactly right. There is only ONE true way to interpret the teachings of my religion, OR there is MORE than one true way to interpret the teachings of my religion.
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	30236	2.007	1.457
+1) There is only ONE true way to interpret the teachings of my religion	8079	26.7
+2) There is MORE than one true way to interpret the teachings of my religion	20691	68.4
+3) Neither/Both equally (Vol.)	328	1.1
+9) Don't know/Refused (Vol.)	1138	3.8
+Missing	5320
+
+
+95) Q40C
+IF HAS A RELIGIOUS AFFILIATION (Q.16=1-8, 11, 13-14 OR CHR=1), ASK: Thinking about your religion, which of the following statements comes CLOSEST to your view? My church or denomination should . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	30236	2.209	2.025
+1) Preserve its traditional beliefs and practices	13244	43.8
+2) Adjust traditional beliefs and practices in light of new circumstances	10963	36.3
+3) Adopt modern beliefs and practices	3390	11.2
+4) Other (Vol.)	459	1.5
+9) Don't know/Refused (Vol.)	2180	7.2
+Missing	5320
+
+
+96) Q41
+People practice their religion in different ways.  Outside of attending religious services, do you pray several times a day, once a day, a few times a week, once a week, a few times a month, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.834	2.154
+1) Several times a day	13981	39.3
+2) Once a day	7157	20.1
+3) A few times a week	4899	13.8
+4) Once a week	890	2.5
+5) A few times a month	1873	5.3
+6) Seldom	3649	10.3
+7) Never	2511	7.1
+9) Don't know/Refused (Vol.)	596	1.7
+
+
+97) Q42A
+Please tell me how often you do each of the following. How often do you participate in prayer groups, Scripture study groups or religious education programs - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.519	1.74
+1) At least once a week	8407	23.6
+2) Once or twice a month	3086	8.7
+3) Several times a year	2830	8.0
+4) Seldom	5671	15.9
+5) Never	15170	42.7
+9) Don't know/Refused (Vol.)	392	1.1
+
+
+98) Q42B
+How often do you read scripture outside of religious services - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.984	1.815
+1) At least once a week	12777	35.9
+2) Once or twice a month	3543	10.0
+3) Several times a year	2904	8.2
+4) Seldom	6030	17.0
+5) Never	9827	27.6
+9) Don't know/Refused (Vol.)	475	1.3
+
+
+99) Q42C
+How often do you meditate - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.989	2.025
+1) At least once a week	15033	42.3
+2) Once or twice a month	2613	7.3
+3) Several times a year	1517	4.3
+4) Seldom	4282	12.0
+5) Never	11165	31.4
+9) Don't know/Refused (Vol.)	946	2.7
+
+
+100) Q42D
+IF HAS A RELIGIOUS AFFILIATION (Q.16=1-8, 11, 13-14 OR CHR=1): How often do you share your faith with non-believers or people from other religious backgrounds - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	30236	3.323	1.8
+1) At least once a week	6655	22.0
+2) Once or twice a month	4048	13.4
+3) Several times a year	4450	14.7
+4) Seldom	6910	22.9
+5) Never	7209	23.8
+9) Don't know/Refused (Vol.)	964	3.2
+Missing	5320
+
+
+101) Q42E
+IF CHRISTIAN (Q.16=1-4, 13 OR CHR=1), ASK: How often do you speak or pray in tongues - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	28279	4.704	1.463
+1) At least once a week	2233	7.9
+2) Once or twice a month	581	2.1
+3) Several times a year	451	1.6
+4) Seldom	1484	5.2
+5) Never	22358	79.1
+9) Don't know/Refused (Vol.)	1172	4.1
+Missing	7277
+
+
+102) Q42F
+IF HINDU OR BUDDHIST (Q.16=7, 8), ASK: How often do you pray at a shrine or religious symbol in your home - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	668	2.931	1.954
+1) At least once a week	289	43.3
+2) Once or twice a month	39	5.8
+3) Several times a year	41	6.1
+4) Seldom	75	11.2
+5) Never	212	31.7
+9) Don't know/Refused (Vol.)	12	1.8
+Missing	34888
+
+
+103) Q42G
+IF ATHEIST, AGNOSTIC, OR NO RELIGION (Q.16=9, 10, 12) OR AMBIGUOUS AFFILIATION (Q.16=99 AND CHR=2,9), ASK: How often do you share your views on God and religion with religious people - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5320	3.9	1.698
+1) At least once a week	615	11.6
+2) Once or twice a month	523	9.8
+3) Several times a year	539	10.1
+4) Seldom	1607	30.2
+5) Never	1820	34.2
+9) Don't know/Refused (Vol.)	216	4.1
+Missing	30236
+
+
+104) Q43A
+Now, thinking about some different kinds of experiences, how often do you feel a deep sense of spiritual peace and well-being - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.221	1.828
+1) At least once a week	19253	54.1
+2) Once or twice a month	4813	13.5
+3) Several times a year	4299	12.1
+4) Seldom	3988	11.2
+5) Never	1898	5.3
+9) Don't know/Refused (Vol.)	1305	3.7
+
+
+105) Q43B
+How often do you feel a deep sense of wonder about the universe - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.682	1.932
+1) At least once a week	14353	40.4
+2) Once or twice a month	4901	13.8
+3) Several times a year	5071	14.3
+4) Seldom	6049	17.0
+5) Never	3706	10.4
+9) Don't know/Refused (Vol.)	1476	4.2
+
+
+106) Q43C
+IF PRAY MORE THAN SELDOM (Q.41=1-5), ASK: How often do you receive a definite answer to a specific prayer request - would you say at least once a week, once or twice a month, several times a year, seldom, or never?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	28800	3.426	2.341
+1) At least once a week	6738	23.4
+2) Once or twice a month	4223	14.7
+3) Several times a year	6693	23.2
+4) Seldom	5175	18.0
+5) Never	2758	9.6
+9) Don't know/Refused (Vol.)	3213	11.2
+Missing	6756
+
+
+107) Q43D
+IF BELIEVE IN GOD/UNIVERSAL SPIRIT (Q.30=1), ASK: And have you ever experienced or witnessed a divine healing of an illness or injury?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	32913	1.786	1.153
+1) Yes	11808	35.9
+2) No	20422	62.0
+9) Don't know/Refused (Vol.)	683	2.1
+Missing	2643
+
+
+108) Q46
+IF HAS A RELIGIOUS AFFILIATION (Q.16=1-8, 11, 13-14 OR CHR=1), ASK: Do you think there is a natural conflict between being a devout religious person and living in a modern society, or don't you think so?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	30236	2.033	1.818
+1) Yes	11613	38.4
+2) No	16820	55.6
+9) Don't know/Refused (Vol.)	1803	6.0
+Missing	5320
+
+
+109) Q47
+IF RESPONDENT IS AN ATHEIST, AGNOSTIC OR HAS NO RELIGIOUS AFFILIATION (Q.16=9, 10, 12) OR AMBIGUOUS AFFILIATION (Q.16=99 AND CHR=2,9), ASK: Do you think there is a natural conflict between being a non-religious person and living in a society where most people are religious, or don't you think so?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5320	2.18	1.941
+1) Yes	1688	31.7
+2) No	3254	61.2
+9) Don't know/Refused (Vol.)	378	7.1
+Missing	30236
+
+
+110) Q50
+Thinking about when you were a child, in what religion were you raised, if any? Were you Protestant, Roman Catholic, Mormon, Orthodox such as Greek or Russian Orthodox, Jewish, Muslim, Buddhist, Hindu, atheist, agnostic, something else, or nothing in particular? [INTERVIEWER: IF R VOLUNTEERS 'nothing in particular, none, no religion, etc.' BEFORE REACHING END OF LIST, PROMPT WITH: and would you say that was atheist, agnostic, or just nothing in particular?] THOSE ANSWERING 'SOMETHING ELSE' WERE ASKED TO SPECIFY AFFILIATION; VERBATIM RESPONSES WERE RECORDED BY INTERVIEWER AND BACKCODED BY FORUM ANALYSTS
+RANGE: 1 to 40018
+	N	Mean	Std. Deviation
+Total	35556	252.946	3151.628
+1) Protestant	19601	55.1
+2) Roman Catholic	10542	29.6
+3) Mormon (Church of Jesus Christ of Latter-day Saints/LDS)	583	1.6
+4) Orthodox (Greek, Russian, or some other orthodox church)	354	1.0
+5) Jewish (Judaism)	768	2.2
+6) Muslim (Islam)	90	0.3
+7) Buddhist	147	0.4
+8) Hindu	247	0.7
+9) Atheist (do not believe in God)	162	0.5
+10) Agnostic (not sure if there is a God)	76	0.2
+12) Nothing in particular	2020	5.7
+13) Christian (Vol.)	334	0.9
+14) Unitarian (Universalist) (Vol.)	54	0.2
+15) Mixed Christians (e.g., Catholic AND Protestant) (Vol.)	25	0.1
+16) Mixed Christian and non-Christian (Vol.)	13	0.0
+17) Messianic Jews (Jews for Jesus) (Vol.)	1	0.0
+18) Mixed non-Christians (Vol.)	1	0.0
+21) Native American Religions (Vol.)	14	0.0
+26) Sikh (Vol.)	4	0.0
+27) Zoroastrianism (Vol.)	7	0.0
+28) Jains (Vol.)	1	0.0
+30) New Age (Vol.)	1	0.0
+31) Wicca (Wiccan) (Vol.)	3	0.0
+32) Pagan (Vol.)	4	0.0
+33) Humanist (Vol.)	1	0.0
+34) Scientology (Vol.)	1	0.0
+36) Eclectic, 'a bit of everything,' own beliefs (Vol.)	7	0.0
+40) Spiritual but not religious (Vol.)	2	0.0
+41) Liberal faith (Vol.)	2	0.0
+43) Druid (Vol.)	1	0.0
+45) Shamanism (non-Western) (Vol.)	3	0.0
+46) Eckankar (Vol.)	1	0.0
+47) Self-realization (Vol.)	1	0.0
+53) New Apostolic Church (Vol.)	1	0.0
+61) Greek rite Catholic (Vol.)	1	0.0
+63) National Catholic; Polish National Catholic (Vol.)	2	0.0
+94) Not interpretable	9	0.0
+99) Don't know/Refused (Vol.)	250	0.7
+40001) Christian Scientists (Vol.)	49	0.1
+40002) Religious science (Vol.)	2	0.0
+40004) Spiritualist (Vol.)	3	0.0
+40005) Unity; Unity Church Christ Church Unity (Vol.)	2	0.0
+40008) Swedenborgian (Vol.)	1	0.0
+40017) Jehovah's Witness (Vol.)	164	0.5
+40018) International Bible Students (Vol.)	1	0.0
+
+
+111) Q50A
+IF SOMETHING ELSE OR DK (Q.50=11, 99), ASK: And was that a Christian religion, or not?
+RANGE: 2 to 9
+	N	Mean	Std. Deviation
+Total	250	6.424	3.383
+2) No	92	36.8
+9) Don't know/Refused (Vol.)	158	63.2
+Missing	35306
+
+
+112) Q50B
+IF PROTESTANT OR CHRISTIAN UNSPECIFIED OR SOMETHING ELSE/CHRISTIAN (Q.50=1, 13 OR [Q.50=11 AND Q.50a=1]), ASK: What denomination or church, if any, was that?  Just stop me when I get to the right one. Were you Baptist, Methodist, Lutheran, Presbyterian, Pentecostal, Episcopalian or Anglican, Church of Christ or Disciples of Christ, Congregational or United Church of Christ, Holiness, Reformed, Church of God, nondenominational or independent church, something else or none in particular? INTERVIEWER: DO NOT READ QUESTION IF R VOLUNTEERED DENOMINATION IN PREVIOUS QUESTION. RECORD RESPONSE IN APPROPRIATE CATEGORY. THOSE ANSWERING 'SOMETHING ELSE' WERE ASKED TO SPECIFY AFFILIATION; VERBATIM RESPONSES WERE RECORDED BY INTERVIEWER AND BACKCODED BY FORUM ANALYSTS
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	19601	5.054	10.659
+1) Baptist	7114	36.3
+2) Methodist	3575	18.2
+3) Nondenominational or Independent Church	482	2.5
+4) Lutheran	2229	11.4
+5) Presbyterian	1460	7.4
+6) Pentecostal (Assemblies of God, Four-Square Gospel)	947	4.8
+7) Episcopalian or Anglican	783	4.0
+8) Church of Christ, or Disciples of Christ (Christian Church)	864	4.4
+9) Congregational or United Church of Christ	385	2.0
+10) Holiness (Nazarenes, Wesleyan Church, Salvation Army)	271	1.4
+11) Reformed (include Reformed Church in America; Christian Reformed; Calvinist)	136	0.7
+12) Church of God	218	1.1
+15) Just a Protestant (Vol.)	97	0.5
+16) Just a Christian (Vol.)	311	1.6
+17) Or none in particular	146	0.7
+18) Seventh-day Adventist (Vol.)	117	0.6
+19) Mixed Protestants (Vol.)	35	0.2
+20) Church of the Brethren (Vol.)	22	0.1
+22) Brethren in Christ (Vol.)	1	0.0
+23) Brethren (not further specified) (Vol.)	35	0.2
+24) Mennonite Brethren (Vol.)	1	0.0
+27) Mennonite (not further specified) (Vol.)	53	0.3
+28) Moravian Church (Vol.)	5	0.0
+29) United Brethren in Christ, United Brethren (Vol.)	15	0.1
+30) Evangelical (Vol.)	21	0.1
+35) Evangelical Covenant Church ('Covenant') (Vol.)	9	0.0
+36) Evangelical Free Church ('Free Church') (Vol.)	6	0.0
+37) Pietist (Vol.)	1	0.0
+40) Society of Friends (Vol.)	6	0.0
+42) Friends, Quaker (not further specified) (Vol.)	34	0.2
+50) Plymouth Brethren (Vol.)	1	0.0
+52) Bible, Gospel, Missionary churches (Vol.)	12	0.1
+53) 'Fundamentalist' not further specified (Vol.)	5	0.0
+81) Amish (Vol.)	3	0.0
+82) United Church of Canada (Vol.)	4	0.0
+87) Advent Christian (Vol.)	1	0.0
+90) 'Charismatic,' 'Spirit filled' (Vol.)	2	0.0
+93) Electronic ministries (Vol.)	1	0.0
+94) Not interpretable (Vol.)	1	0.0
+95) Name of congregation (Vol.)	12	0.1
+99) Don't know/Refused (Vol.)	180	0.9
+Missing	15955
+
+
+113) Q51
+IF MARRIED OR PARTNERED (MARITAL=1,2), ASK: And what is your [IF MARITAL=1: spouse's/IF MARITAL=2: partner's] religion, if any? Are they Protestant, Roman Catholic, Mormon, Orthodox such as Greek or Russian Orthodox, Jewish, Muslim, Buddhist, Hindu, atheist, agnostic, something else, or nothing in particular? [INTERVIEWER: IF R VOLUNTEERS 'nothing in particular, none, no religion, etc.' BEFORE REACHING END OF LIST, PROMPT WITH: and would you say they are atheist, agnostic, or just nothing in particular?] THOSE ANSWERING 'SOMETHING ELSE' WERE ASKED TO SPECIFY AFFILIATION; VERBATIM RESPONSES WERE RECORDED BY INTERVIEWER AND BACKCODED BY FORUM ANALYSTS
+RANGE: 1 to 40018
+	N	Mean	Std. Deviation
+Total	22183	262.474	3202.062
+1) Protestant	11212	50.5
+2) Roman Catholic	5965	26.9
+3) Mormon (Church of Jesus Christ of Latter-day Saints/LDS)	461	2.1
+4) Orthodox (Greek, Russian, or some other orthodox church)	208	0.9
+5) Jewish (Judaism)	488	2.2
+6) Muslim (Islam)	88	0.4
+7) Buddhist	159	0.7
+8) Hindu	206	0.9
+9) Atheist (do not believe in God)	222	1.0
+10) Agnostic (not sure if there is a God)	271	1.2
+12) Nothing in particular	1847	8.3
+13) Christian (Vol.)	401	1.8
+14) Unitarian (Universalist) (Vol.)	72	0.3
+15) Mixed Christians (e.g., Catholic AND Protestant) (Vol.)	1	0.0
+16) Mixed Christian and non-Christian (Vol.)	2	0.0
+17) Messianic Jews (Jews for Jesus) (Vol.)	1	0.0
+20) Baha'i (Vol.)	6	0.0
+21) Native American religions (Vol.)	10	0.0
+22) Santeria (Vol.)	1	0.0
+23) Shinto (Vol.)	1	0.0
+24) Tao (Vol.)	1	0.0
+26) Sikh (Vol.)	6	0.0
+27) Zoroastrianism (Vol.)	2	0.0
+28) Jains (Vol.)	2	0.0
+30) New Age (Vol.)	1	0.0
+31) Wicca (Wiccan) (Vol.)	19	0.1
+32) Pagan (Vol.)	16	0.1
+34) Scientology (Vol.)	1	0.0
+35) Deist (Vol.)	3	0.0
+36) Eclectic, 'a bit of everything,' own beliefs (Vol.)	4	0.0
+37) New Thought (Vol.)	2	0.0
+40) Spiritual but not religious (Vol.)	10	0.0
+41) Liberal faith (Vol.)	7	0.0
+43) Druid (Vol.)	2	0.0
+45) Shamanism (non-Western) (Vol.)	1	0.0
+46) Eckankar (Vol.)	1	0.0
+47) Self realization (Vol.)	2	0.0
+48) Satanism (Vol.)	1	0.0
+49) Animism (Vol.)	1	0.0
+53) New Apostolic Church (Vol.)	1	0.0
+62) Maronite Catholic (Vol.)	1	0.0
+63) National Catholic; Polish National Catholic (Vol.)	3	0.0
+64) Old Catholic (Vol.)	1	0.0
+94) Not interpretable	7	0.0
+99) Don't know/Refused (Vol.)	323	1.5
+40001) Christian Scientists (Vol.)	9	0.0
+40002) Religious science (Vol.)	5	0.0
+40004) Spiritualist (Vol.)	8	0.0
+40005) Unity; Unity Church Christ Church Unity (Vol.)	7	0.0
+40009) Metaphysical (Vol.)	2	0.0
+40017) Jehovah's Witness (Vol.)	109	0.5
+40018) International Bible Students (Vol.)	3	0.0
+Missing	13373
+
+
+114) Q52
+IF SOMETHING ELSE OR DK (Q.51=11, 99), ASK: And was that a Christian religion, or not?
+RANGE: 2 to 9
+	N	Mean	Std. Deviation
+Total	323	6.399	3.388
+2) No	120	37.2
+9) Don't know/Refused (Vol.)	203	62.8
+Missing	35233
+
+
+115) Q53
+IF PROTESTANT OR CHRISTIAN UNSPECIFIED OR SOMETHING ELSE/CHRISTIAN (Q.51=1, 13 OR [Q.51=11 AND Q.52=1]), ASK: What denomination or church, if any, was that?  Just stop me when I get to the right one. Were you Baptist, Methodist, Lutheran, Presbyterian, Pentecostal, Episcopalian or Anglican, Church of Christ or Disciples of Christ, Congregational or United Church of Christ, Holiness, Reformed, Church of God, nondenominational or independent church, something else or none in particular? INTERVIEWER: DO NOT READ QUESTION IF R VOLUNTEERED DENOMINATION IN PREVIOUS QUESTION. RECORD RESPONSE IN APPROPRIATE CATEGORY. THOSE ANSWERING 'SOMETHING ELSE' WERE ASKED TO SPECIFY AFFILIATION; VERBATIM RESPONSES WERE RECORDED BY INTERVIEWER AND BACKCODED BY FORUM ANALYSTS
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	11212	5.42	11.663
+1) Baptist	3793	33.8
+2) Methodist	1700	15.2
+3) Nondenominational or independent church	821	7.3
+4) Lutheran	1326	11.8
+5) Presbyterian	748	6.7
+6) Pentecostal (Assemblies of God, Four-Square Gospel)	687	6.1
+7) Episcopalian or Anglican	431	3.8
+8) Church of Christ, or Disciples of Christ (Christian Church)	476	4.2
+9) Congregational or United Church of Christ	162	1.4
+10) Holiness (Nazarenes, Wesleyan Church, Salvation Army)	151	1.3
+11) Reformed (include Reformed Church in America; Christian Reformed; Calvinist)	78	0.7
+12) Church of God	110	1.0
+15) Just a Protestant (Vol.)	42	0.4
+16) Just a Christian (Vol.)	223	2.0
+17) Or none in particular	101	0.9
+18) Seventh-day Adventist (Vol.)	75	0.7
+19) Mixed Protestants (Vol.)	2	0.0
+20) Church of the Brethren (Vol.)	10	0.1
+22) Brethren in Christ (Vol.)	3	0.0
+23) Brethren (not further specified) (Vol.)	18	0.2
+27) Mennonite (not further specified) (Vol.)	27	0.2
+28) Moravian Church (Vol.)	6	0.1
+29) United Brethren in Christ, United Brethren (Vol.)	2	0.0
+30) Evangelical (Vol.)	22	0.2
+31) Born again, Bible-believer, etc. (Vol.)	4	0.0
+35) Evangelical Covenant Church ('Covenant') (Vol.)	4	0.0
+36) Evangelical Free Church ('Free Church') (Vol.)	17	0.2
+37) Pietist (Vol.)	1	0.0
+40) Society of Friends (Vol.)	2	0.0
+42) Friends, Quaker (not further specified) (Vol.)	14	0.1
+52) Bible, Gospel, Missionary churches (Vol.)	8	0.1
+53) 'Fundamentalist' not further specified (Vol.)	2	0.0
+78) Ecumenical (Vol.)	1	0.0
+81) Amish (Vol.)	3	0.0
+87) Advent Christian (Vol.)	2	0.0
+90) 'Charismatic,' 'Spirit filled' (Vol.)	3	0.0
+93) Electronic ministries (Vol.)	1	0.0
+94) Not interpretable (Vol.)	2	0.0
+95) Name of congregation (Vol.)	9	0.1
+99) Don't know/Refused (Vol.)	125	1.1
+Missing	24344
+
+
+116) CHILDREN
+Are you the parent or a guardian of any children under 18 now living in your household? (IF YES, ASK: And may I ask how many?)
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	35556	0.949	5.935
+0) No, not the parent or guardian of any children under 18 living in household	24726	69.5
+1)	4149	11.7
+2)	4025	11.3
+3)	1697	4.8
+4)	523	1.5
+5)	176	0.5
+6)	63	0.2
+7)	20	0.1
+8)	12	0.0
+9)	24	0.1
+10)	4	0.0
+11)	2	0.0
+12)	1	0.0
+14)	3	0.0
+16)	2	0.0
+23)	2	0.0
+33)	2	0.0
+99) Don't know/Refused (Vol.)	125	0.4
+
+
+117) Q55A
+IF CHILDREN UNDER 18 YEARS (CHILDREN=1-50), ASK: As I read a list, please tell me if you do any of the following things with (IF CHILDREN=1: your child/IF CHILDREN=2-50: your children). First, do you (READ IN ORDER) Pray or read the Scripture with (IF CHILDREN=1: your child/IF CHILDREN=2-50: any of your children)?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10705	1.408	0.763
+1) Yes	6788	63.4
+2) No	3852	36.0
+9) Don't know/Refused (Vol).	65	0.6
+Missing	24851
+
+
+118) Q55B
+IF CHILDREN UNDER 18 YEARS (CHILDREN=1-50), ASK: As I read a list, please tell me if you do any of the following things with (IF CHILDREN=1: your child/IF CHILDREN=2-50: your children). First, do you (READ IN ORDER) Send (IF CHILDREN=1: your child/IF CHILDREN=2-50: any of your children) to Sunday school or another religious education program?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10705	1.42	0.757
+1) Yes	6649	62.1
+2) No	3993	37.3
+9) Don't know/Refused (Vol).	63	0.6
+Missing	24851
+
+
+119) Q55C
+IF CHILDREN UNDER 18 YEARS (CHILDREN=1-50), ASK: As I read a list, please tell me if you do any of the following things with (IF CHILDREN=1: your child/IF CHILDREN=2-50: your children). First, do you (READ IN ORDER) Home school or send (IF CHILDREN=1: your child/IF CHILDREN=2-50: any of your children) to a religious school instead of a public school?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10705	1.902	0.744
+1) Yes	1667	15.6
+2) No	8949	83.6
+9) Don't know/Refused (Vol).	89	0.8
+Missing	24851
+
+
+120) SEX
+Respondent's sex
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	35556	1.542	0.498
+1) Male	16291	45.8
+2) Female	19265	54.2
+
+
+121) AGE
+What is your age?
+RANGE: 18 to 99
+	N	Mean	Std. Deviation
+Total	35556	52.293	18.576
+
+
+122) Q60
+Were you born in the United States, or in another country?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	1.126	0.576
+1) Born in U.S.	32179	90.5
+2) Born in another country	3104	8.7
+3) Born in Puerto Rico (Vol.)	114	0.3
+4) Born in other U.S. territories (Guam, Samoa, Virgin Islands) (Vol.)	25	0.1
+9) Don't know/Refused (Vol.)	134	0.4
+
+
+123) Q61
+IF BORN OUTSIDE THE U.S. (Q.60=2), ASK: Are you currently a citizen of the United States, or not?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3104	1.506	0.939
+1) Yes	1779	57.3
+2) No	1290	41.6
+9) Don't know/Refused (Vol).	35	1.1
+Missing	32452
+
+
+124) Q63
+ASK OF PEOPLE BORN IN US (Q.60=1): Were either of your parents born outside the United States, or not?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	32179	3.833	0.684
+1) Yes, father born outside U.S.	1022	3.2
+2) Yes, mother born outside U.S.	733	2.3
+3) Yes, both parents born outside U.S.	1327	4.1
+4) No, both parents born in U.S.	28997	90.1
+9) Don't know/Refused (Vol).	100	0.3
+Missing	3377
+
+
+125) EDUC
+What is the last grade or class that you completed in school?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	4.674	1.711
+1) None, or grade 1-8	891	2.5
+2) High school incomplete (Grades 9-11)	2180	6.1
+3) High school graduate (Grade 12 or GED certificate)	9896	27.8
+4) Technical, trade, or vocational school AFTER high school	1074	3.0
+5) Some college, no 4-year degree (including associate degree)	8326	23.4
+6) College graduate (B.S., B.A., or other 4-year degree)	7498	21.1
+7) Post-graduate training or professional schooling after college (e.g., toward a master's Degree or Ph.D.; law or medical school)	5433	15.3
+9) Don't know/Refused (Vol.)	258	0.7
+
+
+126) INCOME
+Last year, that is in 2006, what was your total family income from all sources, before taxes?  Just stop me when I get to the right category.
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	35556	21.382	35.46
+1) Less than $10,000	1930	5.4
+2) $10,000 to under $20,000	2781	7.8
+3) $20,000 to under $30,000	3357	9.4
+4) $30,000 to under $40,000	3302	9.3
+5) $40,000 to under $50,000	3085	8.7
+6) $50,000 to under $75,000	5185	14.6
+7) $75,000 to under $100,000	3990	11.2
+8) $100,000 to under $150,000	3197	9.0
+9) $150,000 or more	2608	7.3
+99) Don't know/Refused (Vol.)	6121	17.2
+
+
+127) REGIST
+IF BORN IN U.S./PUERTO RICO/U.S. TERRITORY (Q.60=1,3,4) OR U.S. CITIZEN (Q.61=1), ASK: These days, many people are so busy they can't find time to register to vote, or move around so often they don't get a chance to re-register. Are you NOW registered to vote in your precinct or election district or haven't you been able to register so far?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	34097	1.189	0.713
+1) Yes, registered	29171	85.6
+2) No, not registered	4710	13.8
+9) Don't know/Refused (Vol.)	216	0.6
+Missing	1459
+
+
+128) REGICERT
+IF RESPONDENT ANSWERED '1' YES IN REGIST ASK: Are you absolutely certain that you are registered to vote, or is there a chance that your registration has lapsed because you moved or for some other reason?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	29171	1.063	0.55
+1) Absolutely certain	28222	96.7
+2) Chance registration has lapsed	822	2.8
+9) Don't know/Refused (Vol.)	127	0.4
+Missing	6385
+
+
+129) PARTY
+In politics today, do you consider yourself a Republican, Democrat, or Independent?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	2.439	1.629
+1) Republican	9837	27.7
+2) Democrat	11226	31.6
+3) Independent	10973	30.9
+4) No preference (Vol.)	1890	5.3
+5) Other party (Vol.)	176	0.5
+9) Don't know/Refused (Vol.)	1454	4.1
+
+
+130) PARTYLN
+IF ANSWERED 3, 4, 5 OR 9 IN PARTY, ASK: As of today do you lean more to the Republican Party or more to the Democratic Party?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14493	4.543	3.645
+1) Republican	3529	24.3
+2) Democrat	5194	35.8
+9) Don't know/Refused (Vol.)	5770	39.8
+Missing	21063
+
+
+131) IDEO
+In general, would you describe your political views as . . .
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	35556	3.178	1.803
+1) Very conservative	2517	7.1
+2) Conservative	11081	31.2
+3) Moderate	12825	36.1
+4) Liberal	5124	14.4
+5) Very liberal	1685	4.7
+9) Don't know/Refused (Vol.)	2324	6.5
+
+
+132) PVOTE04A
+IF BORN IN U.S./PUERTO RICO/U.S. TERRITORY (Q.60=1,3,4) OR U.S. CITIZEN (Q.61=1), ASK: In the 2004 presidential election between George W. Bush and John Kerry, did things come up that kept you from voting, or did you happen to vote?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	34097	1.306	0.978
+1) Voted	26968	79.1
+2) Did not vote (includes too young to vote)	6627	19.4
+8) Don't remember if voted (Vol.)	195	0.6
+9) Refused (Vol.)	307	0.9
+Missing	1459
+
+
+133) PVOTE04B
+IF YES (PVOTE04A=1), ASK: Did you vote for Bush, Kerry, or someone else?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	26968	2.047	1.912
+1) Bush	13184	48.9
+2) Kerry	9792	36.3
+3) Other candidate	1867	6.9
+4) Don't remember which candidate (Vol.)	457	1.7
+9) Refused (Vol.)	1668	6.2
+Missing	8588
+
+
+134) I-AGE
+What is your age? (Recoded for use with online analysis)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	34695	3.381	1.316
+1) 18-29	4242	12.2
+2) 30-39	5085	14.7
+3) 40-49	6738	19.4
+4) 50-64	10484	30.2
+5) 65 and older	8146	23.5
+Missing	861
+
+
+135) I-SEX
+Respondent's sex (for use with online analysis)
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	35556	1.542	0.498
+1) Male	16291	45.8
+2) Female	19265	54.2
+
+
+136) I-PARTYID
+In politics today, do you consider yourself a Republican, Democrat, or Independent? (Recoded for use with online analysis)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	34102	2.16	0.924
+1) Republican	9837	28.8
+2) Democrat	11226	32.9
+3) Independent	10973	32.2
+4) No preference (Vol.)	1890	5.5
+5) Other party (Vol.)	176	0.5
+Missing	1454
+
+
+137) I-INCOME
+Last year, that is in 2006, what was your total family income from all sources, before taxes?  Just stop me when I get to the right category. (Recoded for use with online analysis)
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	29435	2.853	1.631
+1) Less than $30,000	8068	27.4
+2) $30,000 to under $50,000	6387	21.7
+3) $50,000 to under $75,000	5185	17.6
+4) $75,000 to under $100,000	3990	13.6
+5) $100,000 to under $150,000	3197	10.9
+6) $150,000 or more	2608	8.9
+Missing	6121
+
+
+138) I-EDUC
+What is the last grade or class that you completed in school? (Recoded for use with online analysis)
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	35298	3.668	1.629
+1) Less than high school graduate	3071	8.7
+2) High school graduate (Grade 12 or GED certificate)	9896	28.0
+3) Technical, trade, or vocational school AFTER high school	1074	3.0
+4) Some college, no 4-year degree (including associate degree)	8326	23.6
+5) College graduate (B.S., B.A., or other 4-year degree)	7498	21.2
+6) Post-graduate training or professional schooling after college (e.g., toward a master's Degree or Ph.D.; law or medical school)	5433	15.4
+Missing	258
+
+

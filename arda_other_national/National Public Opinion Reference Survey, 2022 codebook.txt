@@ -1,0 +1,854 @@
+Data File: NPORS2022 (Full Data Codebook)
+
+1) RESPID
+Unique respondent ID
+RANGE: 1 to 4043
+	N	Mean	Std. Deviation
+Total	4043	2022	1167.258
+
+
+2) MODE
+Mode of interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	4043	1.51	0.5
+1) Online	1982	49.0
+2) Mail	2061	51.0
+
+
+3) INTERVIEW_START
+Interview start time
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	1982	0	0
+
+
+4) INTERVIEW_END
+Interview end time
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	1982	0	0
+
+
+5) DEVICE_TYPE
+The device used in the latest access of the survey link
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	1982	1.488	0.583
+1) Laptop/PC	1091	55.0
+2) Smartphone	822	41.5
+3) Tablet	65	3.3
+5) None of the above	4	0.2
+Missing	2061
+
+
+6) PSTRATA
+Flag to identify sample stratum
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	4043	5.21	1.406
+1) Hispanic 18-24	55	1.4
+2) Hispanic 25+ or Unknown age	411	10.2
+3) Black 18-24	69	1.7
+4) Black 25+ or Unknown age	435	10.8
+5) Other 18-24 Non-Hispanic and Non-Black	197	4.9
+6) All else	2876	71.1
+
+
+7) LANG_PREF
+Do you prefer to take surveys in English or Spanish?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	4043	1.022	0.145
+1) English	3956	97.8
+2) Español	87	2.2
+
+
+8) ECON1MOD
+How would you rate economic conditions in your community today?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	3.085	5.295
+1) Excellent	136	3.4
+2) Good	1387	34.3
+3) Only fair	1658	41.0
+4) Poor	850	21.0
+99) Refused	12	0.3
+
+
+9) ECON1BMOD
+A year from now, what do you expect economic conditions in your community will be?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.674	6.663
+1) Better	816	20.2
+2) Worse	1510	37.3
+3) About the same	1698	42.0
+99) Refused	19	0.5
+
+
+10) TYPOLOGYB
+Which statement comes closer to your own view, even if neither is exactly right?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.697	11.321
+1) Business corporations make too much profit	2516	62.2
+2) Most corporations make a fair and reasonable amount of profit	1472	36.4
+99) Refused	55	1.4
+
+
+11) COMTYPE2
+How would you describe the community where you currently live?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	3.056	9.973
+1) Urban	938	23.2
+2) Suburban	2027	50.1
+3) Rural	1035	25.6
+99) Refused	43	1.1
+
+
+12) GOVSIZE1
+If you had to choose, would you rather have...
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	3.702	14.471
+1) A smaller government providing fewer services	1944	48.1
+2) A bigger government providing more services	2008	49.7
+99) Refused	91	2.3
+
+
+13) VET1
+Have you or has anyone in your household ever served in the U.S. military or the military reserves?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	3.608	4.628
+1) Yes, self	381	9.4
+2) Yes, someone else in household	622	15.4
+3) Yes, both myself and someone else	54	1.3
+4) No, nobody in household	2977	73.6
+99) Refused	9	0.2
+
+
+14) VOL12_CPS
+In the past 12 months, did you spend any time volunteering for any organization or association? (This includes activities people may not think of, such as infrequent activities or for children's schools.)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	1.935	6.139
+1) Yes	1816	44.9
+2) No	2211	54.7
+99) Refused	16	0.4
+
+
+15) ROBWRK
+How likely do you think it is that in the next 20 years, robots and computers will do much of the work currently done by humans? Do you think this will...
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.254	5.747
+1) Definitely happen	1112	27.5
+2) Probably happen	2199	54.4
+3) Probably not happen	654	16.2
+4) Definitely not happen	64	1.6
+99) Refused	14	0.3
+
+
+16) RESPFUT
+In your view, which of the following is MOST responsible for making sure that the U.S. workforce has the right skills and education to be successful in the future?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	4.631	15.892
+1) Individuals themselves	1912	47.3
+2) The federal government	613	15.2
+3) Schools	1030	25.5
+4) Employers	377	9.3
+99) Refused	111	2.7
+
+
+17) EMINUSE
+Do you use the internet or email, at least occasionally?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	1.462	6.343
+1) Yes	3826	94.6
+2) No	200	4.9
+99) Refused	17	0.4
+
+
+18) INTMOB
+Do you access the internet on a cell phone, tablet or other mobile handheld device, at least occasionally?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	1.553	6.876
+1) Yes	3749	92.7
+2) No	274	6.8
+99) Refused	20	0.5
+
+
+19) INTFREQ
+[IF EMINUSE=1 OR INTMOB=1] About how often do you use the internet?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4014	2.509	7.26
+1) Almost constantly	1525	38.0
+2) Several times a day	1821	45.4
+3) About once a day	232	5.8
+4) Several times a week	165	4.1
+5) Less often	124	3.1
+6) I do not use the internet	125	3.1
+99) Refused	22	0.5
+Missing	29
+
+
+20) HOME4NW2
+[IF EMINUSE=1 OR INTMOB=1] Do you currently subscribe to internet service installed at your home (other than data plans on mobile devices)?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	1.828	8.451
+1) Yes	3480	89.9
+2) No	360	9.3
+99) Refused	29	0.7
+Missing	174
+
+
+21) BBHOME
+[IF HOME4NW2=1] Is the home internet service you subscribe to...
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3480	2.441	6.148
+1) Dial-up (over a landline or phone connection)	47	1.4
+2) High-speed broadband like cable, fiber optic, wireless router, satellite, or DSL	3277	94.2
+3) Other service	60	1.7
+4) Not sure	82	2.4
+99) Refused	14	0.4
+Missing	563
+
+
+22) SMUSE_A
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. Facebook
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	2.25	9.774
+1) Yes, use this	2815	72.8
+2) No, don't use this	1015	26.2
+99) Refused	39	1.0
+Missing	174
+
+
+23) SMUSE_B
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. YouTube
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	2.032	9.273
+1) Yes, use this	3271	84.5
+2) No, don't use this	563	14.6
+99) Refused	35	0.9
+Missing	174
+
+
+24) SMUSE_C
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. Twitter
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	4.139	14.977
+1) Yes, use this	844	21.8
+2) No, don't use this	2931	75.8
+99) Refused	94	2.4
+Missing	174
+
+
+25) SMUSE_D
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. Instagram
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	3.741	14.458
+1) Yes, use this	1705	44.1
+2) No, don't use this	2077	53.7
+99) Refused	87	2.2
+Missing	174
+
+
+26) SMUSE_E
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. Snapchat
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	4.399	15.808
+1) Yes, use this	902	23.3
+2) No, don't use this	2862	74.0
+99) Refused	105	2.7
+Missing	174
+
+
+27) SMUSE_F
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. WhatsApp
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	4.003	14.669
+1) Yes, use this	979	25.3
+2) No, don't use this	2800	72.4
+99) Refused	90	2.3
+Missing	174
+
+
+28) SMUSE_G
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. LinkedIn
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	4.398	16.116
+1) Yes, use this	1296	33.5
+2) No, don't use this	2464	63.7
+99) Refused	109	2.8
+Missing	174
+
+
+29) SMUSE_H
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. Pinterest
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	4.184	15.612
+1) Yes, use this	1444	37.3
+2) No, don't use this	2323	60.0
+99) Refused	102	2.6
+Missing	174
+
+
+30) SMUSE_I
+[IF EMINUSE=1 OR INTMOB=1] Please indicate whether or not you ever use the following websites or apps. TikTok
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3869	4.156	15.218
+1) Yes, use this	1066	27.6
+2) No, don't use this	2706	69.9
+99) Refused	97	2.5
+Missing	174
+
+
+31) GENDER
+Do you describe yourself as a man, a woman or in some other way?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.115	7.185
+1) A man	1707	42.2
+2) A woman	2275	56.3
+3) In some other way	39	1.0
+99) Refused	22	0.5
+
+
+32) HISP
+Are you of Hispanic, Latino, or Spanish origin, such as Mexican, Puerto Rican or Cuban?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.951	10.197
+1) Yes	520	12.9
+2) No	3478	86.0
+99) Refused	45	1.1
+
+
+33) RACEMOD_1
+What is your race or origin? White
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.774	0.418
+0) No	912	22.6
+1) Yes	3131	77.4
+
+
+34) RACEMOD_2
+What is your race or origin? Black or African American
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.125	0.331
+0) No	3537	87.5
+1) Yes	506	12.5
+
+
+35) RACEMOD_3
+What is your race or origin? Asian or Asian American
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.049	0.216
+0) No	3845	95.1
+1) Yes	198	4.9
+
+
+36) RACEMOD_4
+What is your race or origin? American Indian or Alaska Native
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.021	0.144
+0) No	3957	97.9
+1) Yes	86	2.1
+
+
+37) RACEMOD_5
+What is your race or origin? Native Hawaiian or other Pacific Islander
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.005	0.07
+0) No	4023	99.5
+1) Yes	20	0.5
+
+
+38) RACEMOD_6
+What is your race or origin? Some other race or origin
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.04	0.195
+0) No	3883	96.0
+1) Yes	160	4.0
+
+
+39) RACEMOD_99
+What is your race or origin? Refused
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4043	0.022	0.148
+0) No	3953	97.8
+1) Yes	90	2.2
+
+
+40) RACECMB
+Combining race
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4043	1.638	1.496
+1) White	3019	74.7
+2) Black or African American	461	11.4
+3) Asian American	178	4.4
+4) Mixed race	137	3.4
+5) Or some other race	158	3.9
+9) Refused	90	2.2
+
+
+41) RACETHNMOD
+Race-Ethnicity
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	3.131	12.015
+1) White non-Hispanic	2723	67.4
+2) Black non-Hispanic	445	11.0
+3) Hispanic	520	12.9
+4) Other	118	2.9
+5) Asian non-Hispanic	175	4.3
+99) Refused	62	1.5
+
+
+42) BOOKS1
+During the past 12 months, about how many books did you read either all or part of the way through? (Please include any print, electronic, or audiobooks you may have read or listened to.)
+RANGE: 0 to 100
+	N	Mean	Std. Deviation
+Total	3968	9.549	17.092
+0) 	845	21.3
+1) 	311	7.8
+2) 	440	11.1
+3) 	343	8.6
+4) 	235	5.9
+5) 	286	7.2
+6) 	202	5.1
+7) 	70	1.8
+8) 	95	2.4
+9) 	19	0.5
+10) 	218	5.5
+11) 	14	0.4
+12) 	146	3.7
+13) 	6	0.2
+14) 	25	0.6
+15) 	126	3.2
+16) 	7	0.2
+17) 	5	0.1
+18) 	15	0.4
+19) 	1	0.0
+20) 	141	3.6
+22) 	6	0.2
+23) 	3	0.1
+24) 	29	0.7
+25) 	48	1.2
+26) 	2	0.1
+27) 	4	0.1
+28) 	1	0.0
+30) 	61	1.5
+31) 	1	0.0
+33) 	1	0.0
+34) 	2	0.1
+35) 	14	0.4
+36) 	13	0.3
+40) 	29	0.7
+41) 	3	0.1
+44) 	1	0.0
+45) 	8	0.2
+48) 	6	0.2
+50) 	60	1.5
+52) 	1	0.0
+53) 	2	0.1
+54) 	1	0.0
+55) 	4	0.1
+56) 	1	0.0
+58) 	1	0.0
+60) 	16	0.4
+65) 	1	0.0
+66) 	1	0.0
+68) 	1	0.0
+69) 	1	0.0
+70) 	6	0.2
+72) 	1	0.0
+75) 	7	0.2
+79) 	1	0.0
+80) 	5	0.1
+86) 	1	0.0
+90) 	3	0.1
+96) 	1	0.0
+97) 	1	0.0
+98) 	16	0.4
+99) 	9	0.2
+100) 	45	1.1
+Missing	75
+
+
+43) BOOKS1_REFUSED
+Flag if refused BOOKS1
+RANGE: 99 to 99
+	N	Mean	Std. Deviation
+Total	75	99	0
+99) Refused	75	100.0
+Missing	3968
+
+
+44) RADIO
+Do you listen to the radio?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	1.687	6.874
+1) Yes	3205	79.3
+2) No	818	20.2
+99) Refused	20	0.5
+
+
+45) DEVICE1A
+Do you have a cellphone?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	1.601	7.529
+1) Yes, have a cellphone	3941	97.5
+2) No, do not have a cellphone	78	1.9
+99) Refused	24	0.6
+
+
+46) SMART2
+[IF DEVICE1A=1] Is your cellphone a smartphone?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3941	1.376	5.402
+1) Yes, smartphone	3625	92.0
+2) No, not a smartphone	304	7.7
+99) Refused	12	0.3
+Missing	102
+
+
+47) NHISLL
+Is there at least one working telephone inside your home that is not a cellphone?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.346	8.086
+1) Yes	1317	32.6
+2) No	2698	66.7
+99) Refused	28	0.7
+
+
+48) RELIG
+On another topic...What is your present religion, if any?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	6.224	13.516
+1) Protestant (for example, Baptist, Methodist, non-denominational, Lutheran, Presbyterian, Pentecostal, Episcopalian, Reformed, Church of Christ, etc.)	1776	43.9
+2) Roman Catholic	767	19.0
+3) Mormon (Church of Jesus Christ of Latter-day Saints or LDS)	54	1.3
+4) Orthodox (such as Greek, Russian, or some other Orthodox church)	18	0.4
+5) Jewish	74	1.8
+6) Muslim	27	0.7
+7) Buddhist	35	0.9
+8) Hindu	29	0.7
+9) Atheist	190	4.7
+10) Agnostic	201	5.0
+11) Something else, specify:	100	2.5
+12) Nothing in particular	697	17.2
+99) Refused	75	1.9
+
+
+49) INSURANCE
+Are you currently covered by any form of health insurance or health plan?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	1.649	7.528
+1) Covered by health insurance	3747	92.7
+2) Not covered by health insurance	272	6.7
+99) Refused	24	0.6
+
+
+50) MARITAL
+Which of these best describes you?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	3.858	11.139
+1) Married	2053	50.8
+2) Living with a partner	314	7.8
+3) Divorced	514	12.7
+4) Separated	79	2.0
+5) Widowed	368	9.1
+6) Never been married	662	16.4
+99) Refused	53	1.3
+
+
+51) PARTY
+In politics today, do you consider yourself a...
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	4.516	15.079
+1) Republican	1260	31.2
+2) Democrat	1342	33.2
+3) Independent	950	23.5
+4) Something else	391	9.7
+99) Refused	100	2.5
+
+
+52) PARTYLN
+[IF PARTY=3,4,99] As of today do you lean more to...
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1389	14.454	33.053
+1) The Republican Party	550	39.6
+2) The Democratic Party	655	47.2
+99) Refused	184	13.2
+Missing	2654
+
+
+53) PARTYSUM
+Combined PARTY/PARTYLN
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	4043	1.611	0.595
+1) Republican/Lean Republican	1810	44.8
+2) Democrat/Lean Democrat	1997	49.4
+3) Refused to lean	236	5.8
+
+
+54) EDUCATION
+What is the highest degree or level of school that you have COMPLETED?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	5.486	7.396
+1) No schooling completed	55	1.4
+2) Kindergarten through grade 11	120	3.0
+3) Regular high school diploma or GED	745	18.4
+4) Some college credit but no degree	845	20.9
+5) Associate's degree (such as AA, AS)	433	10.7
+6) Bachelor's degree (such as BA, BS)	1018	25.2
+7) Master's degree or higher	803	19.9
+99) Refused	24	0.6
+
+
+55) EDUCCAT
+Education - 3 category
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.353	7.511
+1) College graduate+	1821	45.0
+2) Some college	1278	31.6
+3) H.S. graduate or less	920	22.8
+99) Refused	24	0.6
+
+
+56) REG
+Which of these statements best describes you?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3967	2.178	9.417
+1) You are ABSOLUTELY CERTAIN that you are registered to vote at your current address	3308	83.4
+2) You are PROBABLY registered, but there is a chance your registration has lapsed	195	4.9
+3) You are NOT registered to vote at your current address	427	10.8
+99) Refused	37	0.9
+Missing	76
+
+
+57) VOTED2020
+Did you happen to vote in the 2020 presidential election?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3967	1.818	8.054
+1) Yes	3342	84.2
+2) No	598	15.1
+99) Refused	27	0.7
+Missing	76
+
+
+58) VOTEGEN_POST
+[IF VOTED2020=1] In the 2020 presidential election, who did you vote for?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3342	5.368	18.627
+1) Donald Trump, the Republican	1357	40.6
+2) Joe Biden, the Democrat	1736	51.9
+3) Jo Jorgensen, the Libertarian Party candidate	34	1.0
+4) Howie Hawkins, the Green Party Candidate	4	0.1
+5) Another candidate [only show if respondent tries to skip question]	84	2.5
+99) Refused	127	3.8
+Missing	701
+
+
+59) DISAMOD
+Do you have difficulty participating in work, school, housework or other activities because of a physical, mental or emotional disability?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.527	8.21
+1) Yes	682	16.9
+2) No	3332	82.4
+99) Refused	29	0.7
+
+
+60) INCOME
+Last year, that is in 2021, what was your total family income from all sources, before taxes?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	10.74	22.244
+1) Less than $30,000	774	19.1
+2) $30,000 to less than $40,000	359	8.9
+3) $40,000 to less than $50,000	316	7.8
+4) $50,000 to less than $60,000	285	7.0
+5) $60,000 to less than $70,000	229	5.7
+6) $70,000 to less than $80,000	250	6.2
+7) $80,000 to less than $90,000	200	4.9
+8) $90,000 to less than $100,000	203	5.0
+9) $100,000 or more	1190	29.4
+99) Refused	237	5.9
+
+
+61) NATIVITY
+Where were you born?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	2.184	9.096
+1) U.S. - 50 states, District of Columbia	3526	87.2
+2) U.S. - Puerto Rico	31	0.8
+3) U.S. - other territory	28	0.7
+4) Another country	423	10.5
+99) Refused	35	0.9
+
+
+62) AGE
+What is your age?
+RANGE: 18 to 999
+	N	Mean	Std. Deviation
+Total	4043	79.526	153.37
+
+
+63) ADULTSINHH
+How many people, including yourself, are adults, age 18 and older [living in your household]?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4043	4.289	14.799
+1) 	1147	28.4
+2) 	2058	50.9
+3) 	488	12.1
+4) 	184	4.6
+5) 	54	1.3
+6) 	11	0.3
+7) 	4	0.1
+8) 	1	0.0
+99) Refused	96	2.4
+
+
+64) CREGION
+Census region
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	4043	2.652	0.983
+1) Northeast	648	16.0
+2) Midwest	958	23.7
+3) South	1590	39.3
+4) West	847	20.9
+
+
+65) DIVISION
+Census division
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4043	5.13	2.426
+1) New England	192	4.7
+2) Middle Atlantic	456	11.3
+3) East North Central	673	16.6
+4) West North Central	285	7.0
+5) South Atlantic	866	21.4
+6) East South Central	267	6.6
+7) West South Central	457	11.3
+8) Mountain	278	6.9
+9) Pacific	569	14.1
+
+
+66) METRO
+Metropolitan area indicator
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	4043	1.141	0.349
+1) Metropolitan	3471	85.9
+2) Non-metropolitan	572	14.1
+
+
+67) BASEWEIGHT
+Base weight reflecting stratum sampling rate and number of adults in the household
+RANGE: 1621.56753377098 to 34599.1716941026
+	N	Mean	Std. Deviation
+Total	4043	18061.695	8614.155
+
+
+68) WEIGHT
+Final raked weight
+RANGE: 0.125309620874774 to 5.32044363734234
+	N	Mean	Std. Deviation
+Total	4043	1	0.903
+
+
+69) I-REGION
+Census region (for use with online analysis)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	4043	2.652	0.983
+1) Northeast	648	16.0
+2) Midwest	958	23.7
+3) South	1590	39.3
+4) West	847	20.9
+
+
+70) I-AGE
+What is your age? (Recoded for use with online analysis)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	3935	3.58	1.37
+1) 18-29	453	11.5
+2) 30-39	545	13.9
+3) 39-49	513	13.0
+4) 50-64	1114	28.3
+5) 65 plus	1310	33.3
+Missing	108
+
+
+71) I-EDUC
+Education - 3 category (Recoded for use with online analysis)
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	4019	1.776	0.795
+1) College graduate plus	1821	45.3
+2) Some college	1278	31.8
+3) High school graduate or less	920	22.9
+Missing	24
+
+
+72) I-RELIGION
+On another topic...What is your present religion, if any? (Recoded for use with online analysis)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	3968	2.211	1.289
+1) Protestant (Baptist, Methodist, non-denominational, Lutheran, Presbyterian, Pentecostal, Episcopalian, Reformed, Church of Christ)	1776	44.8
+2) Roman Catholic	767	19.3
+3) Other (Mormon, Orthodox, Jewish, Muslim, Buddhist, Hindu)	237	6.0
+4) Atheist, agnostic, something else, or nothing in particular	1188	29.9
+Missing	75
+
+

@@ -1,0 +1,957 @@
+Data File: PUSJH2020 (Full Data Codebook)
+
+1) QKEY
+Unique respondent identification number
+RANGE: 10000051 to 30512014
+	N	Mean	Std. Deviation
+Total	13526	12522018.803	6563546.025
+
+
+2) HH_PERS_TYPE
+Household member identifier
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	13526	2.056	1.132
+1) Respondent	5881	43.5
+2) Spouse who lives in the same household as respondent	3440	25.4
+3) Other adult	1777	13.1
+4) Child	2428	18.0
+
+
+3) PERSON_ID_FIN
+Final household person identifier
+RANGE: 1 to 22
+	N	Mean	Std. Deviation
+Total	13526	3.725	4.434
+1) Respondent	5881	43.5
+2) Spouse	3440	25.4
+3) Adult 1	1168	8.6
+4) Adult 2	422	3.1
+5) Adult 3	131	1.0
+6) Adult 4	33	0.2
+7) Adult 5	13	0.1
+8) Adult 6	5	0.0
+9) Adult 7	3	0.0
+10) Adult 8	1	0.0
+11) Adult 9	1	0.0
+12) Child 1	1225	9.1
+13) Child 2	719	5.3
+14) Child 3	232	1.7
+15) Child 4	105	0.8
+16) Child 5	59	0.4
+17) Child 6	43	0.3
+18) Child 7	22	0.2
+19) Child 8	11	0.1
+20) Child 9	6	0.0
+21) Child 10	4	0.0
+22) Child 11	2	0.0
+
+
+4) AGE
+Age of household member (constructed from AGE, SPAGE, ADULTAGE series of variables and HHCHILDAGE series of variables)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	13526	7.944	20.541
+1) 0-17	2254	16.7
+2) 18-29	1425	10.5
+3) 30-49	2734	20.2
+4) 50-64	2715	20.1
+5) 65+	3746	27.7
+99) No answer	652	4.8
+
+
+5) SEX
+Sex of adult household member (constructed from SEXASK, SPSEX, ADULTSEX series of variables)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	11174	4.85	17.721
+1) Male	5209	46.6
+2) Female	5583	50.0
+99) Not answered	382	3.4
+Missing	2352
+
+
+6) RELIG
+Religion of household member (constructed from RELIGMOD, SPRELIG, HHADULT_RELIG series of variable and HHCHILD_RELIG series of variables)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	13526	5.709	17.99
+1) Jewish	8136	60.2
+2) Jewish and no religion	28	0.2
+3) Jewish and other religion	275	2.0
+4) No religion	2445	18.1
+5) Another religion	2161	16.0
+99) No answer	481	3.6
+
+
+7) JASIDE
+Adult household member Jewish aside from religion (constructed from JASIDE, SPASIDE, ADULTJASIDE series of variables)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	5087	9.512	26.678
+1) Yes, considers themselves Jewish aside from religion	2043	40.2
+2) No, does not consider themselves Jewish aside from religion	2629	51.7
+99) Refused	415	8.2
+Missing	8439
+
+
+8) RAISE
+Adult household member has a Jewish parent or was raised Jewish (constructed from RELRAISED_A, SPRAISED, ADULTRAISE series of variables)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	13526	60.79	47.65
+1) Yes, had a Jewish parent or was raised Jewish	3311	24.5
+2) No, did not have a Jewish parent and was not raised Jewish	1983	14.7
+99) Refused	8232	60.9
+
+
+9) HISP
+Is the household member of Hispanic, Latino, or Spanish origin, such as Mexican, Puerto Rican, Cuban or Argentinian?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	13526	5.397	17.976
+1) Yes	712	5.3
+2) No	12333	91.2
+99) Not answered	481	3.6
+
+
+10) RACECMB
+Race variable (see RACEMOD, SPRACE, ADULTRACE, HHCHILDRACE in questionnaire for full question wording)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	13526	5.052	19.115
+1) White	12116	89.6
+2) Black or African-American	182	1.3
+3) Asian or Asian-American	202	1.5
+4) Mixed Race	364	2.7
+5) Or some other race	125	0.9
+99) Refused	537	4.0
+
+
+11) RACETHN
+Race/ethnicity variable (see RACEMOD, HISP, SPRACE, SPHISP, ADULTHISP, ADULTRACE, HHCHILDHISP, HHCHILDRACE in the questionnaire for full question wording)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	13526	4.97	18.759
+1) White non-Hispanic	11650	86.1
+2) Black non-Hispanic	168	1.2
+3) Hispanic	712	5.3
+4) Other, non-Hispanic	479	3.5
+99) Don't know/Refused	517	3.8
+
+
+12) PAR
+Is respondent the parent or guardian of this child?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	2428	6.707	22.836
+1) Yes	2151	88.6
+2) No	137	5.6
+99) Not answered	140	5.8
+Missing	11098
+
+
+13) JEWISHCAT
+Final adult household member Jewish identity variable
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	11098	3.408	11.369
+1) Jewish by religion	6618	59.6
+2) Jews of no religion	1018	9.2
+3) Jewish background	984	8.9
+4) Jewish affinity	464	4.2
+5) Not Jewish in any way	1862	16.8
+99) Unknown	152	1.4
+Missing	2428
+
+
+14) JEWISHCATCHILD
+Final child household member Jewish identity variable
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	2428	4.905	16.963
+1) Child being raised Jewish by religion	1518	62.5
+2) Child being raised Jewish by religion and another religion	145	6.0
+3) Child being raised Jewish but NOT by religion	178	7.3
+4) Child not being raised Jewish	511	21.0
+99) Unknown	76	3.1
+Missing	11098
+
+
+15) HHADULTTOT_FIN
+Final adult count variable
+RANGE: 1 to 10
+	N	Mean	Std. Deviation
+Total	13526	2.248	1.006
+1) 	2021	14.9
+2) 	8261	61.1
+3) 	1910	14.1
+4) 	877	6.5
+5) 	289	2.1
+6) 	77	0.6
+7) 	57	0.4
+9) 	24	0.2
+10) 	10	0.1
+
+
+16) HHCHILD_FIN
+Final child count variable
+RANGE: 0 to 11
+	N	Mean	Std. Deviation
+Total	13526	0.917	1.591
+0) 	8346	61.7
+1) 	1693	12.5
+2) 	2012	14.9
+3) 	659	4.9
+4) 	291	2.2
+5) 	115	0.9
+6) 	181	1.3
+7) 	103	0.8
+8) 	53	0.4
+9) 	22	0.2
+10) 	24	0.2
+11) 	27	0.2
+
+
+17) HHWEIGHT
+Full weight for all people in the surveyed households
+RANGE: 50.9205243308405 to 32259.0890226432
+	N	Mean	Std. Deviation
+Total	13526	1492.558	3307.35
+
+
+18) HHWEIGHT1
+Jackknife replicate weights for all people in surveyed households
+RANGE: 34.114670419715 to 32342.6760723984
+	N	Mean	Std. Deviation
+Total	13526	1494.305	3322.329
+
+
+19) HHWEIGHT2
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.1028809441596 to 32624.6904276701
+	N	Mean	Std. Deviation
+Total	13526	1494.765	3325.673
+
+
+20) HHWEIGHT3
+Jackknife replicate weights for all people in surveyed households
+RANGE: 41.704673235776 to 32364.1218087904
+	N	Mean	Std. Deviation
+Total	13526	1493.443	3312.882
+
+
+21) HHWEIGHT4
+Jackknife replicate weights for all people in surveyed households
+RANGE: 46.7500015375812 to 32616.3240252429
+	N	Mean	Std. Deviation
+Total	13526	1493.97	3318.039
+
+
+22) HHWEIGHT5
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.6444295509873 to 32325.0657049915
+	N	Mean	Std. Deviation
+Total	13526	1493.21	3315.276
+
+
+23) HHWEIGHT6
+Jackknife replicate weights for all people in surveyed households
+RANGE: 39.6048734808447 to 32187.5985042351
+	N	Mean	Std. Deviation
+Total	13526	1494.954	3316.477
+
+
+24) HHWEIGHT7
+Jackknife replicate weights for all people in surveyed households
+RANGE: 48.8301847535598 to 32638.0233313239
+	N	Mean	Std. Deviation
+Total	13526	1492.976	3325.18
+
+
+25) HHWEIGHT8
+Jackknife replicate weights for all people in surveyed households
+RANGE: 52.5918096765971 to 32535.3885607895
+	N	Mean	Std. Deviation
+Total	13526	1493.678	3322.377
+
+
+26) HHWEIGHT9
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.5085092407461 to 32080.1200123626
+	N	Mean	Std. Deviation
+Total	13526	1489.411	3298.364
+
+
+27) HHWEIGHT10
+Jackknife replicate weights for all people in surveyed households
+RANGE: 32.9423207585556 to 32495.8080944824
+	N	Mean	Std. Deviation
+Total	13526	1491.221	3305.794
+
+
+28) HHWEIGHT11
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.1635134920536 to 32361.2569405524
+	N	Mean	Std. Deviation
+Total	13526	1491.659	3316.369
+
+
+29) HHWEIGHT12
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.102068146825 to 33746.5983696472
+	N	Mean	Std. Deviation
+Total	13526	1493.438	3340.112
+
+
+30) HHWEIGHT13
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.8671344127591 to 32775.9783907722
+	N	Mean	Std. Deviation
+Total	13526	1492.791	3330.902
+
+
+31) HHWEIGHT14
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.2540152896673 to 32920.4566573791
+	N	Mean	Std. Deviation
+Total	13526	1494.255	3322.834
+
+
+32) HHWEIGHT15
+Jackknife replicate weights for all people in surveyed households
+RANGE: 41.876147932061 to 33011.353865435
+	N	Mean	Std. Deviation
+Total	13526	1494.073	3328.503
+
+
+33) HHWEIGHT16
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.080268679563 to 32531.8078343123
+	N	Mean	Std. Deviation
+Total	13526	1492.132	3303.689
+
+
+34) HHWEIGHT17
+Jackknife replicate weights for all people in surveyed households
+RANGE: 36.2223946806609 to 32642.5465122681
+	N	Mean	Std. Deviation
+Total	13526	1491.611	3325.51
+
+
+35) HHWEIGHT18
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7326475917255 to 32611.4292681712
+	N	Mean	Std. Deviation
+Total	13526	1493.33	3330.093
+
+
+36) HHWEIGHT19
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.1052052015927 to 32413.1698316491
+	N	Mean	Std. Deviation
+Total	13526	1492.659	3311.34
+
+
+37) HHWEIGHT20
+Jackknife replicate weights for all people in surveyed households
+RANGE: 48.4720646537926 to 32218.4919925458
+	N	Mean	Std. Deviation
+Total	13526	1492.47	3317.166
+
+
+38) HHWEIGHT21
+Jackknife replicate weights for all people in surveyed households
+RANGE: 41.7300947318821 to 32289.9626383018
+	N	Mean	Std. Deviation
+Total	13526	1492.696	3305.683
+
+
+39) HHWEIGHT22
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.6745937324315 to 32614.0060540327
+	N	Mean	Std. Deviation
+Total	13526	1493.547	3323.26
+
+
+40) HHWEIGHT23
+Jackknife replicate weights for all people in surveyed households
+RANGE: 48.7333875686175 to 32064.9384975474
+	N	Mean	Std. Deviation
+Total	13526	1492.616	3305.015
+
+
+41) HHWEIGHT24
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.3040850149006 to 32500.0711308685
+	N	Mean	Std. Deviation
+Total	13526	1490.857	3319.993
+
+
+42) HHWEIGHT25
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.3140715634974 to 32122.1879270258
+	N	Mean	Std. Deviation
+Total	13526	1492.143	3310.515
+
+
+43) HHWEIGHT26
+Jackknife replicate weights for all people in surveyed households
+RANGE: 49.8507246885891 to 32687.6012943566
+	N	Mean	Std. Deviation
+Total	13526	1493.479	3317.374
+
+
+44) HHWEIGHT27
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.0685285072161 to 32292.6538478153
+	N	Mean	Std. Deviation
+Total	13526	1494.039	3314.905
+
+
+45) HHWEIGHT28
+Jackknife replicate weights for all people in surveyed households
+RANGE: 38.6390189500733 to 32667.1803915091
+	N	Mean	Std. Deviation
+Total	13526	1491.193	3324.075
+
+
+46) HHWEIGHT29
+Jackknife replicate weights for all people in surveyed households
+RANGE: 35.8003420559107 to 32615.8784801564
+	N	Mean	Std. Deviation
+Total	13526	1495.787	3332.939
+
+
+47) HHWEIGHT30
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.5527557230507 to 32879.0169120264
+	N	Mean	Std. Deviation
+Total	13526	1494.244	3322.15
+
+
+48) HHWEIGHT31
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.5158783962807 to 32277.6725540006
+	N	Mean	Std. Deviation
+Total	13526	1493.05	3307.203
+
+
+49) HHWEIGHT32
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.3206660952775 to 32371.1165366701
+	N	Mean	Std. Deviation
+Total	13526	1492.044	3313.921
+
+
+50) HHWEIGHT33
+Jackknife replicate weights for all people in surveyed households
+RANGE: 47.804599432305 to 32135.182983028
+	N	Mean	Std. Deviation
+Total	13526	1489.942	3300.639
+
+
+51) HHWEIGHT34
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.2128423836151 to 32377.1260872732
+	N	Mean	Std. Deviation
+Total	13526	1493.625	3321.807
+
+
+52) HHWEIGHT35
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.9917599329082 to 32238.8137569126
+	N	Mean	Std. Deviation
+Total	13526	1494.003	3320.517
+
+
+53) HHWEIGHT36
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7628747975637 to 32829.8553525584
+	N	Mean	Std. Deviation
+Total	13526	1493.24	3320.668
+
+
+54) HHWEIGHT37
+Jackknife replicate weights for all people in surveyed households
+RANGE: 44.0831039797255 to 33719.2384815526
+	N	Mean	Std. Deviation
+Total	13526	1490.591	3322.94
+
+
+55) HHWEIGHT38
+Jackknife replicate weights for all people in surveyed households
+RANGE: 37.4958963744752 to 32762.348474446
+	N	Mean	Std. Deviation
+Total	13526	1493.252	3325.9
+
+
+56) HHWEIGHT39
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.87525949592 to 32395.4512269016
+	N	Mean	Std. Deviation
+Total	13526	1496.133	3321.734
+
+
+57) HHWEIGHT40
+Jackknife replicate weights for all people in surveyed households
+RANGE: 49.9990973953106 to 32180.5352268162
+	N	Mean	Std. Deviation
+Total	13526	1495.55	3331.938
+
+
+58) HHWEIGHT41
+Jackknife replicate weights for all people in surveyed households
+RANGE: 37.7044994893728 to 32402.5557783332
+	N	Mean	Std. Deviation
+Total	13526	1492.618	3305.919
+
+
+59) HHWEIGHT42
+Jackknife replicate weights for all people in surveyed households
+RANGE: 49.1069017486266 to 32864.3594132602
+	N	Mean	Std. Deviation
+Total	13526	1492.605	3323.303
+
+
+60) HHWEIGHT43
+Jackknife replicate weights for all people in surveyed households
+RANGE: 52.1309022383579 to 34502.3357941205
+	N	Mean	Std. Deviation
+Total	13526	1493.429	3365.651
+
+
+61) HHWEIGHT44
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7106288088695 to 32712.3542338695
+	N	Mean	Std. Deviation
+Total	13526	1493.621	3327.468
+
+
+62) HHWEIGHT45
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.3921684080373 to 32211.358375786
+	N	Mean	Std. Deviation
+Total	13526	1491.926	3318.758
+
+
+63) HHWEIGHT46
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7789236676262 to 32691.3492219463
+	N	Mean	Std. Deviation
+Total	13526	1495.387	3322.319
+
+
+64) HHWEIGHT47
+Jackknife replicate weights for all people in surveyed households
+RANGE: 37.7332496224115 to 32280.014379919
+	N	Mean	Std. Deviation
+Total	13526	1493.799	3316.662
+
+
+65) HHWEIGHT48
+Jackknife replicate weights for all people in surveyed households
+RANGE: 35.7315117990218 to 32605.9129293311
+	N	Mean	Std. Deviation
+Total	13526	1489.265	3308.721
+
+
+66) HHWEIGHT49
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.0131213234287 to 32363.3921164168
+	N	Mean	Std. Deviation
+Total	13526	1494.257	3317.431
+
+
+67) HHWEIGHT50
+Jackknife replicate weights for all people in surveyed households
+RANGE: 47.7549842729023 to 32846.350896785
+	N	Mean	Std. Deviation
+Total	13526	1498.001	3354.268
+
+
+68) HHWEIGHT51
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.4977252913584 to 32558.9224573741
+	N	Mean	Std. Deviation
+Total	13526	1493.66	3315.455
+
+
+69) HHWEIGHT52
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.5834740775894 to 32224.9684101614
+	N	Mean	Std. Deviation
+Total	13526	1485.192	3291.98
+
+
+70) HHWEIGHT53
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.3195600244752 to 32575.8029543689
+	N	Mean	Std. Deviation
+Total	13526	1493.738	3318.954
+
+
+71) HHWEIGHT54
+Jackknife replicate weights for all people in surveyed households
+RANGE: 26.3193792441964 to 32807.6896211031
+	N	Mean	Std. Deviation
+Total	13526	1492.264	3322.399
+
+
+72) HHWEIGHT55
+Jackknife replicate weights for all people in surveyed households
+RANGE: 39.2424485503584 to 32558.1295785393
+	N	Mean	Std. Deviation
+Total	13526	1494.712	3323.518
+
+
+73) HHWEIGHT56
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7324804542729 to 32353.2137359641
+	N	Mean	Std. Deviation
+Total	13526	1493.983	3321.617
+
+
+74) HHWEIGHT57
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.6471628353318 to 32254.0131650847
+	N	Mean	Std. Deviation
+Total	13526	1490.49	3301.701
+
+
+75) HHWEIGHT58
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.6466384469722 to 32078.5211702139
+	N	Mean	Std. Deviation
+Total	13526	1482.921	3264.967
+
+
+76) HHWEIGHT59
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.2484698506836 to 32827.3184029069
+	N	Mean	Std. Deviation
+Total	13526	1491.464	3319.84
+
+
+77) HHWEIGHT60
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.6182352404859 to 32828.5592077593
+	N	Mean	Std. Deviation
+Total	13526	1493.384	3328.145
+
+
+78) HHWEIGHT61
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.2292731199475 to 32375.1603217109
+	N	Mean	Std. Deviation
+Total	13526	1490.249	3308.146
+
+
+79) HHWEIGHT62
+Jackknife replicate weights for all people in surveyed households
+RANGE: 48.070958878379 to 32144.8537638953
+	N	Mean	Std. Deviation
+Total	13526	1493.418	3303.156
+
+
+80) HHWEIGHT63
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.0339232871629 to 32358.8981587807
+	N	Mean	Std. Deviation
+Total	13526	1493.298	3317.477
+
+
+81) HHWEIGHT64
+Jackknife replicate weights for all people in surveyed households
+RANGE: 28.0030001095655 to 32321.6837811392
+	N	Mean	Std. Deviation
+Total	13526	1493.721	3326.303
+
+
+82) HHWEIGHT65
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.6534425587268 to 32152.1576709147
+	N	Mean	Std. Deviation
+Total	13526	1493.317	3312.519
+
+
+83) HHWEIGHT66
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.8902130244666 to 32538.6274794161
+	N	Mean	Std. Deviation
+Total	13526	1494.674	3325.749
+
+
+84) HHWEIGHT67
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7576723864131 to 32462.5331564413
+	N	Mean	Std. Deviation
+Total	13526	1493.342	3316.834
+
+
+85) HHWEIGHT68
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.5817399085818 to 32915.4572401416
+	N	Mean	Std. Deviation
+Total	13526	1492.558	3332.098
+
+
+86) HHWEIGHT69
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.8954814872676 to 32431.3919906907
+	N	Mean	Std. Deviation
+Total	13526	1492.696	3308.316
+
+
+87) HHWEIGHT70
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.6930272862946 to 32334.5426806454
+	N	Mean	Std. Deviation
+Total	13526	1491.718	3309.49
+
+
+88) HHWEIGHT71
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.9338389966983 to 32196.3191728578
+	N	Mean	Std. Deviation
+Total	13526	1493.673	3310.087
+
+
+89) HHWEIGHT72
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.7791118344522 to 32308.6778890131
+	N	Mean	Std. Deviation
+Total	13526	1493.031	3318.753
+
+
+90) HHWEIGHT73
+Jackknife replicate weights for all people in surveyed households
+RANGE: 35.9181226256989 to 32697.6609355644
+	N	Mean	Std. Deviation
+Total	13526	1492.267	3326.11
+
+
+91) HHWEIGHT74
+Jackknife replicate weights for all people in surveyed households
+RANGE: 42.5594684236198 to 32131.5309989608
+	N	Mean	Std. Deviation
+Total	13526	1492.118	3308.785
+
+
+92) HHWEIGHT75
+Jackknife replicate weights for all people in surveyed households
+RANGE: 37.2745598449673 to 32906.7752620983
+	N	Mean	Std. Deviation
+Total	13526	1492.125	3325.873
+
+
+93) HHWEIGHT76
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.0804009619626 to 32475.7640674711
+	N	Mean	Std. Deviation
+Total	13526	1493.51	3319.885
+
+
+94) HHWEIGHT77
+Jackknife replicate weights for all people in surveyed households
+RANGE: 33.6555315923172 to 32948.8590237492
+	N	Mean	Std. Deviation
+Total	13526	1493.281	3341.442
+
+
+95) HHWEIGHT78
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.3559786802047 to 32233.6727635699
+	N	Mean	Std. Deviation
+Total	13526	1491.95	3308.412
+
+
+96) HHWEIGHT79
+Jackknife replicate weights for all people in surveyed households
+RANGE: 49.9984072131673 to 32312.0382738032
+	N	Mean	Std. Deviation
+Total	13526	1492.958	3313.585
+
+
+97) HHWEIGHT80
+Jackknife replicate weights for all people in surveyed households
+RANGE: 30.5758578249976 to 32325.5543329887
+	N	Mean	Std. Deviation
+Total	13526	1491.485	3306.436
+
+
+98) HHWEIGHT81
+Jackknife replicate weights for all people in surveyed households
+RANGE: 42.7062365211499 to 33625.0359751242
+	N	Mean	Std. Deviation
+Total	13526	1493.233	3329.441
+
+
+99) HHWEIGHT82
+Jackknife replicate weights for all people in surveyed households
+RANGE: 49.9884483648981 to 32575.1415765592
+	N	Mean	Std. Deviation
+Total	13526	1493.939	3317.404
+
+
+100) HHWEIGHT83
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.9633469786498 to 32083.8277412255
+	N	Mean	Std. Deviation
+Total	13526	1491.247	3307.312
+
+
+101) HHWEIGHT84
+Jackknife replicate weights for all people in surveyed households
+RANGE: 49.7288500481966 to 32314.3893845227
+	N	Mean	Std. Deviation
+Total	13526	1488.349	3308.978
+
+
+102) HHWEIGHT85
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.3109952747674 to 32335.0379683762
+	N	Mean	Std. Deviation
+Total	13526	1492.55	3315.468
+
+
+103) HHWEIGHT86
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.703061033614 to 32403.4234699781
+	N	Mean	Std. Deviation
+Total	13526	1493.324	3317.865
+
+
+104) HHWEIGHT87
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7555018678819 to 32160.8818552926
+	N	Mean	Std. Deviation
+Total	13526	1493.137	3316.821
+
+
+105) HHWEIGHT88
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.2462061761973 to 32334.776001262
+	N	Mean	Std. Deviation
+Total	13526	1492.851	3309.676
+
+
+106) HHWEIGHT89
+Jackknife replicate weights for all people in surveyed households
+RANGE: 52.1379386264067 to 32636.2143551327
+	N	Mean	Std. Deviation
+Total	13526	1492.43	3317.043
+
+
+107) HHWEIGHT90
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.7246271961393 to 32420.9373811049
+	N	Mean	Std. Deviation
+Total	13526	1492.945	3313.32
+
+
+108) HHWEIGHT91
+Jackknife replicate weights for all people in surveyed households
+RANGE: 42.6803427739245 to 32128.3199515119
+	N	Mean	Std. Deviation
+Total	13526	1492.347	3302.369
+
+
+109) HHWEIGHT92
+Jackknife replicate weights for all people in surveyed households
+RANGE: 39.2979119556763 to 32792.702725676
+	N	Mean	Std. Deviation
+Total	13526	1491.844	3333.691
+
+
+110) HHWEIGHT93
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.4996122417709 to 32234.8699643279
+	N	Mean	Std. Deviation
+Total	13526	1491.762	3308.342
+
+
+111) HHWEIGHT94
+Jackknife replicate weights for all people in surveyed households
+RANGE: 51.3426524615608 to 32412.3733293791
+	N	Mean	Std. Deviation
+Total	13526	1493.499	3320.36
+
+
+112) HHWEIGHT95
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.8113696170825 to 32403.8875719111
+	N	Mean	Std. Deviation
+Total	13526	1491.726	3309.851
+
+
+113) HHWEIGHT96
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.600169063601 to 32384.89269952
+	N	Mean	Std. Deviation
+Total	13526	1494.001	3315.865
+
+
+114) HHWEIGHT97
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.464562294433 to 33198.8582490744
+	N	Mean	Std. Deviation
+Total	13526	1488.286	3336.082
+
+
+115) HHWEIGHT98
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.4062928375402 to 32961.4276044713
+	N	Mean	Std. Deviation
+Total	13526	1492.763	3321.233
+
+
+116) HHWEIGHT99
+Jackknife replicate weights for all people in surveyed households
+RANGE: 50.3761124721333 to 32603.4954138791
+	N	Mean	Std. Deviation
+Total	13526	1490.819	3324.377
+
+
+117) HHWEIGHT100
+Jackknife replicate weights for all people in surveyed households
+RANGE: 36.278409375689 to 33100.9198768086
+	N	Mean	Std. Deviation
+Total	13526	1488.98	3305.497
+
+
+118) I-RELIGION
+Religion of household member (constructed from RELIGMOD, SPRELIG, HHADULT_RELIG series of variable and HHCHILD_RELIG series of variables) (Recoded for use with online analysis)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	13045	1.917	1.238
+1) Jewish	8136	62.4
+2) Jewish and other/no religion	303	2.3
+3) Another religion	2161	16.6
+4) No religion	2445	18.7
+Missing	481
+
+
+119) I-SEX
+Sex of adult household member (constructed from SEXASK, SPSEX, ADULTSEX series of variables) (Recoded for use with online analysis)
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10792	1.517	0.5
+1) Male	5209	48.3
+2) Female	5583	51.7
+Missing	2734
+
+
+120) I-AGE
+Age of household member (constructed from AGE, SPAGE, ADULTAGE series of variables and HHCHILDAGE series of variables) (Recoded for use with online analysis)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	12874	3.332	1.441
+1) 0-17	2254	17.5
+2) 18-29	1425	11.1
+3) 30-49	2734	21.2
+4) 50-64	2715	21.1
+5) 65+	3746	29.1
+Missing	652
+
+

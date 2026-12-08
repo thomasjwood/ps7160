@@ -1,0 +1,5718 @@
+Data File: NHANES 2017-March 2020 Pre-Pandemic Demographic and Questionnaire Data (CDC components: P_DEMO, P_HUQ, P_ACQ, P_ALQ, P_AUQ, P_BPQ, P_CDQ, P_HSQ, P_DPQ, P_DIQ, P_ECQ, P_HIQ, P_IMQ, P_KIQ_U, P_MCQ, P_OHQ, P_OSQ, P_PUQMEC, P_PAQ, P_SMQRTU, P_SLQ, P_SMQ, P_SMQFAM, P_WHQMEC, P_WHQ) (Full Data Codebook)
+
+1) SEQN
+[Demographics: Demographic Variables and Sample Weights (P_DEMO)] Respondent sequence number
+RANGE: 109263 to 124822
+	N	Mean	Std. Deviation
+Total	15560	117042.5	4491.929
+
+
+2) SDDSRVYR
+Data release cycle
+RANGE: 66 to 66
+	N	Mean	Std. Deviation
+Total	15560	66	0
+66) NHANES 2017-2020 public release	15560	100.0
+
+
+3) RIDSTATR
+Interview/Examination status
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.919	0.273
+1) Interviewed only	1260	8.1
+2) Both interviewed and MEC examined	14300	91.9
+
+
+4) RIAGENDR
+Gender
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.504	0.5
+1) Male	7721	49.6
+2) Female	7839	50.4
+
+
+5) RIDAGEYR
+Age in years at screening
+RANGE: 0 to 80
+	N	Mean	Std. Deviation
+Total	15560	33.742	25.321
+80) 80 years of age and over	682	4.4
+
+
+6) RIDAGEMN
+Age in months at screening - 0 to 24 mos
+RANGE: 0 to 24
+	N	Mean	Std. Deviation
+Total	987	10.519	7.079
+Missing	14573
+
+
+7) RIDRETH1
+Race/Hispanic origin
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	15560	3.25	1.223
+1) Mexican American	1990	12.8
+2) Other Hispanic	1544	9.9
+3) Non-Hispanic White	5271	33.9
+4) Non-Hispanic Black	4098	26.3
+5) Other Race - Including Multi-Racial	2657	17.1
+
+
+8) RIDRETH3
+Race/Hispanic origin w/ NH Asian
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	15560	3.486	1.623
+1) Mexican American	1990	12.8
+2) Other Hispanic	1544	9.9
+3) Non-Hispanic White	5271	33.9
+4) Non-Hispanic Black	4098	26.3
+6) Non-Hispanic Asian	1638	10.5
+7) Other Race - Including Multi-Racial	1019	6.5
+
+
+9) RIDEXMON
+Six month time period
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14300	1.474	0.499
+1) November 1 through April 30	7520	52.6
+2) May 1 through October 31	6780	47.4
+Missing	1260
+
+
+10) DMDBORN4
+Country of birth
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	15560	1.23	1.728
+1) Born in 50 US states or Washington, DC	12525	80.5
+2) Others	3028	19.5
+77) Refused	6	0.0
+99) Don't Know	1	0.0
+
+
+11) DMDYRUSZ
+Length of time in US
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3028	6.701	18.534
+1) Less than 5 years	501	16.5
+2) 5 years or more, but less than 15 years	594	19.6
+3) 15 years or more, but less than 30 years	935	30.9
+4) 30 years or more	864	28.5
+77) Refused	42	1.4
+99) Don't Know	92	3.0
+Missing	12532
+
+
+12) DMDEDUC2
+Education level - Adults 20+
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	3.552	1.214
+1) Less than 9th grade	719	7.8
+2) 9-11th grade (Includes 12th grade with no diploma)	1041	11.3
+3) High school graduate/GED or equivalent	2225	24.1
+4) Some college or AA degree	2975	32.2
+5) College graduate or above	2257	24.4
+7) Refused	2	0.0
+9) Don't Know	13	0.1
+Missing	6328
+
+
+13) DMDMARTZ
+Marital status
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	9232	1.709	2.756
+1) Married/Living with Partner	5279	57.2
+2) Widowed/Divorced/Separated	2148	23.3
+3) Never married	1795	19.4
+77) Refused	8	0.1
+99) Don't Know	2	0.0
+Missing	6328
+
+
+14) RIDEXPRG
+Pregnancy status at exam
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1874	2.051	0.376
+1) Yes, positive lab pregnancy test or self-reported pregnant at exam	87	4.6
+2) The participant was not pregnant at exam	1604	85.6
+3) Cannot ascertain if the participant is pregnant at exam	183	9.8
+Missing	13686
+
+
+15) SIALANG
+Language of SP Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.1	0.3
+1) English	14003	90.0
+2) Spanish	1557	10.0
+
+
+16) SIAPROXY
+Proxy used in SP Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.645	0.478
+1) Yes	5519	35.5
+2) No	10041	64.5
+
+
+17) SIAINTRP
+Interpreter used in SP Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.974	0.158
+1) Yes	401	2.6
+2) No	15159	97.4
+
+
+18) FIALANG
+Language of Family Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14481	1.095	0.293
+1) English	13112	90.5
+2) Spanish	1369	9.5
+Missing	1079
+
+
+19) FIAPROXY
+Proxy used in Family Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14481	1.998	0.043
+1) Yes	27	0.2
+2) No	14454	99.8
+Missing	1079
+
+
+20) FIAINTRP
+Interpreter used in Family Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14481	1.978	0.146
+1) Yes	317	2.2
+2) No	14164	97.8
+Missing	1079
+
+
+21) MIALANG
+Language of MEC Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11000	1.069	0.254
+1) English	10239	93.1
+2) Spanish	761	6.9
+Missing	4560
+
+
+22) MIAPROXY
+Proxy used in MEC Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11000	1.992	0.088
+1) Yes	86	0.8
+2) No	10914	99.2
+Missing	4560
+
+
+23) MIAINTRP
+Interpreter used in MEC Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11000	1.977	0.151
+1) Yes	256	2.3
+2) No	10744	97.7
+Missing	4560
+
+
+24) AIALANGA
+Language of ACASI Interview
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	8224	1.117	0.359
+1) English	7372	89.6
+2) Spanish	745	9.1
+3) Asian languages	107	1.3
+Missing	7336
+
+
+25) WTINTPRP
+Full sample interview weight
+RANGE: 1017.784 to 338363.6
+	N	Mean	Std. Deviation
+Total	15560	20714.92	25323.92
+
+
+26) WTMECPRP
+Full sample MEC exam weight
+RANGE: 0 to 367555.7
+	N	Mean	Std. Deviation
+Total	15560	20714.92	27114.91
+
+
+27) SDMVPSU
+Masked variance pseudo-PSU
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	15560	1.541	0.541
+
+
+28) SDMVSTRA
+Masked variance pseudo-stratum
+RANGE: 149 to 172
+	N	Mean	Std. Deviation
+Total	15560	160.268	6.974
+
+
+29) INDFMPIR
+Ratio of family income to poverty
+RANGE: 0 to 5
+	N	Mean	Std. Deviation
+Total	13359	2.406	1.634
+5) Value greater than or equal to 5.00	2146	16.1
+Missing	2201
+
+
+30) HUQ010
+[Questionnaire: Hospital Utilization & Access to Care (P_HUQ)] General health condition
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	15560	2.406	1.106
+1) Excellent,	4031	25.9
+2) Very good,	4251	27.3
+3) Good,	4665	30.0
+4) Fair, or	2176	14.0
+5) Poor?	427	2.7
+7) Refused	6	0.0
+9) Don't know	4	0.0
+
+
+31) HUQ030
+Routine place to go for healthcare
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	15560	1.138	0.376
+1) Yes	13514	86.9
+2) There is no place	1968	12.6
+3) There is more than one place	74	0.5
+7) Refused	1	0.0
+9) Don't know	3	0.0
+
+
+32) HUQ051
+#times receive healthcare over past year
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	15560	2.551	5.228
+0) None	2020	13.0
+1) 1	3345	21.5
+2) 2 to 3	5009	32.2
+3) 4 to 5	2389	15.4
+4) 6 to 7	1006	6.5
+5) 8 to 9	421	2.7
+6) 10 to 12	677	4.4
+7) 13 to 15	207	1.3
+8) 16 or more	446	2.9
+99) Don't know	40	0.3
+
+
+33) HUD062
+How long since last healthcare visit
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	2020	2.894	7.803
+0) never	69	3.4
+1) within the past year (anytime less than 12 months ago)	379	18.8
+2) within the last 2 years (1 year but less than 2 years ago)	749	37.1
+3) within the last 5 years (2 years but less than 5 years ago)	559	27.7
+4) 5 years ago or more	251	12.4
+99) Don't know	13	0.6
+Missing	13540
+
+
+34) HUQ071
+Overnight hospital patient in last year
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	15560	1.911	0.309
+1) Yes	1415	9.1
+2) No	14141	90.9
+9) Don't know	4	0.0
+
+
+35) HUQ090
+Seen mental health professional/past yr
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	13836	1.898	0.335
+1) Yes	1451	10.5
+2) No	12379	89.5
+7) Refused	2	0.0
+9) Don't know	4	0.0
+Missing	1724
+
+
+36) ACD011A
+[Questionnaire: Acculturation (P_ACQ)] Speak English at home - NHW or NHB
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	9238	1	0
+1) English	9238	100.0
+Missing	6322
+
+
+37) ACD011B
+Speak Spanish at home - NHW or NHB
+RANGE: 8 to 8
+	N	Mean	Std. Deviation
+Total	42	8	0
+8) Spanish	42	100.0
+Missing	15518
+
+
+38) ACD011C
+Speak other language at home -NHW or NHB
+RANGE: 9 to 9
+	N	Mean	Std. Deviation
+Total	259	9	0
+9) Other	259	100.0
+Missing	15301
+
+
+39) ACD040
+Language(s) spoken at home - Hispanics
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3168	2.965	1.542
+1) Only Spanish,	828	26.1
+2) More Spanish than English	516	16.3
+3) Both equally	522	16.5
+4) More English than Spanish	570	18.0
+5) Only English	723	22.8
+7) Refused	4	0.1
+9) Don't know	5	0.2
+Missing	12392
+
+
+40) ACD110
+Language(s) spoken at home - Asians
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1582	2.857	1.697
+1) Only Non-English language	600	37.9
+2) More Non-English than English	142	9.0
+3) Both equally	178	11.3
+4) More English than Non-English	212	13.4
+5) Only English	449	28.4
+9) Don't know	1	0.1
+Missing	13978
+
+
+41) ALQ111
+[Questionnaire: Alcohol Use (P_ALQ)] Ever had a drink of any kind of alcohol
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	8370	1.104	0.305
+1) Yes	7503	89.6
+2) No	867	10.4
+Missing	7190
+
+
+42) ALQ121
+Past 12 mo how often drink alcoholic bev
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	7503	4.946	3.976
+0) Never in the last year	1638	21.8
+1) Every day	240	3.2
+2) Nearly every day	273	3.6
+3) 3 to 4 times a week	514	6.9
+4) 2 times a week	586	7.8
+5) Once a week	562	7.5
+6) 2 to 3 times a month	1042	13.9
+7) Once a month	570	7.6
+8) 7 to 11 times in the last year	457	6.1
+9) 3 to 6 times in the last year	795	10.6
+10) 1 to 2 times in the last year	822	11.0
+77) Refused	2	0.0
+99) Don't know	2	0.0
+Missing	8057
+
+
+43) ALQ130
+Avg # alcoholic drinks/day - past 12 mos
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	5863	4.188	40.355
+15) 15 drinks or more	29	0.5
+777) Refused	1	0.0
+999) Don't know	9	0.2
+Missing	9697
+
+
+44) ALQ142
+# days have 4 or 5 drinks/past 12 mos
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	5863	3.391	6.646
+0) Never in the last year	3381	57.7
+1) Every day	60	1.0
+2) Nearly every day	52	0.9
+3) 3 to 4 times a week	114	1.9
+4) 2 times a week	176	3.0
+5) Once a week	164	2.8
+6) 2 to 3 times a month	349	6.0
+7) Once a month	269	4.6
+8) 7 to 11 times in the last year	174	3.0
+9) 3 to 6 times in the last year	407	6.9
+10) 1 to 2 times in the last year	698	11.9
+77) Refused	2	0.0
+99) Don't know	17	0.3
+Missing	9697
+
+
+45) ALQ270
+# times 4-5 drinks in 2hrs/past 12 mos
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	2471	4.541	11.288
+0) Never in the last year	1362	55.1
+1) Every day	29	1.2
+2) Nearly every day	27	1.1
+3) 3 to 4 times a week	41	1.7
+4) 2 times a week	60	2.4
+5) Once a week	84	3.4
+6) 2 to 3 times a month	96	3.9
+7) Once a month	133	5.4
+8) 7 to 11 times in the last year	61	2.5
+9) 3 to 6 times in the last year	135	5.5
+10) 1 to 2 times in the last year	412	16.7
+77) Refused	2	0.1
+99) Don't know	29	1.2
+Missing	13089
+
+
+46) ALQ280
+# times 8+ drinks in 1 day/past 12 mos
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	2471	3.291	7.358
+0) Never in the last year	1538	62.2
+1) Every day	17	0.7
+2) Nearly every day	26	1.1
+3) 3 to 4 times a week	34	1.4
+4) 2 times a week	53	2.1
+5) Once a week	68	2.8
+6) 2 to 3 times a month	76	3.1
+7) Once a month	109	4.4
+8) 7 to 11 times in the last year	60	2.4
+9) 3 to 6 times in the last year	126	5.1
+10) 1 to 2 times in the last year	353	14.3
+77) Refused	2	0.1
+99) Don't know	9	0.4
+Missing	13089
+
+
+47) ALQ290
+# times 12+ drinks in 1 day/past 12 mos
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	933	4.373	10.021
+0) Never in the last year	502	53.8
+1) Every day	5	0.5
+2) Nearly every day	11	1.2
+3) 3 to 4 times a week	16	1.7
+4) 2 times a week	23	2.5
+5) Once a week	47	5.0
+6) 2 to 3 times a month	38	4.1
+7) Once a month	45	4.8
+8) 7 to 11 times in the last year	29	3.1
+9) 3 to 6 times in the last year	46	4.9
+10) 1 to 2 times in the last year	162	17.4
+77) Refused	1	0.1
+99) Don't know	8	0.9
+Missing	14627
+
+
+48) ALQ151
+Ever have 4/5 or more drinks every day?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7501	1.859	0.438
+1) Yes	1125	15.0
+2) No	6366	84.9
+7) Refused	1	0.0
+9) Don't know	9	0.1
+Missing	8059
+
+
+49) ALQ170
+Past 30 days # times 4-5 drinks on an oc
+RANGE: 0 to 999
+	N	Mean	Std. Deviation
+Total	5849	14.965	111.289
+30) More than 20 times a month	74	1.3
+777) Refused	36	0.6
+999) Don't know	52	0.9
+Missing	9711
+
+
+50) AUQ054
+[Questionnaire: Audiometry (P_AUQ)] General condition of hearing
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	14986	1.806	2.165
+1) Excellent	7275	48.5
+2) Good	5204	34.7
+3) A little trouble	1541	10.3
+4) Moderate hearing trouble	661	4.4
+5) A lot of trouble	273	1.8
+6) Deaf	26	0.2
+99) Don't know	6	0.0
+Missing	574
+
+
+51) AUQ060
+Hear a whisper from across a quiet room?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2792	1.479	1.133
+1) Yes	1817	65.1
+2) No	923	33.1
+7) Refused	1	0.0
+9) Don't know	51	1.8
+Missing	12768
+
+
+52) AUQ070
+Hear normal voice across a quiet room?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	975	1.464	1.041
+1) Yes	626	64.2
+2) No	334	34.3
+7) Refused	1	0.1
+9) Don't know	14	1.4
+Missing	14585
+
+
+53) AUQ080
+Hear a shout from across a quiet room?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	349	1.347	1.092
+1) Yes	270	77.4
+2) No	73	20.9
+9) Don't know	6	1.7
+Missing	15211
+
+
+54) AUQ090
+Hear if spoken loudly to in better ear?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	79	1.823	1.933
+1) Yes	49	62.0
+2) No	25	31.6
+9) Don't know	5	6.3
+Missing	15481
+
+
+55) AUQ400
+When began to have hearing loss?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1028	7.729	14.815
+1) Before age 1 year old	26	2.5
+2) Between 2 and 5 years old	52	5.1
+3) Between 6 and 19 years old	139	13.5
+4) Between 20 and 39 years old	75	7.3
+5) Between 40 and 59 years old	130	12.6
+6) Between 60 and 69 years old	204	19.8
+7) 70 years and older	358	34.8
+8) No hearing loss	18	1.8
+99) Don't know	26	2.5
+Missing	14532
+
+
+56) AUQ410A
+Cause of hearing loss-Genetic/Hereditary
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	150	32.867	45.939
+1) Genetic/Hereditary causes	101	67.3
+77) Refused	1	0.7
+99) Don't know	48	32.0
+Missing	15410
+
+
+57) AUQ410B
+Cause of hearing loss-Ear infections
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	156	2	0
+2) Ear infections (including fluid in ears)	156	100.0
+Missing	15404
+
+
+58) AUQ410C
+Cause of hearing loss-Ear diseases
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	26	3	0
+3) Ear diseases (Otosclerosis, Menieres, Tumor)	26	100.0
+Missing	15534
+
+
+59) AUQ410D
+Cause of hearing loss-Illness/Infections
+RANGE: 4 to 4
+	N	Mean	Std. Deviation
+Total	34	4	0
+4) Illness/Infections (Measles, Meningitis, Mumps)	34	100.0
+Missing	15526
+
+
+60) AUQ410E
+Cause of hearing loss-Drugs/Medications
+RANGE: 5 to 5
+	N	Mean	Std. Deviation
+Total	9	5	0
+5) Drugs/Medications	9	100.0
+Missing	15551
+
+
+61) AUQ410F
+Cause of hearing loss-Head/Neck injury
+RANGE: 6 to 6
+	N	Mean	Std. Deviation
+Total	29	6	0
+6) Head or neck injury/trauma	29	100.0
+Missing	15531
+
+
+62) AUQ410G
+Cause of hearing loss-Loud brief noise
+RANGE: 7 to 7
+	N	Mean	Std. Deviation
+Total	152	7	0
+7) Loud brief explosive noise/sounds	152	100.0
+Missing	15408
+
+
+63) AUQ410H
+Cause of hearing loss-Long-term noise
+RANGE: 8 to 8
+	N	Mean	Std. Deviation
+Total	297	8	0
+8) Noise exposure, long-term (machinery, etc.)	297	100.0
+Missing	15263
+
+
+64) AUQ410I
+Cause of hearing loss-Aging
+RANGE: 9 to 9
+	N	Mean	Std. Deviation
+Total	532	9	0
+9) Aging, getting older	532	100.0
+Missing	15028
+
+
+65) AUQ410J
+Cause of hearing loss-Others
+RANGE: 10 to 10
+	N	Mean	Std. Deviation
+Total	41	10	0
+10) Other causes	41	100.0
+Missing	15519
+
+
+66) AUQ156
+Ever used assistive listening devices?
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	1029	1.794	0.439
+1) Yes	217	21.1
+2) No	811	78.8
+7) Refused	1	0.1
+Missing	14531
+
+
+67) AUQ420
+Ever had ear infections or earaches?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5659	1.538	0.725
+1) Yes	2813	49.7
+2) No	2818	49.8
+9) Don't know	28	0.5
+Missing	9901
+
+
+68) AUQ430
+Ever had 3 or more ear infections?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2813	1.649	1.041
+1) Yes	1287	45.8
+2) No	1483	52.7
+9) Don't know	43	1.5
+Missing	12747
+
+
+69) AUQ139
+Ever had tube placed in ear?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2813	1.93	0.757
+1) Yes	377	13.4
+2) No	2410	85.7
+7) Refused	1	0.0
+9) Don't know	25	0.9
+Missing	12747
+
+
+70) AUQ144
+Last time hearing tested by specialist?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5659	2.985	1.901
+1) Less than a year ago	1451	25.6
+2) 1 year to 4 years ago	1541	27.2
+3) 5 to 9 years ago	622	11.0
+4) Ten or more years ago	560	9.9
+5) Never	1276	22.5
+7) Refused	4	0.1
+9) Don't know	205	3.6
+Missing	9901
+
+
+71) AUQ147
+Now use hearing aid/ amplifier/ implant
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	5659	1.943	0.231
+1) Yes	321	5.7
+2) No	5338	94.3
+Missing	9901
+
+
+72) AUQ149A
+Now use a hearing aid
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	310	1	0
+1) A hearing aid	310	100.0
+Missing	15250
+
+
+73) AUQ149B
+Now use a personal sound amplifier
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	13	2	0
+2) A personal sound amplifier	13	100.0
+Missing	15547
+
+
+74) AUQ149C
+Now have a cochlear implant
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	4	3	0
+3) A Cochlear implant	4	100.0
+Missing	15556
+
+
+75) AUQ153
+Past 2 weeks how often worn hearing aid
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	321	3.545	0.958
+1) Less than 1 hour a day	18	5.6
+2) 1 to 3 hours a day	30	9.3
+3) 4 to 7 hours a day	55	17.1
+4) 8 or more hours per day	195	60.7
+5) Never	23	7.2
+Missing	15239
+
+
+76) AUQ630
+Ever worn hearing aid/amplifier/implant
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5338	1.986	0.157
+1) Yes	84	1.6
+2) No	5253	98.4
+9) Don't know	1	0.0
+Missing	10222
+
+
+77) AUQ440
+Ever had Special Ed/Early Intervention
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3020	1.779	0.477
+1) Yes	689	22.8
+2) No	2328	77.1
+9) Don't know	3	0.1
+Missing	12540
+
+
+78) AUQ450A
+Had service for speech-language
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	471	1	0
+1) Speech-language	471	100.0
+Missing	15089
+
+
+79) AUQ450B
+Had service for reading
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	291	2	0
+2) Reading	291	100.0
+Missing	15269
+
+
+80) AUQ450C
+Had service for hearing/listening skills
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	72	3	0
+3) Hearing or listening skills	72	100.0
+Missing	15488
+
+
+81) AUQ450D
+Had service for intellectual disability
+RANGE: 4 to 4
+	N	Mean	Std. Deviation
+Total	96	4	0
+4) Intellectual disability	96	100.0
+Missing	15464
+
+
+82) AUQ450E
+Had service for movement/mobility issues
+RANGE: 5 to 5
+	N	Mean	Std. Deviation
+Total	81	5	0
+5) Movement or mobility difficulties	81	100.0
+Missing	15479
+
+
+83) AUQ450F
+Had service for other disabilities
+RANGE: 6 to 6
+	N	Mean	Std. Deviation
+Total	158	6	0
+6) Other developmental or disability problems	158	100.0
+Missing	15402
+
+
+84) AUQ460
+Exposed to very loud noise 10+ hrs/wk
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3020	1.993	0.343
+1) Yes	62	2.1
+2) No	2952	97.7
+9) Don't know	6	0.2
+Missing	12540
+
+
+85) AUQ470
+How long exposed to loud noise 10+hrs/wk
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	62	2.452	1.533
+1) Less than 1 year	24	38.7
+2) 1 to 2 years	11	17.7
+3) 3 to 4 years	7	11.3
+4) 5 or more years	19	30.6
+9) Don't know	1	1.6
+Missing	15498
+
+
+86) AUQ101
+Difficult to follow conversation w/noise
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	3.638	1.233
+1) Always	182	6.9
+2) Usually	331	12.6
+3) About half the time	510	19.3
+4) Seldom	875	33.2
+5) Never	733	27.8
+9) Don't know	6	0.2
+Missing	12923
+
+
+87) AUQ110
+Hearing causes frustration when talking?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	4.244	1.109
+1) Always	98	3.7
+2) Usually	160	6.1
+3) About half the time	273	10.4
+4) Seldom	591	22.4
+5) Never	1510	57.3
+7) Refused	2	0.1
+9) Don't know	3	0.1
+Missing	12923
+
+
+88) AUQ480
+Avoid groups, limit social life?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	4.583	0.892
+1) Always	54	2.0
+2) Usually	76	2.9
+3) About half the time	150	5.7
+4) Seldom	368	14.0
+5) Never	1985	75.3
+7) Refused	2	0.1
+9) Don't know	2	0.1
+Missing	12923
+
+
+89) AUQ490
+Problem with dizziness, lightheadedness?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	1.643	0.561
+1) Yes	970	36.8
+2) No	1663	63.1
+9) Don't know	4	0.2
+Missing	12923
+
+
+90) AUQ191
+Ears ringing, buzzing past year?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	1.835	0.505
+1) Yes	475	18.0
+2) No	2156	81.8
+7) Refused	1	0.0
+9) Don't know	5	0.2
+Missing	12923
+
+
+91) AUQ250
+How long bothered by ringing, buzzing?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	475	3.545	1.616
+1) Less than three months	69	14.5
+2) Three months to a year	66	13.9
+3) 1 to 4 years	94	19.8
+4) 5 to 9 years	57	12.0
+5) Ten or more years	182	38.3
+9) Don't know	7	1.5
+Missing	15085
+
+
+92) AUQ255
+In past yr how often had ringing/roaring
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	475	2.594	1.693
+1) Almost always	195	41.1
+2) At least once a day	64	13.5
+3) At least once a week	71	14.9
+4) At least once a month	49	10.3
+5) Less frequently than once a month	91	19.2
+9) Don't know	5	1.1
+Missing	15085
+
+
+93) AUQ260
+Bothered by ringing after loud sounds?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	475	1.973	0.986
+1) Yes	69	14.5
+2) No	398	83.8
+9) Don't know	8	1.7
+Missing	15085
+
+
+94) AUQ270
+Bothered by ringing when going to sleep?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	475	1.728	0.819
+1) Yes	157	33.1
+2) No	314	66.1
+9) Don't know	4	0.8
+Missing	15085
+
+
+95) AUQ280
+How much of a problem is ringing?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	475	2.236	1.077
+1) No problem	122	25.7
+2) A small problem	186	39.2
+3) A moderate problem	123	25.9
+4) A big problem	29	6.1
+5) A very big problem	13	2.7
+9) Don't know	2	0.4
+Missing	15085
+
+
+96) AUQ500
+Discussed ringing with doctor?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	475	1.522	0.85
+1) Yes	255	53.7
+2) No	216	45.5
+9) Don't know	4	0.8
+Missing	15085
+
+
+97) AUQ300
+Ever used firearms for any reason?
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	2637	1.606	0.5
+1) Yes	1044	39.6
+2) No	1592	60.4
+7) Refused	1	0.0
+Missing	12923
+
+
+98) AUQ310
+How many total rounds ever fired?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1044	2.102	1.503
+1) 1 to less than 100 rounds	479	45.9
+2) 100 to less than 1000 rounds	245	23.5
+3) 1000 to less than 10,000 rounds	203	19.4
+4) 10,000 to less than 50,000 rounds	64	6.1
+5) 50,000 rounds or more	28	2.7
+7) Refused	2	0.2
+9) Don't know	23	2.2
+Missing	14516
+
+
+99) AUQ320
+Wear hearing protection when shooting?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1044	3.5	1.721
+1) Always	257	24.6
+2) Usually	93	8.9
+3) About half the time	82	7.9
+4) Seldom	109	10.4
+5) Never	499	47.8
+7) Refused	1	0.1
+9) Don't know	3	0.3
+Missing	14516
+
+
+100) AUQ330
+Ever had job exposure to loud noise?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	1.775	0.586
+1) Yes	753	28.6
+2) No	1742	66.1
+3) Never worked	139	5.3
+9) Don't know	3	0.1
+Missing	12923
+
+
+101) AUQ340
+How long exposed to loud noise at work
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	753	5.255	5.282
+1) Less than 3 months	65	8.6
+2) 3 to 11 months	65	8.6
+3) 1 to 2 years	84	11.2
+4) 3 to 4 years	70	9.3
+5) 5 to 9 years	83	11.0
+6) 10 to 14 years	71	9.4
+7) 15 or more years	313	41.6
+99) Don't know	2	0.3
+Missing	14807
+
+
+102) AUQ350
+Ever exposed to very loud noise at work
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	753	1.406	0.625
+1) Yes	461	61.2
+2) No	290	38.5
+9) Don't know	2	0.3
+Missing	14807
+
+
+103) AUQ360
+How long exposed to very loud noise?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	461	6.356	10.835
+1) Less than 3 months	28	6.1
+2) 3 to 11 months	33	7.2
+3) 1 to 2 years	54	11.7
+4) 3 to 4 years	48	10.4
+5) 5 to 9 years	62	13.4
+6) 10 to 14 years	33	7.2
+7) 15 or more years	196	42.5
+8) Not exposed	1	0.2
+99) Don't know	6	1.3
+Missing	15099
+
+
+104) AUQ370
+Had off-work exposure to loud noise?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2637	1.893	0.372
+1) Yes	296	11.2
+2) No	2339	88.7
+9) Don't know	2	0.1
+Missing	12923
+
+
+105) AUQ510
+How long exposed to loud noise 10+hrs/wk
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	296	2.807	1.447
+1) Less than 1 year	86	29.1
+2) 1 to 2 years	40	13.5
+3) 3 to 4 years	30	10.1
+4) 5 or more years	137	46.3
+9) Don't know	3	1.0
+Missing	15264
+
+
+106) AUQ380
+Past year: worn hearing protection?
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	2637	4.817	1.209
+1) Always	123	4.7
+2) Usually	104	3.9
+3) About half the time	67	2.5
+4) Seldom	158	6.0
+5) Never	1572	59.6
+6) No noise exposure past 12 months	613	23.2
+Missing	12923
+
+
+107) BPQ020
+[Questionnaire: Blood Pressure & Cholesterol (P_BPQ)] Ever told you had high blood pressure
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.655	0.54
+1) Yes	3597	35.3
+2) No	6586	64.6
+9) Don't know	12	0.1
+Missing	5365
+
+
+108) BPQ030
+Told had high blood pressure - 2+ times
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3597	1.23	0.641
+1) Yes	2876	80.0
+2) No	706	19.6
+9) Don't know	15	0.4
+Missing	11963
+
+
+109) BPD035
+Age told had hypertension
+RANGE: 12 to 999
+	N	Mean	Std. Deviation
+Total	3597	74.124	160.747
+12) 12 years or younger	22	0.6
+80) 80 years or older	40	1.1
+777) Refused	1	0.0
+999) Don't know	104	2.9
+Missing	11963
+
+
+110) BPQ040A
+Taking prescription for hypertension
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3597	1.096	0.376
+1) Yes	3279	91.2
+2) No	314	8.7
+7) Refused	1	0.0
+9) Don't know	3	0.1
+Missing	11963
+
+
+111) BPQ050A
+Now taking prescribed medicine for HBP
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	3279	1.15	0.357
+1) Yes	2786	85.0
+2) No	493	15.0
+Missing	12281
+
+
+112) BPQ080
+Doctor told you - high cholesterol level
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.723	0.754
+1) Yes	3295	32.3
+2) No	6832	67.0
+7) Refused	2	0.0
+9) Don't know	66	0.6
+Missing	5365
+
+
+113) BPQ060
+Ever had blood cholesterol checked
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	6900	1.729	1.721
+1) Yes	4254	61.7
+2) No	2305	33.4
+7) Refused	1	0.0
+9) Don't know	340	4.9
+Missing	8660
+
+
+114) BPQ070
+When blood cholesterol last checked
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7549	1.688	1.067
+1) Less than 1 year ago,	4627	61.3
+2) 1 year but less than 2 years ago,	1358	18.0
+3) 2 years but less than 5 years ago, or	1030	13.6
+4) 5 years or more?	500	6.6
+9) Don't know	34	0.5
+Missing	8011
+
+
+115) BPQ090D
+Told to take prescriptn for cholesterol
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7549	1.657	0.627
+1) Yes	2748	36.4
+2) No	4778	63.3
+7) Refused	1	0.0
+9) Don't know	22	0.3
+Missing	8011
+
+
+116) BPQ100D
+Now taking prescribed medicine
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2748	1.295	0.642
+1) Yes	2007	73.0
+2) No	731	26.6
+9) Don't know	10	0.4
+Missing	12812
+
+
+117) CDQ001
+[Questionnaire: Cardiovascular Health (P_CDQ)] SP ever had pain or discomfort in chest
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	6433	1.71	0.491
+1) Yes	1896	29.5
+2) No	4533	70.5
+9) Don't know	4	0.1
+Missing	9127
+
+
+118) CDQ002
+SP get it walking uphill or in a hurry
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1896	1.796	0.809
+1) Yes	558	29.4
+2) No	1250	65.9
+3) Never walks uphill or hurries	74	3.9
+9) Don't know	14	0.7
+Missing	13664
+
+
+119) CDQ003
+During an ordinary pace on level ground
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	632	1.631	0.567
+1) Yes	240	38.0
+2) No	391	61.9
+9) Don't know	1	0.2
+Missing	14928
+
+
+120) CDQ004
+If so does SP continue or slow down
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	579	1.092	0.289
+1) Stop or slow down	526	90.8
+2) Continue at the same pace	53	9.2
+Missing	14981
+
+
+121) CDQ005
+Does standing relieve pain/discomfort
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	526	1.23	0.904
+1) Relieved	447	85.0
+2) Not relieved	73	13.9
+9) Don't know	6	1.1
+Missing	15034
+
+
+122) CDQ006
+How soon is the pain relieved
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	447	1.239	0.827
+1) 10 minutes or less	368	82.3
+2) More than 10 minutes	75	16.8
+9) Don't know	4	0.9
+Missing	15113
+
+
+123) CDQ009A
+Pain in right arm
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	24	5.083	20.004
+1) Pain in right arm	23	95.8
+99) Don't know	1	4.2
+Missing	15536
+
+
+124) CDQ009B
+Pain in right chest
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	71	2	0
+2) Pain in right chest	71	100.0
+Missing	15489
+
+
+125) CDQ009C
+Pain in neck
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	21	3	0
+3) Pain in neck	21	100.0
+Missing	15539
+
+
+126) CDQ009D
+Pain in upper sternum
+RANGE: 4 to 4
+	N	Mean	Std. Deviation
+Total	213	4	0
+4) Pain in upper sternum	213	100.0
+Missing	15347
+
+
+127) CDQ009E
+Pain in lower sternum
+RANGE: 5 to 5
+	N	Mean	Std. Deviation
+Total	97	5	0
+5) Pain in lower sternum	97	100.0
+Missing	15463
+
+
+128) CDQ009F
+Pain in left chest
+RANGE: 6 to 6
+	N	Mean	Std. Deviation
+Total	149	6	0
+6) Pain in left chest	149	100.0
+Missing	15411
+
+
+129) CDQ009G
+Pain in left arm
+RANGE: 7 to 7
+	N	Mean	Std. Deviation
+Total	22	7	0
+7) Pain in left arm	22	100.0
+Missing	15538
+
+
+130) CDQ009H
+Pain in epigastric area
+RANGE: 8 to 8
+	N	Mean	Std. Deviation
+Total	12	8	0
+8) Pain in epigastric area	12	100.0
+Missing	15548
+
+
+131) CDQ008
+Severe pain in chest more than half hour
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1896	1.793	0.633
+1) Yes	448	23.6
+2) No	1440	75.9
+9) Don't know	8	0.4
+Missing	13664
+
+
+132) CDQ010
+Shortness of breath on stairs/inclines
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	6433	1.64	0.65
+1) Yes	2471	38.4
+2) No	3940	61.2
+9) Don't know	22	0.3
+Missing	9127
+
+
+133) HSQ590
+[Questionnaire: Current Health Status (P_HSQ)] Blood ever tested for HIV virus?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	8841	1.826	1.343
+1) Yes	3376	38.2
+2) No	5203	58.9
+9) Don't know	262	3.0
+Missing	6719
+
+
+134) DPQ010
+[Questionnaire: Mental Health - Depression Screener (P_DPQ)] Have little interest in doing things
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8308	0.395	0.802
+0) Not at all	6166	74.2
+1) Several days	1372	16.5
+2) More than half the days	450	5.4
+3) Nearly every day	310	3.7
+7) Refused	4	0.0
+9) Don't know	6	0.1
+Missing	7252
+
+
+135) DPQ020
+Feeling down, depressed, or hopeless
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8306	0.373	0.758
+0) Not at all	6187	74.5
+1) Several days	1456	17.5
+2) More than half the days	387	4.7
+3) Nearly every day	269	3.2
+7) Refused	2	0.0
+9) Don't know	5	0.1
+Missing	7254
+
+
+136) DPQ030
+Trouble sleeping or sleeping too much
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8306	0.661	0.992
+0) Not at all	5023	60.5
+1) Several days	1890	22.8
+2) More than half the days	621	7.5
+3) Nearly every day	764	9.2
+7) Refused	3	0.0
+9) Don't know	5	0.1
+Missing	7254
+
+
+137) DPQ040
+Feeling tired or having little energy
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8305	0.764	0.959
+0) Not at all	4164	50.1
+1) Several days	2682	32.3
+2) More than half the days	754	9.1
+3) Nearly every day	697	8.4
+7) Refused	4	0.0
+9) Don't know	4	0.0
+Missing	7255
+
+
+138) DPQ050
+Poor appetite or overeating
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8305	0.41	0.819
+0) Not at all	6165	74.2
+1) Several days	1293	15.6
+2) More than half the days	464	5.6
+3) Nearly every day	377	4.5
+7) Refused	2	0.0
+9) Don't know	4	0.0
+Missing	7255
+
+
+139) DPQ060
+Feeling bad about yourself
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8304	0.258	0.682
+0) Not at all	6881	82.9
+1) Several days	968	11.7
+2) More than half the days	239	2.9
+3) Nearly every day	207	2.5
+7) Refused	3	0.0
+9) Don't know	6	0.1
+Missing	7256
+
+
+140) DPQ070
+Trouble concentrating on things
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8304	0.279	0.713
+0) Not at all	6862	82.6
+1) Several days	892	10.7
+2) More than half the days	254	3.1
+3) Nearly every day	291	3.5
+7) Refused	2	0.0
+9) Don't know	3	0.0
+Missing	7256
+
+
+141) DPQ080
+Moving or speaking slowly or too fast
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8304	0.172	0.592
+0) Not at all	7422	89.4
+1) Several days	531	6.4
+2) More than half the days	196	2.4
+3) Nearly every day	148	1.8
+7) Refused	2	0.0
+9) Don't know	5	0.1
+Missing	7256
+
+
+142) DPQ090
+Thoughts you would be better off dead
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	8302	0.059	0.373
+0) Not at all	7976	96.1
+1) Several days	233	2.8
+2) More than half the days	51	0.6
+3) Nearly every day	36	0.4
+7) Refused	2	0.0
+9) Don't know	4	0.0
+Missing	7258
+
+
+143) DPQ100
+Difficulty these problems have caused
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	5540	0.335	0.659
+0) Not at all difficult	4074	73.5
+1) Somewhat difficult	1181	21.3
+2) Very difficult	209	3.8
+3) Extremely difficult	71	1.3
+7) Refused	1	0.0
+9) Don't know	4	0.1
+Missing	10020
+
+
+144) DIQ010
+[Questionnaire: Diabetes (P_DIQ)] Doctor told you have diabetes
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14986	1.926	0.369
+1) Yes	1445	9.6
+2) No	13249	88.4
+3) Borderline	284	1.9
+9) Don't know	8	0.1
+Missing	574
+
+
+145) DID040
+Age when first told you had diabetes
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	1443	59.766	101.858
+80) 80 years or older	12	0.8
+666) Less than 1 year	1	0.1
+999) Don't know	16	1.1
+Missing	14117
+
+
+146) DIQ160
+Ever told you have prediabetes
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9516	1.912	0.418
+1) Yes	952	10.0
+2) No	8548	89.8
+9) Don't know	16	0.2
+Missing	6044
+
+
+147) DIQ180
+Had blood tested past three years
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9796	1.762	1.349
+1) Yes	4337	44.3
+2) No	5172	52.8
+7) Refused	1	0.0
+9) Don't know	286	2.9
+Missing	5764
+
+
+148) DIQ050
+Taking insulin now
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1445	1.709	0.495
+1) Yes	427	29.6
+2) No	1017	70.4
+9) Don't know	1	0.1
+Missing	14115
+
+
+149) DID060
+How long taking insulin
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	427	26.618	113.021
+666) Less than 1 month	6	1.4
+999) Don't know	3	0.7
+Missing	15133
+
+
+150) DIQ060U
+Unit of measure (month/year)
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	418	1.876	0.33
+1) Months	52	12.4
+2) Years	366	87.6
+Missing	15142
+
+
+151) DIQ070
+Take diabetic pills to lower blood sugar
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2679	1.592	0.588
+1) Yes	1128	42.1
+2) No	1546	57.7
+9) Don't know	5	0.2
+Missing	12881
+
+
+152) DIQ230
+How long ago saw a diabetes specialist
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1443	3.328	1.751
+1) 1 year ago or less	398	27.6
+2) More than 1 year ago but no more than 2 years ago	119	8.2
+3) More than 2 years ago but no more than 5 years ago	146	10.1
+4) More than 5 years ago	223	15.5
+5) Never	544	37.7
+9) Don't know	13	0.9
+Missing	14117
+
+
+153) DIQ240
+Is there one Dr you see for diabetes
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1443	1.243	0.511
+1) Yes	1107	76.7
+2) No	334	23.1
+9) Don't know	2	0.1
+Missing	14117
+
+
+154) DID250
+Past year how many times seen doctor
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	1107	49.008	670.53
+0) None	19	1.7
+9999) Don't know	5	0.5
+Missing	14453
+
+
+155) DID260
+How often check blood for glucose/sugar
+RANGE: 0 to 999
+	N	Mean	Std. Deviation
+Total	1440	4.966	53.884
+0) Never	300	20.8
+777) Refused	2	0.1
+999) Don't know	3	0.2
+Missing	14120
+
+
+156) DIQ260U
+Unit of measure (day/week/month/year)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	1135	1.554	0.824
+1) Per day	708	62.4
+2) Per week	268	23.6
+3) Per month	116	10.2
+4) Per year	43	3.8
+Missing	14425
+
+
+157) DIQ275
+Past year Dr checked for A1C
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1443	1.372	1.408
+1) Yes	1221	84.6
+2) No	177	12.3
+9) Don't know	45	3.1
+Missing	14117
+
+
+158) DIQ280
+What was your last A1C level
+RANGE: 2.3 to 999
+	N	Mean	Std. Deviation
+Total	1218	307.35	455.464
+777) Refused	2	0.2
+999) Don't know	367	30.1
+Missing	14342
+
+
+159) DIQ291
+What does Dr say A1C should be
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1221	13.848	31.336
+1) Less than 6	428	35.1
+2) Less than 7	394	32.3
+3) Less than 8	69	5.7
+4) Less than 9	7	0.6
+5) Less than 10	15	1.2
+6) Provider did not specify goal	162	13.3
+77) Refused	2	0.2
+99) Don't know	144	11.8
+Missing	14339
+
+
+160) DIQ300S
+What was your recent SBP
+RANGE: 58 to 9999
+	N	Mean	Std. Deviation
+Total	1433	3195.547	4563.11
+7777) Refused	4	0.3
+9999) Don't know	442	30.8
+Missing	14127
+
+
+161) DIQ300D
+What was your recent DBP
+RANGE: 25 to 9999
+	N	Mean	Std. Deviation
+Total	1433	3411.405	4685.68
+7777) Refused	2	0.1
+9999) Don't know	480	33.5
+Missing	14127
+
+
+162) DID310S
+What does Dr say SBP should be
+RANGE: 72 to 9999
+	N	Mean	Std. Deviation
+Total	1435	4542.484	4090.815
+6666) Provider did not specify goal	483	33.7
+7777) Refused	4	0.3
+9999) Don't know	319	22.2
+Missing	14125
+
+
+163) DID310D
+What does Dr say DBP should be
+RANGE: 20 to 9999
+	N	Mean	Std. Deviation
+Total	1435	4748.47	4133.834
+6666) Provider did not specify goal	483	33.7
+7777) Refused	5	0.3
+9999) Don't know	351	24.5
+Missing	14125
+
+
+164) DID320
+What was most recent LDL number
+RANGE: 8 to 9999
+	N	Mean	Std. Deviation
+Total	1434	8194.538	3612.236
+5555) Never heard of LDL	44	3.1
+6666) Never had cholesterol test	42	2.9
+7777) Refused	13	0.9
+9999) Don't know	1110	77.4
+Missing	14126
+
+
+165) DID330
+What does Dr say LDL should be
+RANGE: 15 to 9999
+	N	Mean	Std. Deviation
+Total	1349	7775.74	3161.178
+6666) Provider did not specify goal	429	31.8
+7777) Refused	8	0.6
+9999) Don't know	755	56.0
+Missing	14211
+
+
+166) DID341
+Past year times Dr check feet for sores
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	1430	86.44	912.218
+0) None	381	26.6
+9999) Don't know/not sure	12	0.8
+Missing	14130
+
+
+167) DID350
+How often do you check your feet
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	1430	29.329	528.209
+0) None	260	18.2
+9999) Don't know	4	0.3
+Missing	14130
+
+
+168) DIQ350U
+Unit of measure (day/week/month/year)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	1166	1.535	0.78
+1) Per day	716	61.4
+2) Per week	311	26.7
+3) Per month	104	8.9
+4) Per year	35	3.0
+Missing	14394
+
+
+169) DIQ360
+Last time had pupils dilated for exam
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1434	2.529	1.216
+1) Less than 1 month	145	10.1
+2) 1-12 months	814	56.8
+3) 13-24 months	205	14.3
+4) Greater than 2 years	172	12.0
+5) Never	83	5.8
+9) Don't know	15	1.0
+Missing	14126
+
+
+170) DIQ080
+Diabetes affected eyes/had retinopathy
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1434	1.863	0.767
+1) Yes	281	19.6
+2) No	1141	79.6
+9) Don't know	12	0.8
+Missing	14126
+
+
+171) ECD010
+[Questionnaire: Early Childhood (P_ECQ)] Mother's age when born
+RANGE: 14 to 9999
+	N	Mean	Std. Deviation
+Total	5363	157.381	1123.852
+14) 14 years or younger	9	0.2
+45) 45 years or older	10	0.2
+7777) Refused	5	0.1
+9999) Don't know	66	1.2
+Missing	10197
+
+
+172) ECQ020
+Mother smoked when pregnant
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5363	1.958	0.836
+1) Yes	671	12.5
+2) No	4628	86.3
+7) Refused	2	0.0
+9) Don't know	62	1.2
+Missing	10197
+
+
+173) ECD070A
+Weight at birth, pounds
+RANGE: 3 to 9999
+	N	Mean	Std. Deviation
+Total	5363	295.483	1674.172
+3) 3 pounds or less	129	2.4
+11) 11 pounds or more	23	0.4
+9999) Don't know	155	2.9
+Missing	10197
+
+
+174) ECD070B
+Weight at birth, ounces
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	5363	295.333	1674.204
+9999) Don't know	155	2.9
+Missing	10197
+
+
+175) ECQ080
+Weight more/less than 5.5 lbs
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	155	2.89	3.266
+1) More than 5-1/2 lbs. (2500 g), or	100	64.5
+2) Less than 5-1/2 lbs. (2500 g)?	21	13.5
+9) Don't know	34	21.9
+Missing	15405
+
+
+176) ECQ090
+Weight more/less than 9.0 lbs
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	100	2.33	1.718
+1) More than 9 lbs. (4100 g), or	9	9.0
+2) Less than 9 lbs. (4100 g)?	85	85.0
+9) Don't know	6	6.0
+Missing	15460
+
+
+177) WHQ030E
+How do you consider your child's weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4383	2.698	0.715
+1) Overweight	532	12.1
+2) Underweight	296	6.8
+3) About the right weight	3549	81.0
+9) Don't know	6	0.1
+Missing	11177
+
+
+178) MCQ080E
+Your child was overweight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4383	1.877	0.348
+1) Yes	547	12.5
+2) No	3835	87.5
+9) Don't know	1	0.0
+Missing	11177
+
+
+179) ECQ150
+Help your child control weight
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	547	1.212	0.409
+1) Yes	431	78.8
+2) No	116	21.2
+Missing	15013
+
+
+180) HIQ011
+[Questionnaire: Health Insurance (P_HIQ)] Covered by health insurance
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	15560	1.137	0.488
+1) Yes	13671	87.9
+2) No	1852	11.9
+7) Refused	8	0.1
+9) Don't know	29	0.2
+
+
+181) HIQ032A
+Covered by private insurance
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	7103	2.712	12.804
+1) Covered by private insurance	6978	98.2
+77) Refused	4	0.1
+99) Don't know	121	1.7
+Missing	8457
+
+
+182) HIQ032B
+Covered by Medicare
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	2592	2	0
+2) Covered by Medicare	2592	100.0
+Missing	12968
+
+
+183) HIQ032C
+Covered by Medi-Gap
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	98	3	0
+3) Covered by Medi-Gap	98	100.0
+Missing	15462
+
+
+184) HIQ032D
+Covered by Medicaid
+RANGE: 4 to 4
+	N	Mean	Std. Deviation
+Total	4179	4	0
+4) Covered by Medicaid	4179	100.0
+Missing	11381
+
+
+185) HIQ032E
+Covered by CHIP
+RANGE: 5 to 5
+	N	Mean	Std. Deviation
+Total	171	5	0
+5) Covered by CHIP	171	100.0
+Missing	15389
+
+
+186) HIQ032H
+Covered by state-sponsored health plan
+RANGE: 8 to 8
+	N	Mean	Std. Deviation
+Total	937	8	0
+8) Covered by state-sponsored health plan	937	100.0
+Missing	14623
+
+
+187) HIQ032I
+Covered by other government insurance
+RANGE: 9 to 9
+	N	Mean	Std. Deviation
+Total	1008	9	0
+9) Covered by other government insurance	1008	100.0
+Missing	14552
+
+
+188) HIQ032J
+Not covered by any insurance
+RANGE: 10 to 10
+	N	Mean	Std. Deviation
+Total	2	10	0
+10) No coverage of any type	2	100.0
+Missing	15558
+
+
+189) HIQ260
+Have Medicare?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	274	1.759	1.435
+1) Yes	135	49.3
+2) No	128	46.7
+7) Refused	4	1.5
+9) Don't know	7	2.6
+Missing	15286
+
+
+190) HIQ105
+Insurance card available or not
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	1948	1.036	0.186
+1) Yes	1878	96.4
+2) No	70	3.6
+Missing	13612
+
+
+191) HIQ270
+Do plans cover prescriptions?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	13695	1.165	0.958
+1) Yes	12771	93.3
+2) No	731	5.3
+7) Refused	5	0.0
+9) Don't know	188	1.4
+Missing	1865
+
+
+192) HIQ210
+Time when no insurance in past year?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	13695	1.943	0.4
+1) Yes	964	7.0
+2) No	12704	92.8
+7) Refused	2	0.0
+9) Don't know	25	0.2
+Missing	1865
+
+
+193) IMQ011
+[Questionnaire: Immunization (P_IMQ)] Received Hepatitis A vaccine
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14580	3.261	2.726
+1) Yes, at least 2 doses	5199	35.7
+2) Less than 2 doses	488	3.3
+3) No doses	6440	44.2
+7) Refused	14	0.1
+9) Don't know	2439	16.7
+Missing	980
+
+
+194) IMQ020
+Received Hepatitis B 3 dose series
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	15560	2.835	2.498
+1) Yes at least 3 doses	6677	42.9
+2) Less than 3 doses	871	5.6
+3) No doses	6066	39.0
+7) Refused	8	0.1
+9) Don't know	1938	12.5
+
+
+195) IMQ060
+Received HPV vaccine (Females)
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4567	2.249	1.88
+1) Yes	1059	23.2
+2) No	3194	69.9
+7) Refused	1	0.0
+9) Don't know	313	6.9
+Missing	10993
+
+
+196) IMQ070
+Received HPV vaccine (Males)
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4284	2.602	2.269
+1) Yes	695	16.2
+2) No	3121	72.9
+7) Refused	1	0.0
+9) Don't know	467	10.9
+Missing	11276
+
+
+197) IMQ081A
+Received Cervarix (Females)?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	470	7.353	3.226
+1) CERVARIX	96	20.4
+7) Refused	3	0.6
+9) Don't know	371	78.9
+Missing	15090
+
+
+198) IMQ081B
+Received Gardasil (Females)?
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	350	2	0
+2) GARDASIL	350	100.0
+Missing	15210
+
+
+199) IMQ081C
+Received Gardasil 9 (Females)?
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	35	3	0
+3) GARDASIL 9	35	100.0
+Missing	15525
+
+
+200) IMQ081D
+Received Unknown Gardasil (Females)?
+RANGE: 4 to 4
+	N	Mean	Std. Deviation
+Total	214	4	0
+4) GARDASIL (not sure which one)	214	100.0
+Missing	15346
+
+
+201) IMQ090
+Age first dose HPV
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	1754	209.411	391.431
+777) Refused	3	0.2
+999) Don't know	344	19.6
+Missing	13806
+
+
+202) IMQ100
+Received HPV, # of doses
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1754	2.987	2.397
+1) 1 Dose	437	24.9
+2) 2 Doses	461	26.3
+3) 3 Doses	637	36.3
+7) Refused	1	0.1
+9) Don't know	218	12.4
+Missing	13806
+
+
+203) KIQ022
+[Questionnaire: Kidney Conditions - Urology (P_KIQ_U)] Ever told you had weak/failing kidneys?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.97	0.347
+1) Yes	383	4.1
+2) No	8834	95.7
+9) Don't know	15	0.2
+Missing	6328
+
+
+204) KIQ025
+Received dialysis in past 12 months?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	383	1.898	0.303
+1) Yes	39	10.2
+2) No	344	89.8
+Missing	15177
+
+
+205) KIQ026
+Ever had kidney stones?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.924	0.464
+1) Yes	866	9.4
+2) No	8342	90.4
+9) Don't know	24	0.3
+Missing	6328
+
+
+206) KIQ029
+Pass kidney stone in past 12 months?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	866	1.958	1.005
+1) Yes	141	16.3
+2) No	710	82.0
+9) Don't know	15	1.7
+Missing	14694
+
+
+207) KIQ005
+How often have urinary leakage?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7969	1.834	1.316
+1) Never	5105	64.1
+2) Less than once a month	893	11.2
+3) A few times a month	818	10.3
+4) A few times a week	541	6.8
+5) Every day and/or night	599	7.5
+7) Refused	4	0.1
+9) Don't know	9	0.1
+Missing	7591
+
+
+208) KIQ010
+How much urine lose each time?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2851	1.437	0.732
+1) Drops	1935	67.9
+2) Small splashes	613	21.5
+3) More	298	10.5
+7) Refused	2	0.1
+9) Don't know	3	0.1
+Missing	12709
+
+
+209) KIQ042
+Leak urine during physical activities?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7968	1.763	0.509
+1) Yes	1970	24.7
+2) No	5985	75.1
+7) Refused	4	0.1
+9) Don't know	9	0.1
+Missing	7592
+
+
+210) KIQ430
+How frequently does this occur?
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	1968	1.991	1.05
+1) Less than once a month	829	42.1
+2) A few times a month	581	29.5
+3) A few times a week	311	15.8
+4) Every day and/or night	245	12.4
+7) Refused	2	0.1
+Missing	13592
+
+
+211) KIQ044
+Urinated before reaching the toilet?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7967	1.742	0.523
+1) Yes	2145	26.9
+2) No	5808	72.9
+7) Refused	5	0.1
+9) Don't know	9	0.1
+Missing	7593
+
+
+212) KIQ450
+How frequently does this occur?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2145	1.933	1.01
+1) Less than once a month	932	43.4
+2) A few times a month	633	29.5
+3) A few times a week	382	17.8
+4) Every day and/or night	196	9.1
+9) Don't know	2	0.1
+Missing	13415
+
+
+213) KIQ046
+Leak urine during nonphysical activities
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7966	1.916	0.416
+1) Yes	772	9.7
+2) No	7178	90.1
+7) Refused	5	0.1
+9) Don't know	11	0.1
+Missing	7594
+
+
+214) KIQ470
+How frequently does this occur?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	772	2.343	1.168
+1) Less than once a month	244	31.6
+2) A few times a month	199	25.8
+3) A few times a week	154	19.9
+4) Every day and/or night	174	22.5
+9) Don't know	1	0.1
+Missing	14788
+
+
+215) KIQ050
+How much did urine leakage bother you?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3339	2.212	1.198
+1) Not at all	1137	34.1
+2) Only a little	1091	32.7
+3) Somewhat	613	18.4
+4) Very much	269	8.1
+5) Greatly	227	6.8
+7) Refused	1	0.0
+9) Don't know	1	0.0
+Missing	12221
+
+
+216) KIQ052
+How much were daily activities affected?
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	3339	1.51	0.905
+1) Not at all	2297	68.8
+2) Only a little	601	18.0
+3) Somewhat	285	8.5
+4) Very much	96	2.9
+5) Greatly	58	1.7
+7) Refused	2	0.1
+Missing	12221
+
+
+217) KIQ480
+How many times urinate in night?
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	7966	1.354	1.263
+0) 0	2130	26.7
+1) 1	2970	37.3
+2) 2	1568	19.7
+3) 3	814	10.2
+4) 4	241	3.0
+5) 5 or more	228	2.9
+7) Refused	1	0.0
+9) Don't know	14	0.2
+Missing	7594
+
+
+218) MCQ010
+[Questionnaire: Medical Conditions (P_MCQ)] Ever been told you have asthma
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14986	1.853	0.435
+1) Yes	2322	15.5
+2) No	12647	84.4
+9) Don't know	17	0.1
+Missing	574
+
+
+219) MCQ025
+Age when first had asthma
+RANGE: 1 to 99999
+	N	Mean	Std. Deviation
+Total	2322	1651.862	12688.18
+80) 80 years or older	11	0.5
+99999) Don't know	38	1.6
+Missing	13238
+
+
+220) MCQ035
+Still have asthma
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2322	1.534	1.192
+1) Yes	1423	61.3
+2) No	850	36.6
+7) Refused	1	0.0
+9) Don't know	48	2.1
+Missing	13238
+
+
+221) MCQ040
+Had asthma attack in past year
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1423	1.571	0.62
+1) Yes	636	44.7
+2) No	783	55.0
+7) Refused	1	0.1
+9) Don't know	3	0.2
+Missing	14137
+
+
+222) MCQ050
+Emergency care visit for asthma/past yr
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	1423	1.793	0.406
+1) Yes	295	20.7
+2) No	1128	79.3
+Missing	14137
+
+
+223) AGQ030
+Did SP have episode of hay fever/past yr
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	6615	1.808	0.463
+1) Yes	1316	19.9
+2) No	5292	80.0
+9) Don't know	7	0.1
+Missing	8945
+
+
+224) MCQ053
+Taking treatment for anemia/past 3 mos
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14986	1.973	0.344
+1) Yes	582	3.9
+2) No	14379	95.9
+7) Refused	1	0.0
+9) Don't know	24	0.2
+Missing	574
+
+
+225) MCQ080
+Doctor ever said you were overweight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.632	0.566
+1) Yes	3863	37.9
+2) No	6316	62.0
+9) Don't know	16	0.2
+Missing	5365
+
+
+226) MCQ092
+Ever receive blood transfusion
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	13217	1.985	0.754
+1) Yes	1118	8.5
+2) No	11968	90.6
+7) Refused	1	0.0
+9) Don't know	130	1.0
+Missing	2343
+
+
+227) MCD093
+Year receive blood transfusion
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1118	2.69	1.278
+1) Before 1972	142	12.7
+2) 1972 - 1991	249	22.3
+3) 1992 to present	696	62.3
+9) Don't know	31	2.8
+Missing	14442
+
+
+228) MCQ149
+Menstrual periods started yet?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	684	1.863	0.345
+1) Yes	94	13.7
+2) No	590	86.3
+Missing	14876
+
+
+229) MCQ151
+Age in years at first menstrual period
+RANGE: 7 to 11
+	N	Mean	Std. Deviation
+Total	94	10.202	0.798
+Missing	15466
+
+
+230) RHD018
+Estimated age in months at menarche
+RANGE: 86 to 9999
+	N	Mean	Std. Deviation
+Total	88	1449.398	3350.519
+7777) Refused	1	1.1
+9999) Don't know	11	12.5
+Missing	15472
+
+
+231) MCQ160A
+Doctor ever said you had arthritis
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.715	0.601
+1) Yes	2812	30.5
+2) No	6394	69.3
+9) Don't know	26	0.3
+Missing	6328
+
+
+232) MCQ195
+Which type of arthritis was it?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2812	3.548	3.252
+1) Osteoarthritis or degenerative arthritis	1182	42.0
+2) Rheumatoid arthritis	574	20.4
+3) Psoriatic arthritis	45	1.6
+4) Other	316	11.2
+7) Refused	3	0.1
+9) Don't know	692	24.6
+Missing	12748
+
+
+233) MCQ160B
+Ever told had congestive heart failure
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.978	0.401
+1) Yes	361	3.9
+2) No	8848	95.8
+9) Don't know	23	0.2
+Missing	6328
+
+
+234) MCD180B
+Age when told you had heart failure
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	361	1164.343	10476.3
+16) 16 years or younger	5	1.4
+80) 80 years or older	33	9.1
+99999) Don't know	4	1.1
+Missing	15199
+
+
+235) MCQ160C
+Ever told you had coronary heart disease
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.975	0.44
+1) Yes	423	4.6
+2) No	8781	95.1
+9) Don't know	28	0.3
+Missing	6328
+
+
+236) MCD180C
+Age when told had coronary heart disease
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	423	1711.173	12764.87
+16) 16 years or younger	5	1.2
+80) 80 years or older	14	3.3
+99999) Don't know	7	1.7
+Missing	15137
+
+
+237) MCQ160D
+Ever told you had angina/angina pectoris
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	2.005	0.494
+1) Yes	240	2.6
+2) No	8951	97.0
+9) Don't know	41	0.4
+Missing	6328
+
+
+238) MCD180D
+Age when told you had angina pectoris
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	240	2550.238	15636.91
+16) 16 years or younger	5	2.1
+80) 80 years or older	7	2.9
+99999) Don't know	6	2.5
+Missing	15320
+
+
+239) MCQ160E
+Ever told you had heart attack
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.964	0.346
+1) Yes	432	4.7
+2) No	8786	95.2
+9) Don't know	14	0.2
+Missing	6328
+
+
+240) MCD180E
+Age when told you had heart attack
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	432	980.838	9583.555
+16) 16 years or younger	4	0.9
+80) 80 years or older	24	5.6
+99999) Don't know	4	0.9
+Missing	15128
+
+
+241) MCQ160F
+Ever told you had a stroke
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.959	0.369
+1) Yes	487	5.3
+2) No	8729	94.6
+9) Don't know	16	0.2
+Missing	6328
+
+
+242) MCD180F
+Age when told you had a stroke
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	487	1698.021	12716.92
+16) 16 years or younger	8	1.6
+80) 80 years or older	35	7.2
+99999) Don't know	8	1.6
+Missing	15073
+
+
+243) MCQ160M
+Ever told you had thyroid problem
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.898	0.456
+1) Yes	1080	11.7
+2) No	8132	88.1
+7) Refused	2	0.0
+9) Don't know	18	0.2
+Missing	6328
+
+
+244) MCQ170M
+Do you still have thyroid problem
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1080	1.514	1.534
+1) Yes	810	75.0
+2) No	229	21.2
+7) Refused	1	0.1
+9) Don't know	40	3.7
+Missing	14480
+
+
+245) MCD180M
+Age when told you had thyroid problem
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	1080	1711.443	12801.89
+16) 16 years or younger	52	4.8
+80) 80 years or older	35	3.2
+99999) Don't know	18	1.7
+Missing	14480
+
+
+246) MCQ160P
+Ever told you had COPD, emphysema, ChB
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.923	0.432
+1) Yes	846	9.2
+2) No	8367	90.6
+9) Don't know	19	0.2
+Missing	6328
+
+
+247) MCQ160L
+Ever told you had any liver condition
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.964	0.387
+1) Yes	462	5.0
+2) No	8751	94.8
+9) Don't know	19	0.2
+Missing	6328
+
+
+248) MCQ170L
+Do you still have a liver condition
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	462	2.253	2.424
+1) Yes	240	51.9
+2) No	171	37.0
+9) Don't know	51	11.0
+Missing	15098
+
+
+249) MCD180L
+Age when told you had a liver condition
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	462	1776.177	13052.7
+16) 16 years or younger	22	4.8
+80) 80 years or older	5	1.1
+99999) Don't know	8	1.7
+Missing	15098
+
+
+250) MCQ500
+Ever told you had any liver condition
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2001	1.998	0.175
+1) Yes	12	0.6
+2) No	1988	99.4
+9) Don't know	1	0.0
+Missing	13559
+
+
+251) MCQ510A
+Liver condition: Fatty liver
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	236	14.288	33.622
+1) Fatty liver	204	86.4
+99) Don't know	32	13.6
+Missing	15324
+
+
+252) MCQ510B
+Liver condition: Liver fibrosis
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	10	2	0
+2) Liver fibrosis	10	100.0
+Missing	15550
+
+
+253) MCQ510C
+Liver condition: Liver cirrhosis
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	34	3	0
+3) Liver cirrhosis	34	100.0
+Missing	15526
+
+
+254) MCQ510D
+Liver condition: Viral hepatitis
+RANGE: 4 to 4
+	N	Mean	Std. Deviation
+Total	81	4	0
+4) Viral hepatitis	81	100.0
+Missing	15479
+
+
+255) MCQ510E
+Liver condition: Autoimmune hepatitis
+RANGE: 5 to 5
+	N	Mean	Std. Deviation
+Total	20	5	0
+5) Autoimmune hepatitis	20	100.0
+Missing	15540
+
+
+256) MCQ510F
+Liver condition: Other liver disease
+RANGE: 6 to 6
+	N	Mean	Std. Deviation
+Total	118	6	0
+6) Other liver disease	118	100.0
+Missing	15442
+
+
+257) MCQ520
+Abdominal pain during past 12 months?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.787	0.478
+1) Yes	2035	22.0
+2) No	7187	77.8
+9) Don't know	10	0.1
+Missing	6328
+
+
+258) MCQ530
+Where was the most uncomfortable pain
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2035	2.019	0.803
+1) Right upper abdomen	468	23.0
+2) Mid upper abdomen	1108	54.4
+3) Left upper abdomen	451	22.2
+9) Don't know	8	0.4
+Missing	13525
+
+
+259) MCQ540
+Ever seen a DR about this pain
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2035	1.347	0.531
+1) Yes	1342	65.9
+2) No	691	34.0
+9) Don't know	2	0.1
+Missing	13525
+
+
+260) MCQ550
+Has DR ever said you have gallstones
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.909	0.465
+1) Yes	994	10.8
+2) No	8216	89.0
+9) Don't know	22	0.2
+Missing	6328
+
+
+261) MCQ560
+Ever had gallbladder surgery?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.892	0.347
+1) Yes	1025	11.1
+2) No	8203	88.9
+9) Don't know	4	0.0
+Missing	6328
+
+
+262) MCQ570
+Age when 1st had gallbladder surgery?
+RANGE: 2 to 99999
+	N	Mean	Std. Deviation
+Total	1025	1994.736	13832.13
+80) 80 years or older	15	1.5
+99999) Don't know	20	2.0
+Missing	14535
+
+
+263) MCQ220
+Ever told you had cancer or malignancy
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.894	0.345
+1) Yes	1006	10.9
+2) No	8222	89.1
+9) Don't know	4	0.0
+Missing	6328
+
+
+264) MCQ230A
+1st cancer - what kind was it?
+RANGE: 10 to 99
+	N	Mean	Std. Deviation
+Total	1006	27.15	13.707
+10) Bladder	21	2.1
+11) Blood	2	0.2
+12) Bone	6	0.6
+13) Brain	5	0.5
+14) Breast	147	14.6
+15) Cervix (cervical)	48	4.8
+16) Colon	67	6.7
+17) Esophagus (esophageal)	8	0.8
+18) Gallbladder	1	0.1
+19) Kidney	26	2.6
+20) Larynx/ windpipe	2	0.2
+21) Leukemia	12	1.2
+22) Liver	3	0.3
+23) Lung	29	2.9
+24) Lymphoma/ Hodgkin's disease	21	2.1
+25) Melanoma	73	7.3
+26) Mouth/tongue/lip	5	0.5
+28) Ovary (ovarian)	17	1.7
+29) Pancreas (pancreatic)	5	0.5
+30) Prostate	150	14.9
+31) Rectum (rectal)	5	0.5
+32) Skin (non-melanoma)	115	11.4
+33) Skin (don't know what kind)	72	7.2
+34) Soft tissue (muscle or fat)	1	0.1
+35) Stomach	7	0.7
+36) Testis (testicular)	5	0.5
+37) Thyroid	28	2.8
+38) Uterus (uterine)	38	3.8
+39) Other	65	6.5
+77) Refused	1	0.1
+99) Don't know	21	2.1
+Missing	14554
+
+
+265) MCQ230B
+2nd cancer - what kind was it?
+RANGE: 10 to 39
+	N	Mean	Std. Deviation
+Total	115	26.53	9.109
+10) Bladder	4	3.5
+11) Blood	1	0.9
+12) Bone	3	2.6
+13) Brain	2	1.7
+14) Breast	11	9.6
+15) Cervix (cervical)	1	0.9
+16) Colon	7	6.1
+17) Esophagus (esophageal)	2	1.7
+19) Kidney	2	1.7
+20) Larynx/ windpipe	1	0.9
+21) Leukemia	1	0.9
+22) Liver	2	1.7
+23) Lung	2	1.7
+24) Lymphoma/ Hodgkins disease	4	3.5
+25) Melanoma	6	5.2
+26) Mouth/tongue/lip	1	0.9
+28) Ovary (ovarian)	4	3.5
+30) Prostate	10	8.7
+31) Rectum (rectal)	5	4.3
+32) Skin (non-melanoma)	13	11.3
+33) Skin (don't know what kind)	12	10.4
+37) Thyroid	6	5.2
+38) Uterus (uterine)	4	3.5
+39) Other	11	9.6
+Missing	15445
+
+
+266) MCQ230C
+3rd cancer - what kind was it?
+RANGE: 15 to 39
+	N	Mean	Std. Deviation
+Total	20	29.1	7.511
+15) Cervix (cervical)	1	5.0
+20) Larynx/ windpipe	1	5.0
+21) Leukemia	2	10.0
+23) Lung	4	20.0
+28) Ovary (ovarian)	1	5.0
+30) Prostate	1	5.0
+32) Skin (non-melanoma)	3	15.0
+33) Skin (don't know what kind)	2	10.0
+38) Uterus (uterine)	2	10.0
+39) Other	3	15.0
+Missing	15540
+
+
+267) MCQ230D
+More than 3 kinds of cancer
+RANGE: 66 to 66
+	N	Mean	Std. Deviation
+Total	4	66	0
+66) More than 3 kinds	4	100.0
+Missing	15556
+
+
+268) MCQ300B
+Close relative had asthma?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	13217	1.855	1.076
+1) Yes	3619	27.4
+2) No	9354	70.8
+9) Don't know	244	1.8
+Missing	2343
+
+
+269) MCQ300C
+Close relative had diabetes?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	1.627	1.017
+1) Yes	4367	47.3
+2) No	4732	51.3
+7) Refused	2	0.0
+9) Don't know	131	1.4
+Missing	6328
+
+
+270) MCQ300A
+Close relative had heart attack?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	2.036	1.13
+1) Yes	1186	12.8
+2) No	7829	84.8
+7) Refused	1	0.0
+9) Don't know	216	2.3
+Missing	6328
+
+
+271) MCQ366A
+Doctor told you to control/lose weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.731	0.471
+1) Yes	2771	27.2
+2) No	7419	72.8
+7) Refused	1	0.0
+9) Don't know	4	0.0
+Missing	5365
+
+
+272) MCQ366B
+Doctor told you to exercise
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.597	0.513
+1) Yes	4141	40.6
+2) No	6050	59.3
+9) Don't know	4	0.0
+Missing	5365
+
+
+273) MCQ366C
+Doctor told you to reduce salt in diet
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.722	0.506
+1) Yes	2902	28.5
+2) No	7283	71.4
+9) Don't know	10	0.1
+Missing	5365
+
+
+274) MCQ366D
+Doctor told you to reduce fat/calories
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.702	0.519
+1) Yes	3114	30.5
+2) No	7070	69.3
+9) Don't know	11	0.1
+Missing	5365
+
+
+275) MCQ371A
+Are you now controlling or losing weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.383	0.54
+1) Yes	6363	62.4
+2) No	3822	37.5
+9) Don't know	10	0.1
+Missing	5365
+
+
+276) MCQ371B
+Are you now increasing exercise
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.41	0.514
+1) Yes	6039	59.2
+2) No	4152	40.7
+9) Don't know	4	0.0
+Missing	5365
+
+
+277) MCQ371C
+Are you now reducing salt in diet
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.459	0.536
+1) Yes	5562	54.6
+2) No	4626	45.4
+9) Don't know	7	0.1
+Missing	5365
+
+
+278) MCQ371D
+Are you now reducing fat in diet
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.432	0.551
+1) Yes	5864	57.5
+2) No	4320	42.4
+7) Refused	1	0.0
+9) Don't know	10	0.1
+Missing	5365
+
+
+279) OSQ230
+Any metal objects inside your body?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	6433	1.761	0.763
+1) Yes	1859	28.9
+2) No	4528	70.4
+9) Don't know	46	0.7
+Missing	9127
+
+
+280) OHQ030
+[Questionnaire: Oral Health (P_OHQ)] When did you last visit a dentist
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	14984	2.918	5.616
+1) 6 months or less	6897	46.0
+2) More than 6 months, but not more than 1 year ago	2277	15.2
+3) More than 1 year, but not more than 2 years ago	1688	11.3
+4) More than 2 years, but not more than 3 years ago	871	5.8
+5) More than 3 years, but not more than 5 years ago	815	5.4
+6) More than 5 years ago	1515	10.1
+7) Never have been	876	5.8
+77) Refused	1	0.0
+99) Don't know	44	0.3
+Missing	576
+
+
+281) OHQ033
+Main reason for last dental visit
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14108	1.859	1.207
+1) Went in on own for check-up, examination, or cleaning	8469	60.0
+2) Was called in by the dentist for check-up, examination, or cleaning	1173	8.3
+3) Something was wrong, bothering or hurting {me/SP}	2960	21.0
+4) Went for treatment of a condition that dentist discovered at earlier checkup or examination	1159	8.2
+5) Other	305	2.2
+7) Refused	2	0.0
+9) Don't know	40	0.3
+Missing	1452
+
+
+282) OHQ770
+Past yr need dental but couldn't get it
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14108	1.841	0.422
+1) Yes	2327	16.5
+2) No	11770	83.4
+9) Don't know	11	0.1
+Missing	1452
+
+
+283) OHQ780A
+Could not afford the cost
+RANGE: 10 to 99
+	N	Mean	Std. Deviation
+Total	1550	10.057	2.261
+10) Could not afford the cost	1549	99.9
+99) Don't know	1	0.1
+Missing	14010
+
+
+284) OHQ780B
+Did not want to spend the money
+RANGE: 11 to 11
+	N	Mean	Std. Deviation
+Total	173	11	0
+11) Did not want to spend the money	173	100.0
+Missing	15387
+
+
+285) OHQ780C
+Insurance did not cover procedures
+RANGE: 12 to 12
+	N	Mean	Std. Deviation
+Total	697	12	0
+12) Insurance did not cover recommended procedure	697	100.0
+Missing	14863
+
+
+286) OHQ780D
+Dental office is too far away
+RANGE: 13 to 13
+	N	Mean	Std. Deviation
+Total	118	13	0
+13) Dental office is too far away	118	100.0
+Missing	15442
+
+
+287) OHQ780E
+Office not open at convenient time
+RANGE: 14 to 14
+	N	Mean	Std. Deviation
+Total	85	14	0
+14) Dental office not open at convenient time	85	100.0
+Missing	15475
+
+
+288) OHQ780F
+Another dentist recommended not doing it
+RANGE: 15 to 15
+	N	Mean	Std. Deviation
+Total	22	15	0
+15) Another dentist recommended not doing it	22	100.0
+Missing	15538
+
+
+289) OHQ780G
+Afraid or do not like dentists
+RANGE: 16 to 16
+	N	Mean	Std. Deviation
+Total	179	16	0
+16) Afraid or do not like dentists	179	100.0
+Missing	15381
+
+
+290) OHQ780H
+Unable to take time off from work
+RANGE: 17 to 17
+	N	Mean	Std. Deviation
+Total	171	17	0
+17) Unable to take time off from work	171	100.0
+Missing	15389
+
+
+291) OHQ780I
+Too busy
+RANGE: 18 to 18
+	N	Mean	Std. Deviation
+Total	164	18	0
+18) Too busy	164	100.0
+Missing	15396
+
+
+292) OHQ780J
+Expected dental problems to go away
+RANGE: 19 to 19
+	N	Mean	Std. Deviation
+Total	169	19	0
+19) I did not think anything serious was wrong - expected dental problems to go away	169	100.0
+Missing	15391
+
+
+293) OHQ780K
+Other reason could not get dental care
+RANGE: 20 to 20
+	N	Mean	Std. Deviation
+Total	268	20	0
+20) Other	268	100.0
+Missing	15292
+
+
+294) OHQ555G
+Age started brushing teeth
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3952	1.091	0.84
+1) Enter age	3901	98.7
+2) Has not started brushing teeth	7	0.2
+9) Don't know	44	1.1
+Missing	11608
+
+
+295) OHQ555Q
+Age started brushing teeth
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	3901	45.266	638.88
+9999) Don't know	16	0.4
+Missing	11659
+
+
+296) OHQ555U
+Age started brushing teeth
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	3885	1.686	0.464
+1) Months	1218	31.4
+2) Years	2667	68.6
+Missing	11675
+
+
+297) OHQ560G
+Age started using toothpaste
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3885	1.027	0.446
+1) Enter age	3864	99.5
+2) Has not started brushing teeth	9	0.2
+9) Don't know	12	0.3
+Missing	11675
+
+
+298) OHQ560Q
+Age started using toothpaste
+RANGE: 1 to 9999
+	N	Mean	Std. Deviation
+Total	3864	35.092	556.23
+9999) Don't know	12	0.3
+Missing	11696
+
+
+299) OHQ560U
+Age started using toothpaste
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	3852	1.814	0.389
+1) Months	717	18.6
+2) Years	3135	81.4
+Missing	11708
+
+
+300) OHQ566
+Received Rx fluoride drops or tablets?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3952	1.954	0.62
+1) Yes	349	8.8
+2) No	3579	90.6
+9) Don't know	24	0.6
+Missing	11608
+
+
+301) OHQ571Q
+Age started taking prescription fluoride
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	349	434.06	2029.918
+9999) Don't know	15	4.3
+Missing	15211
+
+
+302) OHQ571U
+Age started taking prescription fluoride
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	334	1.808	0.394
+1) Month	64	19.2
+2) Years	270	80.8
+Missing	15226
+
+
+303) OHQ576G
+Age stopped taking prescription fluoride
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	334	1.329	1.031
+1) Age	259	77.5
+2) Still taking fluoride drops or tablets	70	21.0
+9) Don't know	5	1.5
+Missing	15226
+
+
+304) OHQ576Q
+Age stopped taking prescription fluoride
+RANGE: 0 to 78
+	N	Mean	Std. Deviation
+Total	329	7.255	7.423
+Missing	15231
+
+
+305) OHQ576U
+Age stopped taking prescription fluoride
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	329	1.93	0.255
+1) Months	23	7.0
+2) Years	306	93.0
+Missing	15231
+
+
+306) OHQ610
+Told benefits of giving up cigarettes
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5510	1.88	0.383
+1) Yes	691	12.5
+2) No	4815	87.4
+9) Don't know	4	0.1
+Missing	10050
+
+
+307) OHQ612
+Told benefits of checking blood sugar
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5510	1.938	0.47
+1) Yes	453	8.2
+2) No	5041	91.5
+9) Don't know	16	0.3
+Missing	10050
+
+
+308) OHQ620
+How often last yr had aching in mouth?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7854	4.032	1.062
+1) Very often	284	3.6
+2) Fairly often	375	4.8
+3) Occasionally	1447	18.4
+4) Hardly ever, or	2457	31.3
+5) Never?	3288	41.9
+9) Don't know	3	0.0
+Missing	7706
+
+
+309) OHQ640
+Last yr had diff w/ job because of mouth
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7853	4.756	0.692
+1) Very often	99	1.3
+2) Fairly often	93	1.2
+3) Occasionally	258	3.3
+4) Hardly ever, or	732	9.3
+5) Never?	6668	84.9
+7) Refused	1	0.0
+9) Don't know	2	0.0
+Missing	7707
+
+
+310) OHQ835
+Do you think you might have gum disease?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7853	1.89	0.881
+1) Yes	1528	19.5
+2) No	6230	79.3
+9) Don't know	95	1.2
+Missing	7707
+
+
+311) OHQ845
+Rate the health of your teeth and gums
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14984	2.685	1.195
+1) Excellent	3000	20.0
+2) Very good	3578	23.9
+3) Good	4684	31.3
+4) Fair	2631	17.6
+5) Poor	1081	7.2
+9) Don't know	10	0.1
+Missing	576
+
+
+312) OHQ848G
+# times you brush your teeth in 1 day?
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	4915	1.027	0.213
+1) Enter number	4829	98.3
+2) Child does not brush yet	39	0.8
+3) Does not brush every day	47	1.0
+Missing	10645
+
+
+313) OHQ848Q
+# times you brush your teeth in 1 day?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4829	1.797	1.534
+1) 1 time	1474	30.5
+2) 2 times	3050	63.2
+3) 3 times	241	5.0
+4) 4 times	40	0.8
+5) 5 times	19	0.4
+6) 6 times	2	0.0
+7) 7 times	1	0.0
+9) 9 or more times	1	0.0
+99) Don't know	1	0.0
+Missing	10731
+
+
+314) OHQ849
+How much toothpaste do you use?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4875	2.037	0.979
+1) Full load	1802	37.0
+2) Half load	1374	28.2
+3) Pea size	1473	30.2
+4) Smear	215	4.4
+9) Don't know	11	0.2
+Missing	10685
+
+
+315) OHQ850
+Ever had treatment for gum disease?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7853	1.785	0.652
+1) Yes	1941	24.7
+2) No	5876	74.8
+9) Don't know	36	0.5
+Missing	7707
+
+
+316) OHQ860
+Ever been told of bone loss around teeth
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7853	1.894	0.745
+1) Yes	1289	16.4
+2) No	6499	82.8
+7) Refused	1	0.0
+9) Don't know	64	0.8
+Missing	7707
+
+
+317) OHQ870
+How many days use dental floss/device
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	7853	3.359	3.373
+99) Don't know	2	0.0
+Missing	7707
+
+
+318) OSQ010A
+[Questionnaire: Osteoporosis (P_OSQ)] Broken or fractured a hip
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	1.979	0.207
+1) Yes	117	2.3
+2) No	4867	97.6
+9) Don't know	2	0.0
+Missing	10574
+
+
+319) OSQ010B
+Broken or fractured a wrist
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	1.9	0.352
+1) Yes	519	10.4
+2) No	4464	89.5
+9) Don't know	3	0.1
+Missing	10574
+
+
+320) OSQ010C
+Broken or fractured spine
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	1.97	0.273
+1) Yes	180	3.6
+2) No	4802	96.3
+9) Don't know	4	0.1
+Missing	10574
+
+
+321) OSQ020A
+# Times broken/fractured hip
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	117	1.128	0.384
+1) 1	104	88.9
+2) 2	11	9.4
+3) 3	2	1.7
+Missing	15443
+
+
+322) OSQ020B
+# Times broken/fractured wrist
+RANGE: 1 to 9999
+	N	Mean	Std. Deviation
+Total	520	39.729	619.435
+1) 1	417	80.2
+2) 2	74	14.2
+3) 3	19	3.7
+4) 4	3	0.6
+5) 5	3	0.6
+6) 6	2	0.4
+9999) Don't know	2	0.4
+Missing	15040
+
+
+323) OSQ020C
+# Times broken/fractured spine
+RANGE: 1 to 9999
+	N	Mean	Std. Deviation
+Total	180	278.989	1647.565
+1) 1	145	80.6
+2) 2	20	11.1
+3) 3	6	3.3
+4) 4	2	1.1
+5) 5	1	0.6
+7) 7	1	0.6
+9999) Don't know	5	2.8
+Missing	15380
+
+
+324) OSD030AA
+Age when fractured hip 1st time
+RANGE: 8 to 99999
+	N	Mean	Std. Deviation
+Total	117	3472.769	18238.97
+80) 80 or older	20	17.1
+99999) Don't know	4	3.4
+Missing	15443
+
+
+325) OSQ040AA
+Under/over 50 when fracd. hip 1st time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	117	1.692	0.464
+1) Under 50 years old, or	36	30.8
+2) 50 years old or older?	81	69.2
+Missing	15443
+
+
+326) OSD050AA
+Reason hip fracture occurred 1st time
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	81	2.173	1.942
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	40	49.4
+2) A hard fall, such as falling off a ladder or step stool, down stairs	17	21.0
+3) A car accident or other severe trauma	19	23.5
+9) Don't know	5	6.2
+Missing	15479
+
+
+327) OSD030AB
+Age when fractured hip 2nd time
+RANGE: 34 to 99999
+	N	Mean	Std. Deviation
+Total	13	7758.462	27714.84
+80) 80 or older	8	61.5
+99999) Don't know	1	7.7
+Missing	15547
+
+
+328) OSQ040AB
+Under/over 50 when fracd. hip 2nd time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	13	1.846	0.376
+1) Under 50 years old, or	2	15.4
+2) 50 years old or older?	11	84.6
+Missing	15547
+
+
+329) OSD050AB
+Reason hip fracture occurred 2nd time
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	11	1.455	0.82
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	8	72.7
+2) A hard fall, such as falling off a ladder or step stool, down stairs	1	9.1
+3) A car accident or other severe trauma	2	18.2
+Missing	15549
+
+
+330) OSD030AC
+Age when fractured hip 3rd time
+RANGE: 65 to 99999
+	N	Mean	Std. Deviation
+Total	2	50032	70664.01
+65) 65	1	50.0
+99999) Don't know	1	50.0
+Missing	15558
+
+
+331) OSQ040AC
+Under/over 50 when fracd. hip 3rd time
+RANGE: 2 to 9
+	N	Mean	Std. Deviation
+Total	2	5.5	4.95
+2) 50 years old or older?	1	50.0
+9) Don't know	1	50.0
+Missing	15558
+
+
+332) OSD050AC
+Reason hip fracture occurred 3rd time
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	1	1	
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	1	100.0
+Missing	15559
+
+
+333) OSD030BA
+Age when fractured wrist 1st time
+RANGE: 1 to 99999
+	N	Mean	Std. Deviation
+Total	518	1192.82	10706.44
+80) 80 or older	13	2.5
+99999) Don't know	6	1.2
+Missing	15042
+
+
+334) OSQ040BA
+Under/over 50 when fracd. wrist 1st time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	518	1.326	0.469
+1) Under 50 years old, or	349	67.4
+2) 50 years old or older?	169	32.6
+Missing	15042
+
+
+335) OSD050BA
+Reason wrist fracture occurred 1st time
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	169	1.633	1.084
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	99	58.6
+2) A hard fall, such as falling off a ladder or step stool, down stairs	45	26.6
+3) A car accident or other severe trauma	23	13.6
+9) Don't know	2	1.2
+Missing	15391
+
+
+336) OSD030BB
+Age when fractured wrist 2nd time
+RANGE: 7 to 80
+	N	Mean	Std. Deviation
+Total	101	39.584	21.241
+80) 80 or older	4	4.0
+Missing	15459
+
+
+337) OSQ040BB
+Under/over 50 when fracd. wrist 2nd time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	101	1.337	0.475
+1) Under 50 years old, or	67	66.3
+2) 50 years old or older?	34	33.7
+Missing	15459
+
+
+338) OSD050BB
+Reason wrist fracture occurred 2nd time
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	34	1.794	1.737
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	23	67.6
+2) A hard fall, such as falling off a ladder or step stool, down stairs	5	14.7
+3) A car accident or other severe trauma	4	11.8
+7) Refused	1	2.9
+9) Don't know	1	2.9
+Missing	15526
+
+
+339) OSD030BC
+Age when fractured wrist 3rd time
+RANGE: 10 to 99999
+	N	Mean	Std. Deviation
+Total	27	3739.037	19237.76
+80) 80 or older	1	3.7
+99999) Don't know	1	3.7
+Missing	15533
+
+
+340) OSQ040BC
+Under/over 50 when fracd. wrist 3rd time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	27	1.37	0.492
+1) Under 50 years old, or	17	63.0
+2) 50 years old or older?	10	37.0
+Missing	15533
+
+
+341) OSD050BC
+Reason wrist fracture occurred 3rd time
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	10	1.7	0.675
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	4	40.0
+2) A hard fall, such as falling off a ladder or step stool, down stairs	5	50.0
+3) A car accident or other severe trauma	1	10.0
+Missing	15550
+
+
+342) OSD030BD
+Age when fractured wrist 4th time
+RANGE: 16 to 99999
+	N	Mean	Std. Deviation
+Total	8	12536.75	35340.09
+99999) Don't know	1	12.5
+Missing	15552
+
+
+343) OSQ040BD
+Under/over 50 when fracd. wrist 4th time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	8	1.375	0.518
+1) Under 50 years old, or	5	62.5
+2) 50 years old or older?	3	37.5
+Missing	15552
+
+
+344) OSD050BD
+Reason wrist fracture occurred 4th time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	3	1.333	0.577
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	2	66.7
+2) A hard fall, such as falling off a ladder or step stool, down stairs	1	33.3
+Missing	15557
+
+
+345) OSD030BE
+Age when fractured wrist 5th time
+RANGE: 24 to 72
+	N	Mean	Std. Deviation
+Total	5	51.8	17.384
+Missing	15555
+
+
+346) OSQ040BE
+Under/over 50 when fracd. wrist 5th time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	5	1.8	0.447
+1) Under 50 years old, or	1	20.0
+2) 50 years old or older?	4	80.0
+Missing	15555
+
+
+347) OSD050BE
+Reason wrist fracture occurred 5th time
+RANGE: 2 to 3
+	N	Mean	Std. Deviation
+Total	4	2.25	0.5
+2) A hard fall, such as falling off a ladder or step stool, down stairs or...	3	75.0
+3) A car accident or other severe trama?	1	25.0
+Missing	15556
+
+
+348) OSD030BF
+Age when fractured wrist 6th time
+RANGE: 57 to 99999
+	N	Mean	Std. Deviation
+Total	2	50028	70669.67
+57) 57	1	50.0
+99999) Don't know	1	50.0
+Missing	15558
+
+
+349) OSQ040BF
+Under/over 50 when fracd. wrist 6th time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	2	1.5	0.707
+1) Under 50 years old, or	1	50.0
+2) 50 years old or older?	1	50.0
+Missing	15558
+
+
+350) OSD030CA
+Age when fractured spine 1st time
+RANGE: 1 to 99999
+	N	Mean	Std. Deviation
+Total	175	2327.166	14981.18
+80) 80 or older	5	2.9
+99999) Don't know	4	2.3
+Missing	15385
+
+
+351) OSQ040CA
+Under/over 50 when fracd. spine 1st time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	175	1.366	0.483
+1) Under 50 years old, or	111	63.4
+2) 50 years old or older?	64	36.6
+Missing	15385
+
+
+352) OSD050CA
+Reason spine fracture occurred 1st time
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	64	3.609	3.027
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	16	25.0
+2) A hard fall, such as falling off a ladder or step stool, down stairs	17	26.6
+3) A car accident or other severe trauma	16	25.0
+7) Refused	1	1.6
+9) Don't know	14	21.9
+Missing	15496
+
+
+353) OSD030CB
+Age when fractured spine 2nd time
+RANGE: 17 to 80
+	N	Mean	Std. Deviation
+Total	30	44.167	18.464
+80) 80 or older	2	6.7
+Missing	15530
+
+
+354) OSQ040CB
+Under/over 50 when fracd. spine 2nd time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	30	1.467	0.507
+1) Under 50 years old, or	16	53.3
+2) 50 years old or older?	14	46.7
+Missing	15530
+
+
+355) OSD050CB
+Reason spine fracture occurred 2nd time
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14	3.071	2.645
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	4	28.6
+2) A hard fall, such as falling off a ladder or step stool, down stairs	3	21.4
+3) A car accident or other severe trauma	5	35.7
+9) Don't know	2	14.3
+Missing	15546
+
+
+356) OSD030CC
+Age when fractured spine 3rd time
+RANGE: 19 to 75
+	N	Mean	Std. Deviation
+Total	10	40.5	15.729
+Missing	15550
+
+
+357) OSQ040CC
+Under/over 50 when fracd. spine 3rd time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10	1.2	0.422
+1) Under 50 years old, or	8	80.0
+2) 50 years old or older?	2	20.0
+Missing	15550
+
+
+358) OSD050CC
+Reason spine fracture occurred 3rd time
+RANGE: 3 to 9
+	N	Mean	Std. Deviation
+Total	2	6	4.243
+3) A car accident or other severe trama?	1	50.0
+9) Don't know	1	50.0
+Missing	15558
+
+
+359) OSD030CD
+Age when fractured spine 4th time
+RANGE: 35 to 56
+	N	Mean	Std. Deviation
+Total	4	49	9.487
+Missing	15556
+
+
+360) OSQ040CD
+Under/over 50 when fracd. spine 4th time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	4	1.75	0.5
+1) Under 50 years old, or	1	25.0
+2) 50 years old or older?	3	75.0
+Missing	15556
+
+
+361) OSD050CD
+Reason spine fracture occurred 4th time
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	3	2	1
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	1	33.3
+2) A hard fall, such as falling off a ladder or step stool, down stairs or...	1	33.3
+3) A car accident or other severe trama?	1	33.3
+Missing	15557
+
+
+362) OSD030CE
+Age when fractured spine 5th time
+RANGE: 37 to 58
+	N	Mean	Std. Deviation
+Total	2	47.5	14.849
+Missing	15558
+
+
+363) OSQ040CE
+Under/over 50 when fracd. spine 5th time
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	2	1.5	0.707
+1) Under 50 years old, or	1	50.0
+2) 50 years old or older?	1	50.0
+Missing	15558
+
+
+364) OSD050CE
+Reason spine fracture occurred 5th time
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	1	1	
+1) A fall from standing height or less, for example, tripped, slipped, fell out of bed	1	100.0
+Missing	15559
+
+
+365) OSQ080
+Doctor ever told any other fractures?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	1.771	0.597
+1) Yes	1256	25.2
+2) No	3714	74.5
+9) Don't know	16	0.3
+Missing	10574
+
+
+366) OSQ090A
+Fracture result of severe trauma?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1256	1.38	0.798
+1) Yes	842	67.0
+2) No	405	32.2
+9) Don't know	9	0.7
+Missing	14304
+
+
+367) OSQ100A
+Where fracture occurred
+RANGE: 10 to 27
+	N	Mean	Std. Deviation
+Total	405	20.6	4.983
+10) HEAD/FACE	8	2.0
+11) UPPER ARM (HUMERUS)	6	1.5
+12) LOWER ARM BETWEEN WRIST AND ELBOW (DO NOT INCLUDE WRIST)	16	4.0
+13) ELBOW	5	1.2
+14) HAND	20	4.9
+15) FINGERS	55	13.6
+16) SHOULDER	14	3.5
+17) COLLAR BONE	6	1.5
+18) RIBS (EITHER SIDE)	21	5.2
+19) PELVIS (NOT HIP)	5	1.2
+20) UPPER LEG (THIGH EXCLUDING HIP)	5	1.2
+21) LOWER LEG (BETWEEN ANKLE AND KNEE)	12	3.0
+22) KNEE (PATELLA)	8	2.0
+23) ANKLE	84	20.7
+24) HEEL	5	1.2
+25) FOOT	62	15.3
+26) TOES	65	16.0
+27) OTHER (DO NOT SPECIFY)	8	2.0
+Missing	15155
+
+
+368) OSD110A
+How old when fracture occurred?
+RANGE: 20 to 999
+	N	Mean	Std. Deviation
+Total	405	60.281	116.462
+80) 80 or older	18	4.4
+999) Don't know	6	1.5
+Missing	15155
+
+
+369) OSQ120A
+Any other fractures?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1256	1.746	0.484
+1) Yes	326	26.0
+2) No	929	74.0
+9) Don't know	1	0.1
+Missing	14304
+
+
+370) OSQ090B
+Fracture result of severe trauma?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	326	1.298	0.618
+1) Yes	236	72.4
+2) No	89	27.3
+9) Don't know	1	0.3
+Missing	15234
+
+
+371) OSQ100B
+Where fracture occurred
+RANGE: 10 to 27
+	N	Mean	Std. Deviation
+Total	90	19.956	5.175
+10) HEAD/FACE	2	2.2
+11) UPPER ARM (HUMERUS)	2	2.2
+12) LOWER ARM BETWEEN WRIST AND ELBOW (DO NOT INCLUDE WRIST)	4	4.4
+13) ELBOW	4	4.4
+14) HAND	5	5.6
+15) FINGERS	10	11.1
+16) SHOULDER	2	2.2
+17) COLLAR BONE	3	3.3
+18) RIBS (EITHER SIDE)	7	7.8
+19) PELVIS (NOT HIP)	3	3.3
+21) LOWER LEG (BETWEEN ANKLE AND KNEE)	3	3.3
+22) KNEE (PATELLA)	6	6.7
+23) ANKLE	11	12.2
+25) FOOT	10	11.1
+26) TOES	16	17.8
+27) OTHER (DO NOT SPECIFY)	2	2.2
+Missing	15470
+
+
+372) OSD110B
+How old when fracture occurred?
+RANGE: 21 to 80
+	N	Mean	Std. Deviation
+Total	89	48.843	17.947
+80) 80 or older	6	6.7
+Missing	15471
+
+
+373) OSQ120B
+Any other fractures?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	326	1.632	0.637
+1) Yes	127	39.0
+2) No	198	60.7
+9) Don't know	1	0.3
+Missing	15234
+
+
+374) OSQ090C
+Fracture result of severe trauma?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	127	1.236	0.426
+1) Yes	97	76.4
+2) No	30	23.6
+Missing	15433
+
+
+375) OSQ100C
+Where fracture occurred
+RANGE: 13 to 27
+	N	Mean	Std. Deviation
+Total	30	19.867	5.431
+13) ELBOW	1	3.3
+14) HAND	4	13.3
+15) FINGERS	7	23.3
+16) SHOULDER	2	6.7
+18) RIBS (EITHER SIDE)	2	6.7
+19) PELVIS (NOT HIP)	1	3.3
+23) ANKLE	1	3.3
+25) FOOT	3	10.0
+26) TOES	6	20.0
+27) OTHER (DO NOT SPECIFY)	3	10.0
+Missing	15530
+
+
+376) OSD110C
+How old when fracture occurred?
+RANGE: 21 to 69
+	N	Mean	Std. Deviation
+Total	30	45.7	15.227
+Missing	15530
+
+
+377) OSQ120C
+Any other fractures?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	127	1.567	0.497
+1) Yes	55	43.3
+2) No	72	56.7
+Missing	15433
+
+
+378) OSQ090D
+Fracture result of severe trauma?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	55	1.091	0.29
+1) Yes	50	90.9
+2) No	5	9.1
+Missing	15505
+
+
+379) OSQ100D
+Where fracture occurred
+RANGE: 14 to 27
+	N	Mean	Std. Deviation
+Total	5	20.4	5.771
+14) HAND	1	20.0
+17) COLLAR BONE	1	20.0
+18) RIBS (EITHER SIDE)	1	20.0
+26) TOES	1	20.0
+27) OTHER (DO NOT SPECIFY)	1	20.0
+Missing	15555
+
+
+380) OSD110D
+How old when fracture occurred?
+RANGE: 30 to 68
+	N	Mean	Std. Deviation
+Total	5	46	16.416
+Missing	15555
+
+
+381) OSQ120D
+Any other fractures?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	55	1.327	0.474
+1) Yes	37	67.3
+2) No	18	32.7
+Missing	15505
+
+
+382) OSQ090E
+Fracture result of severe trauma?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	37	1.108	0.315
+1) Yes	33	89.2
+2) No	4	10.8
+Missing	15523
+
+
+383) OSQ100E
+Where fracture occurred
+RANGE: 11 to 17
+	N	Mean	Std. Deviation
+Total	4	13.5	2.646
+11) UPPER ARM (HUMERUS)	1	25.0
+12) LOWER ARM BETWEEN WRIST AND ELBOW (DO NOT INCLUDE WRIST)	1	25.0
+14) HAND	1	25.0
+17) COLLAR BONE	1	25.0
+Missing	15556
+
+
+384) OSD110E
+How old when fracture occurred?
+RANGE: 28 to 34
+	N	Mean	Std. Deviation
+Total	4	30.75	2.754
+Missing	15556
+
+
+385) OSQ120E
+Any other fractures?
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	37	1.351	1.033
+1) Yes	29	78.4
+2) No	7	18.9
+7) Refused	1	2.7
+Missing	15523
+
+
+386) OSQ090F
+Fracture result of severe trauma?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	29	1.103	0.31
+1) Yes	26	89.7
+2) No	3	10.3
+Missing	15531
+
+
+387) OSQ100F
+Where fracture occurred
+RANGE: 15 to 25
+	N	Mean	Std. Deviation
+Total	3	21.667	5.774
+15) FINGERS	1	33.3
+25) FOOT	2	66.7
+Missing	15557
+
+
+388) OSD110F
+How old when fracture occurred?
+RANGE: 28 to 55
+	N	Mean	Std. Deviation
+Total	3	40	13.748
+Missing	15557
+
+
+389) OSQ120F
+Any other fractures?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	29	1.759	1.48
+1) Yes	14	48.3
+2) No	14	48.3
+9) Don't know	1	3.4
+Missing	15531
+
+
+390) OSQ090G
+Fracture result of severe trauma?
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	14	1	0
+1) Yes	14	100.0
+Missing	15546
+
+
+391) OSQ120G
+Any other fractures?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	14	1.714	2.128
+1) Yes	11	78.6
+2) No	2	14.3
+9) Don't know	1	7.1
+Missing	15546
+
+
+392) OSQ090H
+Fracture result of severe trauma?
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	11	1	0
+1) Yes	11	100.0
+Missing	15549
+
+
+393) OSQ120H
+Any other fractures?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11	1.182	0.405
+1) Yes	9	81.8
+2) No	2	18.2
+Missing	15549
+
+
+394) OSQ090I
+Fracture result of severe trauma?
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	9	1	0
+1) Yes	9	100.0
+Missing	15551
+
+
+395) OSQ120I
+Any other fractures?
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	9	1	0
+1) Yes	9	100.0
+Missing	15551
+
+
+396) OSQ090J
+Fracture result of severe trauma?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9	1.111	0.333
+1) Yes	8	88.9
+2) No	1	11.1
+Missing	15551
+
+
+397) OSQ100J
+Where fracture occurred
+RANGE: 25 to 25
+	N	Mean	Std. Deviation
+Total	1	25	
+25) FOOT	1	100.0
+Missing	15559
+
+
+398) OSD110J
+How old when fracture occurred?
+RANGE: 999 to 999
+	N	Mean	Std. Deviation
+Total	1	999	
+999) Don't know	1	100.0
+Missing	15559
+
+
+399) OSQ120J
+Any other fractures?
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	9	1	0
+1) Yes	9	100.0
+Missing	15551
+
+
+400) OSQ060
+Ever told had osteoporosis/brittle bones
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	1.909	0.579
+1) Yes	611	12.3
+2) No	4352	87.3
+7) Refused	1	0.0
+9) Don't know	22	0.4
+Missing	10574
+
+
+401) OSQ072
+Doctor prescribe RX for osteoporosis?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	611	1.558	0.893
+1) Yes	312	51.1
+2) No	293	48.0
+9) Don't know	6	1.0
+Missing	14949
+
+
+402) OSQ130
+Ever taken prednisone or cortisone daily
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	1.991	0.741
+1) Yes	383	7.7
+2) No	4555	91.4
+9) Don't know	48	1.0
+Missing	10574
+
+
+403) OSQ140Q
+How long used prednisone or cortisone?
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	383	51.298	210.807
+999) Don't know	18	4.7
+Missing	15177
+
+
+404) OSQ140U
+How long used prednisone or cortisone?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	365	1.356	0.48
+1) Month	235	64.4
+2) Year	130	35.6
+Missing	15195
+
+
+405) OSQ150
+Parents ever told had osteoporosis?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	2.308	1.757
+1) Yes	642	12.9
+2) No	4032	80.9
+7) Refused	3	0.1
+9) Don't know	309	6.2
+Missing	10574
+
+
+406) OSQ160A
+Mother was told had osteoporosis
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	609	1	0
+1) Mother	609	100.0
+Missing	14951
+
+
+407) OSQ160B
+Father was told had osteoporosis
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	55	2	0
+2) Father	55	100.0
+Missing	15505
+
+
+408) OSQ170
+Did mother ever fracture hip?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	2.147	1.281
+1) Yes	394	7.9
+2) No	4431	88.9
+9) Don't know	161	3.2
+Missing	10574
+
+
+409) OSQ180
+How old mother when fractured hip?
+RANGE: 7 to 999
+	N	Mean	Std. Deviation
+Total	394	111.31	189.155
+80) 80 or older	185	47.0
+999) Don't know	17	4.3
+Missing	15166
+
+
+410) OSQ190
+Under/over 50 years old
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	17	3.529	3.145
+1) Under 50 years or	2	11.8
+2) 50 years or older?	11	64.7
+9) Don't know	4	23.5
+Missing	15543
+
+
+411) OSQ200
+Did father ever fracture hip?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4986	2.417	1.719
+1) Yes	133	2.7
+2) No	4537	91.0
+7) Refused	1	0.0
+9) Don't know	315	6.3
+Missing	10574
+
+
+412) OSQ210
+How old father when fractured hip?
+RANGE: 4 to 999
+	N	Mean	Std. Deviation
+Total	133	143.015	258.539
+80) 80 or older	42	31.6
+999) Don't know	11	8.3
+Missing	15427
+
+
+413) OSQ220
+Under/over 50 years old
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11	1.364	0.505
+1) Under 50 years old, or	7	63.6
+2) 50 years old or older?	4	36.4
+Missing	15549
+
+
+414) PUQ100
+[Questionnaire: Pesticide Use (P_PUQMEC)] Products used in home to control insects
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	11957	1.943	0.551
+1) Yes	1052	8.8
+2) No	10851	90.8
+7) Refused	1	0.0
+9) Don't know	53	0.4
+Missing	3603
+
+
+415) PUQ110
+Products used to kill weeds?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	11956	2.052	0.858
+1) Yes	574	4.8
+2) No	11209	93.8
+7) Refused	9	0.1
+9) Don't know	164	1.4
+Missing	3604
+
+
+416) PAQ605
+[Questionnaire: Physical Activity (P_PAQ)] Vigorous work activity
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9693	1.755	0.472
+1) Yes	2418	24.9
+2) No	7268	75.0
+7) Refused	1	0.0
+9) Don't know	6	0.1
+Missing	5867
+
+
+417) PAQ610
+Number of days vigorous work
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	2418	4.26	3.784
+99) Don't know	3	0.1
+Missing	13142
+
+
+418) PAD615
+Minutes vigorous-intensity work
+RANGE: 10 to 9999
+	N	Mean	Std. Deviation
+Total	2402	240.684	587.29
+9999) Don't know	8	0.3
+Missing	13158
+
+
+419) PAQ620
+Moderate work activity
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9693	1.573	0.534
+1) Yes	4187	43.2
+2) No	5499	56.7
+9) Don't know	7	0.1
+Missing	5867
+
+
+420) PAQ625
+Number of days moderate work
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	4187	4.466	4.941
+99) Don't know	10	0.2
+Missing	11373
+
+
+421) PAD630
+Minutes moderate-intensity work
+RANGE: 10 to 9999
+	N	Mean	Std. Deviation
+Total	4164	218.594	643.115
+9999) Don't know	17	0.4
+Missing	11396
+
+
+422) PAQ635
+Walk or bicycle
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9693	1.769	0.435
+1) Yes	2253	23.2
+2) No	7438	76.7
+9) Don't know	2	0.0
+Missing	5867
+
+
+423) PAQ640
+Number of days walk or bicycle
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	2253	4.834	5.231
+99) Don't know	6	0.3
+Missing	13307
+
+
+424) PAD645
+Minutes walk/bicycle for transportation
+RANGE: 10 to 9999
+	N	Mean	Std. Deviation
+Total	2241	81.191	474.935
+9999) Don't know	5	0.2
+Missing	13319
+
+
+425) PAQ650
+Vigorous recreational activities
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9693	1.75	0.433
+1) Yes	2422	25.0
+2) No	7271	75.0
+Missing	5867
+
+
+426) PAQ655
+Days vigorous recreational activities
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	2422	3.44	2.495
+99) Don't know	1	0.0
+Missing	13138
+
+
+427) PAD660
+Minutes vigorous recreational activities
+RANGE: 10 to 9999
+	N	Mean	Std. Deviation
+Total	2417	84.639	290.474
+9999) Don't know	2	0.1
+Missing	13143
+
+
+428) PAQ665
+Moderate recreational activities
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9693	1.599	0.502
+1) Yes	3904	40.3
+2) No	5787	59.7
+9) Don't know	2	0.0
+Missing	5867
+
+
+429) PAQ670
+Days moderate recreational activities
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3904	3.574	3.171
+99) Don't know	3	0.1
+Missing	11656
+
+
+430) PAD675
+Minutes moderate recreational activities
+RANGE: 10 to 9999
+	N	Mean	Std. Deviation
+Total	3893	66.926	170.103
+9999) Don't know	1	0.0
+Missing	11667
+
+
+431) PAD680
+Minutes sedentary activity
+RANGE: 0 to 9999
+	N	Mean	Std. Deviation
+Total	9676	399.286	806.458
+7777) Refused	6	0.1
+9999) Don't know	60	0.6
+Missing	5884
+
+
+432) SMQ681
+[Questionnaire: Smoking - Recent Tobacco Use (P_SMQRTU)] Smoked tobacco last 5 days?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9742	1.804	0.397
+1) Yes	1911	19.6
+2) No	7831	80.4
+Missing	5818
+
+
+433) SMQ690A
+Used last 5 days - Cigarettes
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	1496	1	0
+1) Cigarettes	1496	100.0
+Missing	14064
+
+
+434) SMQ710
+# days smoked cigarettes last 5 days
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1496	4.374	1.218
+9) Don't know	1	0.1
+Missing	14064
+
+
+435) SMQ720
+# cigarettes smoked per day
+RANGE: 1 to 95
+	N	Mean	Std. Deviation
+Total	1496	9.634	7.882
+95) 95 or more	1	0.1
+Missing	14064
+
+
+436) SMQ725
+When did resp. smoke last cigarette?
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1494	1.286	0.578
+1) Today	1164	77.9
+2) Yesterday	233	15.6
+3) 3 to 5 days ago	97	6.5
+Missing	14066
+
+
+437) SMQ690B
+Used last 5 days - Pipes
+RANGE: 2 to 2
+	N	Mean	Std. Deviation
+Total	14	2	0
+2) Pipes	14	100.0
+Missing	15546
+
+
+438) SMQ740
+# days smoked pipe over last 5 days
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	14	3	1.961
+Missing	15546
+
+
+439) SMQ690C
+Used last 5 days - Cigars
+RANGE: 3 to 3
+	N	Mean	Std. Deviation
+Total	304	3	0
+3) Cigars or little cigars or cigarilllos	304	100.0
+Missing	15256
+
+
+440) SMQ770
+# days smoked cigars over last 5 days
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	304	3.181	1.624
+Missing	15256
+
+
+441) SMQ690G
+Used last 5 days - Hookah, water pipes
+RANGE: 7 to 7
+	N	Mean	Std. Deviation
+Total	41	7	0
+7) Water pipes or Hookahs	41	100.0
+Missing	15519
+
+
+442) SMQ845
+# days smoked water pipe last 5 days
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	41	1.854	1.295
+Missing	15519
+
+
+443) SMQ690H
+Used last 5 days - E-cigarettes
+RANGE: 8 to 8
+	N	Mean	Std. Deviation
+Total	267	8	0
+8) E-cigarettes	267	100.0
+Missing	15293
+
+
+444) SMQ849
+# days smoked e-cigarette last 5 days
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	267	3.479	1.662
+Missing	15293
+
+
+445) SMQ851
+Used smokeless tobacco last 5 days?
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	9741	1.984	0.135
+1) Yes	156	1.6
+2) No	9584	98.4
+7) Refused	1	0.0
+Missing	5819
+
+
+446) SMQ690D
+Used last 5 days - Chewing tobacco
+RANGE: 4 to 99
+	N	Mean	Std. Deviation
+Total	67	5.418	11.606
+4) Chewing tobacco	66	98.5
+99) Don't know	1	1.5
+Missing	15493
+
+
+447) SMQ800
+# days used chewing tobacco last 5 day
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	66	4.03	1.446
+Missing	15494
+
+
+448) SMQ690E
+Used last 5 days - Snuff
+RANGE: 5 to 5
+	N	Mean	Std. Deviation
+Total	60	5	0
+5) Snuff	60	100.0
+Missing	15500
+
+
+449) SMQ817
+# days used snuff over last 5 days
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	60	4.367	1.104
+Missing	15500
+
+
+450) SMQ690K
+Used last 5 days - Other smokeless
+RANGE: 11 to 11
+	N	Mean	Std. Deviation
+Total	29	11	0
+11) Other Smokeless	29	100.0
+Missing	15531
+
+
+451) SMQ863
+Used nicotine replacement last 5 days?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	8371	1.996	0.066
+1) Yes	37	0.4
+2) No	8334	99.6
+Missing	7189
+
+
+452) SMQ690F
+Used last 5 days - Patch, gum, other
+RANGE: 6 to 6
+	N	Mean	Std. Deviation
+Total	37	6	0
+6) Nicotine patches, gum, or other nicotine replacement therapy product	37	100.0
+Missing	15523
+
+
+453) SMQ830
+# days used nicotine quit smoking aids?
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	37	3.297	1.488
+Missing	15523
+
+
+454) SMDANY
+Used any tobacco product last 5 days?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9740	1.79	0.407
+1) Yes	2041	21.0
+2) No	7699	79.0
+Missing	5820
+
+
+455) SMAQUEX
+Questionnaire Mode Flag
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10409	1.861	0.346
+1) ACASI B(12 - 17 Yrs.)	1444	13.9
+2) MEC CAPI B(18 - 150 Yrs.)	8965	86.1
+Missing	5151
+
+
+456) SLQ300
+[Questionnaire: Sleep Disorders (P_SLQ)] Usual sleep time on weekdays or workdays
+RANGE: (text)
+	N
+Total	10132
+Missing	5428
+
+
+457) SLQ310
+Usual wake time on weekdays or workdays
+RANGE: (text)
+	N
+Total	10130
+Missing	5430
+
+
+458) SLD012
+Sleep hours - weekdays or workdays
+RANGE: 2 to 14
+	N	Mean	Std. Deviation
+Total	10105	7.641	1.683
+2) Less then 3 hours	46	0.5
+14) 14 hours or more	28	0.3
+Missing	5455
+
+
+459) SLQ320
+Usual sleep time on weekends
+RANGE: (text)
+	N
+Total	10131
+Missing	5429
+
+
+460) SLQ330
+Usual wake time on weekends
+RANGE: (text)
+	N
+Total	10130
+Missing	5430
+
+
+461) SLD013
+Sleep hours - weekends
+RANGE: 2 to 14
+	N	Mean	Std. Deviation
+Total	10099	8.362	1.824
+2) Less then 3 hours	24	0.2
+14) 14 hours or more	68	0.7
+Missing	5461
+
+
+462) SLQ030
+How often do you snore?
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.956	2.237
+0) Never	2805	27.5
+1) Rarely - 1-2 nights a week	2393	23.5
+2) Occasionally - 3-4 nights a week	1721	16.9
+3) Frequently - 5 or more nights a week	2561	25.1
+7) Refused	8	0.1
+9) Don't know	707	6.9
+Missing	5365
+
+
+463) SLQ040
+How often do you snort or stop breathing
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	10195	0.838	2.061
+0) Never	7424	72.8
+1) Rarely - 1-2 nights a week	1177	11.5
+2) Occasionally - 3-4 nights a week	566	5.6
+3) Frequently - 5 or more nights a week	501	4.9
+7) Refused	5	0.0
+9) Don't know	522	5.1
+Missing	5365
+
+
+464) SLQ050
+Ever told doctor had trouble sleeping?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.737	0.483
+1) Yes	2738	26.9
+2) No	7449	73.1
+7) Refused	2	0.0
+9) Don't know	6	0.1
+Missing	5365
+
+
+465) SLQ120
+How often feel overly sleepy during day?
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.767	1.215
+0) Never	1780	17.5
+1) Rarely - 1 time a month	2407	23.6
+2) Sometimes - 2-4 times a month	3373	33.1
+3) Often- 5-15 times a month	1775	17.4
+4) Almost always - 16-30 times a month	840	8.2
+7) Refused	2	0.0
+9) Don't know	18	0.2
+Missing	5365
+
+
+466) SMQ020
+[Questionnaire: Smoking - Cigarette Use (P_SMQ)] Smoked at least 100 cigarettes in life
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9693	1.602	0.513
+1) Yes	3889	40.1
+2) No	5799	59.8
+7) Refused	2	0.0
+9) Don't know	3	0.0
+Missing	5867
+
+
+467) SMD030
+Age started smoking cigarettes regularly
+RANGE: 0 to 999
+	N	Mean	Std. Deviation
+Total	3889	22.928	69.764
+0) Never smoked cigarettes regularly	98	2.5
+777) Refused	1	0.0
+999) Don't know	19	0.5
+Missing	11671
+
+
+468) SMQ040
+Do you now smoke cigarettes?
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	3889	2.231	0.922
+1) Every day	1306	33.6
+2) Some days	378	9.7
+3) Not at all	2205	56.7
+Missing	11671
+
+
+469) SMQ050Q
+How long since quit smoking cigarettes
+RANGE: 1 to 99999
+	N	Mean	Std. Deviation
+Total	2205	4446.898	16918.03
+66666) 50 or more years	136	6.2
+99999) Don't know	7	0.3
+Missing	13355
+
+
+470) SMQ050U
+Unit of measure (day/week/month/year)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	2062	3.868	0.434
+1) Days	19	0.9
+2) Weeks	19	0.9
+3) Months	177	8.6
+4) Years	1847	89.6
+Missing	13498
+
+
+471) SMD057
+# cigarettes smoked per day when quit
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	2205	21.979	82.116
+1) 1 cigarette or less	154	7.0
+95) 95 cigarettes or more	5	0.2
+999) Don't know	15	0.7
+Missing	13355
+
+
+472) SMQ078
+How soon after waking do you smoke
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1295	2.673	3.699
+1) Within 5 minutes	332	25.6
+2) From 6 to 30 minutes	447	34.5
+3) From more than 30 minutes to one hour	255	19.7
+4) From more than 1 hour to 2 hours	120	9.3
+5) From more than 2 hours to 3 hours	69	5.3
+6) From more than 3 hours to 4 hours	20	1.5
+7) More than 4 hours	50	3.9
+77) Refused	1	0.1
+99) Don't know	1	0.1
+Missing	14265
+
+
+473) SMD641
+# days smoked cigs during past 30 days
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	1744	24.851	10.393
+77) Refused	1	0.1
+99) Don't know	5	0.3
+Missing	13816
+
+
+474) SMD650
+Avg # cigarettes/day during past 30 days
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	1687	14.589	62.279
+1) 1 cigarette or less	103	6.1
+95) 95 cigarettes or more	1	0.1
+777) Refused	1	0.1
+999) Don't know	6	0.4
+Missing	13873
+
+
+475) SMD100FL
+Cigarette Filter type
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	1592	1.011	0.51
+0) Non-filtered	30	1.9
+1) Filtered	1556	97.7
+9) Don't know	6	0.4
+Missing	13968
+
+
+476) SMD100MN
+Cigarette Menthol indicator
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	1592	0.503	0.584
+0) Non-menthol	807	50.7
+1) Menthol	783	49.2
+9) Don't know	2	0.1
+Missing	13968
+
+
+477) SMQ670
+Tried to quit smoking
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	1706	1.462	0.499
+1) Yes	917	53.8
+2) No	789	46.2
+Missing	13854
+
+
+478) SMQ621
+Cigarettes smoked in entire life
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1370	1.372	3.843
+1) I have never smoked, not even a puff	1236	90.2
+2) 1 or more puffs but never a whole cigarette	72	5.3
+3) 1 cigarette	12	0.9
+4) 2 to 5 cigarettes	17	1.2
+5) 6 to 15 cigarettes	9	0.7
+6) 16 to 25 cigarettes	10	0.7
+7) 26 to 99 cigarettes	4	0.3
+8) 100 or more cigarettes	8	0.6
+99) Don't know	2	0.1
+Missing	14190
+
+
+479) SMD630
+Age first smoked whole cigarette
+RANGE: 8 to 17
+	N	Mean	Std. Deviation
+Total	60	13.667	2.031
+Missing	15500
+
+
+480) SMAQUEX2
+Questionnaire Mode Flag
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11137	1.13	0.336
+1) Home Interview (18+ Yrs)	9693	87.0
+2) ACASI (12 - 17 Yrs)	1444	13.0
+Missing	4423
+
+
+481) SMD460
+[Questionnaire: Smoking - Household Smokers (P_SMQFAM)] # of people who live here smoke tobacco?
+RANGE: 0 to 999
+	N	Mean	Std. Deviation
+Total	14505	1.227	27.758
+0) No one in household is a smoker	9897	68.2
+1) 1 household member is a smoker	2941	20.3
+2) 2 or more household members are smokers	1655	11.4
+777) Refused	2	0.0
+999) Don't know	10	0.1
+Missing	1055
+
+
+482) SMD470
+# of people who smoke inside this home?
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	4596	0.498	0.72
+0) No one smokes inside the house	2922	63.6
+1) 1 household member smokes inside the house	1059	23.0
+2) 2 or more household members smoke inside the house	615	13.4
+Missing	10964
+
+
+483) WHQ030M
+[Questionnaire: Weight History - Youth (P_WHQMEC)] How do you consider your weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2121	2.587	0.853
+1) Fat or overweight	390	18.4
+2) Too thin	133	6.3
+3) About the right weight	1591	75.0
+7) Refused	2	0.1
+9) Don't know	5	0.2
+Missing	13439
+
+
+484) WHQ500
+Trying to do about weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2120	2.444	1.257
+1) Lose weight	765	36.1
+2) Gain weight	266	12.5
+3) Stay the same weight	482	22.7
+4) Not trying to do anything about your weight	605	28.5
+9) Don't know	2	0.1
+Missing	13440
+
+
+485) WHQ520
+How often tried to lose weight
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	2120	1.722	0.652
+1) Never	827	39.0
+2) Sometimes	1056	49.8
+3) A lot	237	11.2
+Missing	13440
+
+
+486) WHD010
+[Questionnaire: Weight History (P_WHQ)] Current self-reported height (inches)
+RANGE: 49 to 9999
+	N	Mean	Std. Deviation
+Total	10140	250.301	1338.523
+7777) Refused	1	0.0
+9999) Don't know	187	1.8
+Missing	5420
+
+
+487) WHD020
+Current self-reported weight (pounds)
+RANGE: 67 to 9999
+	N	Mean	Std. Deviation
+Total	10195	355.56	1293.013
+7777) Refused	13	0.1
+9999) Don't know	172	1.7
+Missing	5365
+
+
+488) WHQ030
+How do you consider your weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	1.97	1.019
+1) Overweight,	5001	49.1
+2) Underweight, or	629	6.2
+3) About the right weight?	4543	44.6
+7) Refused	1	0.0
+9) Don't know	21	0.2
+Missing	5365
+
+
+489) WHQ040
+Like to weigh more, less or same
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	2.204	0.628
+1) More,	1014	9.9
+2) Less, or	6134	60.2
+3) Stay about the same?	3039	29.8
+9) Don't know	8	0.1
+Missing	5365
+
+
+490) WHD050
+Self-reported weight - 1 yr ago (pounds)
+RANGE: 67 to 9999
+	N	Mean	Std. Deviation
+Total	10195	368.112	1338.129
+7777) Refused	8	0.1
+9999) Don't know	188	1.8
+Missing	5365
+
+
+491) WHQ060
+Weight change intentional
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	2175	1.389	0.488
+1) Yes	1328	61.1
+2) No	847	38.9
+Missing	13385
+
+
+492) WHQ070
+Tried to lose weight in past year
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	8851	1.61	0.488
+1) Yes	3453	39.0
+2) No	5398	61.0
+Missing	6709
+
+
+493) WHD080A
+Ate less to lose weight
+RANGE: 10 to 10
+	N	Mean	Std. Deviation
+Total	2901	10	0
+10) Ate less food (amount)	2901	100.0
+Missing	12659
+
+
+494) WHD080B
+Switched to foods with lower calories
+RANGE: 11 to 11
+	N	Mean	Std. Deviation
+Total	1572	11	0
+11) Switched to foods with lower calories	1572	100.0
+Missing	13988
+
+
+495) WHD080C
+Ate less fat to lose weight
+RANGE: 12 to 12
+	N	Mean	Std. Deviation
+Total	1580	12	0
+12) Ate less fat	1580	100.0
+Missing	13980
+
+
+496) WHD080D
+Exercised to lose weight
+RANGE: 13 to 13
+	N	Mean	Std. Deviation
+Total	2963	13	0
+13) Exercised	2963	100.0
+Missing	12597
+
+
+497) WHD080E
+Skipped meals
+RANGE: 14 to 14
+	N	Mean	Std. Deviation
+Total	1134	14	0
+14) Skipped meals	1134	100.0
+Missing	14426
+
+
+498) WHD080F
+Ate diet foods or products
+RANGE: 15 to 15
+	N	Mean	Std. Deviation
+Total	445	15	0
+15) Ate 'diet' foods or products	445	100.0
+Missing	15115
+
+
+499) WHD080G
+Used a liquid diet formula
+RANGE: 16 to 16
+	N	Mean	Std. Deviation
+Total	326	16	0
+16) Used a liquid diet formula such as slimfast or optifast	326	100.0
+Missing	15234
+
+
+500) WHD080H
+Joined a weight loss program
+RANGE: 17 to 17
+	N	Mean	Std. Deviation
+Total	199	17	0
+17) Joined a weight loss program such as Weight Watchers, Jenny Craig, Tops, or Overeaters Anonymous	199	100.0
+Missing	15361
+
+
+501) WHD080I
+Took prescription diet pills
+RANGE: 31 to 31
+	N	Mean	Std. Deviation
+Total	138	31	0
+31) Took diet pills prescribed by a doctor	138	100.0
+Missing	15422
+
+
+502) WHD080J
+Took non-RX suppl. to lose weight
+RANGE: 32 to 32
+	N	Mean	Std. Deviation
+Total	261	32	0
+32) Took other pills, medicines, herbs, or supplements not needing a prescription	261	100.0
+Missing	15299
+
+
+503) WHD080K
+Took laxatives or vomited
+RANGE: 33 to 33
+	N	Mean	Std. Deviation
+Total	78	33	0
+33) Took laxatives or vomited	78	100.0
+Missing	15482
+
+
+504) WHD080M
+Drank a lot of water
+RANGE: 34 to 34
+	N	Mean	Std. Deviation
+Total	2793	34	0
+34) Drank a lot of water	2793	100.0
+Missing	12767
+
+
+505) WHD080N
+Followed a special diet
+RANGE: 30 to 30
+	N	Mean	Std. Deviation
+Total	339	30	0
+30) Followed a special diet	339	100.0
+Missing	15221
+
+
+506) WHD080O
+Ate fewer carbohydrates
+RANGE: 41 to 41
+	N	Mean	Std. Deviation
+Total	1602	41	0
+41) Ate fewer carbohydrates	1602	100.0
+Missing	13958
+
+
+507) WHD080P
+Started to smoke or began to smoke again
+RANGE: 42 to 42
+	N	Mean	Std. Deviation
+Total	55	42	0
+42) Started to smoke or began to smoke again	55	100.0
+Missing	15505
+
+
+508) WHD080Q
+Ate more fruits, vegetables, salads
+RANGE: 43 to 43
+	N	Mean	Std. Deviation
+Total	2553	43	0
+43) Ate more fruits, vegetables, salads	2553	100.0
+Missing	13007
+
+
+509) WHD080R
+Changed eating habits
+RANGE: 44 to 44
+	N	Mean	Std. Deviation
+Total	2023	44	0
+44) Changed eating habits	2023	100.0
+Missing	13537
+
+
+510) WHD080S
+Ate less sugar, candy, sweets
+RANGE: 45 to 45
+	N	Mean	Std. Deviation
+Total	2158	45	0
+45) Ate less sugar, candy, sweets	2158	100.0
+Missing	13402
+
+
+511) WHD080T
+Ate less junk food or fast food
+RANGE: 46 to 46
+	N	Mean	Std. Deviation
+Total	2309	46	0
+46) Ate less junk food or fast food	2309	100.0
+Missing	13251
+
+
+512) WHD080U
+Had weight loss surgery to lose weight
+RANGE: 35 to 35
+	N	Mean	Std. Deviation
+Total	27	35	0
+35) Had weight loss surgery	27	100.0
+Missing	15533
+
+
+513) WHD080L
+Other
+RANGE: 40 to 40
+	N	Mean	Std. Deviation
+Total	79	40	0
+40) Other	79	100.0
+Missing	15481
+
+
+514) WHQ225
+Times lost 10 lbs or more to lose weight
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	10195	3.344	1.81
+1) 1 to 2	2797	27.4
+2) 3 to 5	1476	14.5
+3) 6 to 10	515	5.1
+4) 11 times or more	448	4.4
+5) Never	4907	48.1
+9) Don't know	52	0.5
+Missing	5365
+
+
+515) WHD110
+Self-reported weight-10 yrs ago (pounds)
+RANGE: 72 to 9999
+	N	Mean	Std. Deviation
+Total	6988	481.712	1694.795
+7777) Refused	11	0.2
+9999) Don't know	208	3.0
+Missing	8572
+
+
+516) WHD120
+Self-reported weight-age 25 (pounds)
+RANGE: 55 to 9999
+	N	Mean	Std. Deviation
+Total	8283	618.243	2080.666
+7777) Refused	7	0.1
+9999) Don't know	384	4.6
+Missing	7277
+
+
+517) WHD130
+Self-reported height - age 25 (inches)
+RANGE: 41 to 9999
+	N	Mean	Std. Deviation
+Total	4956	437.881	1881.917
+7777) Refused	3	0.1
+9999) Don't know	183	3.7
+Missing	10604
+
+
+518) WHD140
+Self-reported greatest weight (pounds)
+RANGE: 85 to 9999
+	N	Mean	Std. Deviation
+Total	9692	344.201	1171.931
+7777) Refused	9	0.1
+9999) Don't know	135	1.4
+Missing	5868
+
+
+519) WHQ150
+Age when heaviest weight
+RANGE: 10 to 99999
+	N	Mean	Std. Deviation
+Total	9545	787.767	8577.766
+80) 80 years or older	143	1.5
+77777) Refused	3	0.0
+99999) Don't know	69	0.7
+Missing	6015
+
+

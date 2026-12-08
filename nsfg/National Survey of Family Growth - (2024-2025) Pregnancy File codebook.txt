@@ -1,0 +1,1298 @@
+Data File: NSFG 2024-2025 Pregnancy File, CDC public-use file (Full Data Codebook)
+
+1) CASEID
+Respondent ID Number
+RANGE: 106023 to 116424
+	N	Mean	Std. Deviation
+Total	7973	111119.1	3007.546
+
+
+2) PREGORDR
+Pregnancy order (reflecting chronological order)
+RANGE: 1 to 14
+	N	Mean	Std. Deviation
+Total	7973	2.295	1.529
+
+
+3) FTFMODE
+Interview mode for this case
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7973	1.717	0.45
+1) In-Person/Face-to-Face mode	2254	28.3
+2) Online/Web mode	5719	71.7
+
+
+4) BORNALIV
+Number of babies born alive from this pregnancy (computed in FC B-9)
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	5618	1.017	0.132
+Missing	2355
+
+
+5) RECNT5YRPRG
+Pregnancy ended in or later than cmjan5yr (computed in FC B-12)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	7973	3.778	1.842
+1) Yes	2435	30.5
+5) No	5538	69.5
+
+
+6) BIRTHWGT
+BC-7 Birthweight of live birth from this pregnancy (if singleton)
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5517	1.09	0.47
+1) Yes (weighed at least 5 1/2 pounds)	5128	92.9
+2) No (weighed less than 5 1/2 pounds)	372	6.7
+8) Don't Know	13	0.2
+9) Refused	4	0.1
+Missing	2456
+
+
+7) PAYBIRTH1
+BC-8 Way in which delivery bill was paid (1st mentioned)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1609	2.241	6.447
+1) Insurance	950	59.0
+2) Co-payment or out-of-pocket payment	76	4.7
+3) Medicaid	518	32.2
+4) No payment required	29	1.8
+5) Some other way	29	1.8
+98) Refused	4	0.2
+99) Don't Know	3	0.2
+Missing	6364
+
+
+8) PAYBIRTH2
+BC-8 Way in which delivery bill was paid (2nd mentioned)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	467	2.058	0.57
+1) Insurance	45	9.6
+2) Co-payment or out-of-pocket payment	362	77.5
+3) Medicaid	54	11.6
+5) Some other way	6	1.3
+Missing	7506
+
+
+9) PAYBIRTH3
+BC-8 Way in which delivery bill was paid (3rd mentioned)
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	14	3.071	1.141
+2) Co-payment or out-of-pocket payment	5	35.7
+3) Medicaid	6	42.9
+5) Some other way	3	21.4
+Missing	7959
+
+
+10) AGEFATHER
+BC-9 Father's age when this pregnancy ended or baby/babies born (categorical)
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	6783	10.08	24.288
+1) Under 18 years	135	2.0
+2) 18-24 years	1380	20.3
+3) 25-29 years	1618	23.9
+4) 30-39 years	2590	38.2
+5) 40 years or older	573	8.4
+96) Father not reported	253	3.7
+97) Not ascertained	2	0.0
+98) Refused	52	0.8
+99) Don't know	180	2.7
+Missing	1190
+
+
+11) KNEWPREG
+BC-11 Weeks pregnant when R learned she was pregnant
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2091	1.231	0.927
+1) Less than 10 weeks	1844	88.2
+2) 10-13 weeks	167	8.0
+3) 14-26 weeks	36	1.7
+4) More than 26 weeks	20	1.0
+8) Refused	8	0.4
+9) Don't Know	16	0.8
+Missing	5882
+
+
+12) PRIORSMK
+BC_12 Amount R smoked in 6 mos before R knew she was pregnant
+RANGE: 0 to 9
+	N	Mean	Std. Deviation
+Total	2091	0.22	0.804
+0) None	1909	91.3
+1) About one cigarette a day or less	27	1.3
+2) Just a few cigarettes a day (2-4)	77	3.7
+3) About half a pack a day (5-14)	50	2.4
+4) About a pack a day (15-24)	23	1.1
+5) About 1 1/2 packs a day (25-34)	1	0.0
+8) Refused	3	0.1
+9) Don't Know	1	0.0
+Missing	5882
+
+
+13) POSTSMKS
+BC_13 R smoked at all after R knew she was pregnant
+RANGE: 1 to 8
+	N	Mean	Std. Deviation
+Total	2091	4.82	0.836
+1) Yes	95	4.5
+5) No	1995	95.4
+8) Refused	1	0.0
+Missing	5882
+
+
+14) GETPRENA
+BC-14 Did R receive prenatal care during this pregnancy
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2091	1.448	1.28
+1) Yes	1860	89.0
+5) No	227	10.9
+8) Refused	3	0.1
+9) Don't know	1	0.0
+Missing	5882
+
+
+15) BGNPRENA
+BC-15 Weeks pregnant at 1st prenatal care visit for this pregnancy
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1860	1.135	0.569
+1) 13 weeks or less	1674	90.0
+2) 14-26 weeks	156	8.4
+3) More than 26 weeks	24	1.3
+9) Don't Know	6	0.3
+Missing	6113
+
+
+16) KIDAGE
+Current age (categorical) of child(ren) from this pregnancy (computed in FC B-28)
+RANGE: 0 to 8
+	N	Mean	Std. Deviation
+Total	5620	5.489	2.291
+0) Less than 1 year old	255	4.5
+1) 1 year old	299	5.3
+2) 2 years old	301	5.4
+3) 3 years old	300	5.3
+4) 4 years old	304	5.4
+5) 5 years old	297	5.3
+6) 6-11 years old	1752	31.2
+7) 12-17 years old	1060	18.9
+8) 18 years or older	1052	18.7
+Missing	2353
+
+
+17) FRSTEATD
+Age (in months) when child was 1st fed something other than breast milk (computed in FC B-33)
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	1213	4.708	9.207
+0) Less than 1 month	274	22.6
+1) 1 month	92	7.6
+2) 2 months	69	5.7
+3) 3 months	85	7.0
+4) 4 months	127	10.5
+5) 5 months	97	8.0
+6) 6 months	350	28.9
+98) Refused	4	0.3
+99) Don't know	6	0.5
+Missing	6760
+
+
+18) RECPREG5YR
+Recent (ended since cmjan5yr) or current pregnancy (computed in FC E-65)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	7954	3.777	1.843
+1) Yes	2431	30.6
+5) No	5523	69.4
+Missing	19
+
+
+19) RECPREG3YR
+Recent (ended since cmjan3yr) or current pregnancy (computed in FC E-65)
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	7954	4.207	1.595
+1) Yes	1577	19.8
+5) No	6377	80.2
+Missing	19
+
+
+20) EVUSEINT
+EG-1 Use any method in interval?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	6067	2.665	2.038
+1) Yes	3595	59.3
+5) No	2410	39.7
+8) Refused	34	0.6
+9) Don't know	28	0.5
+Missing	1906
+
+
+21) STOPDUSE
+EG-2 Before you became preg, stop using all methods?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3762	2.396	1.927
+1) Yes	2458	65.3
+5) No	1294	34.4
+8) Refused	3	0.1
+9) Don't know	7	0.2
+Missing	4211
+
+
+22) WHYSTOPD
+EG-3 Stop using methods before preg because wanted preg?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	2458	1.904	1.703
+1) Yes	1910	77.7
+5) No	540	22.0
+8) Refused	1	0.0
+9) Don't know	7	0.3
+Missing	5515
+
+
+23) WHATMETH1
+EG-4 Method(s) using when became pregnant - 1st mention
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1614	5.707	7.506
+1) No method used	225	13.9
+3) Birth control pills	432	26.8
+4) Condom	447	27.7
+5) Partners vasectomy	3	0.2
+6) Female sterilizing operation, such as tubal sterilization	2	0.1
+7) Withdrawal, pulling out	275	17.0
+8) Depo-Provera, injectables (shots)	60	3.7
+9) Hormonal implant (Norplant, Implanon, or Nexplanon)	9	0.6
+10) Calendar rhythm, Standard Days, or CycleBeads method	37	2.3
+11) Safe period by temperature or cervical mucus test (Two Day, Billings Ovulation, Symptothermal Method, Marquette Method, Natural Cycles app)	9	0.6
+14) Foam	5	0.3
+15) Jelly or cream	5	0.3
+17) Suppository, insert	3	0.2
+18) Today sponge	1	0.1
+19) IUD	37	2.3
+20) Emergency contraception pills (or Plan B, Preven, or Next Choice)	7	0.4
+21) Other method	5	0.3
+24) Lunelle injectable (monthly shot)	3	0.2
+25) Contraceptive patch (Ortho-Evra or Xulane)	21	1.3
+26) Vaginal contraceptive ring	22	1.4
+98) Refused	5	0.3
+99) Don't Know	1	0.1
+Missing	6359
+
+
+24) WHATMETH2
+EG-4 Method(s) using when became pregnant - 2nd mention
+RANGE: 3 to 26
+	N	Mean	Std. Deviation
+Total	409	7.438	4.681
+3) Birth control pills	27	6.6
+4) Condom	116	28.4
+7) Withdrawal, pulling out	180	44.0
+8) Depo-Provera, injectables (shots)	16	3.9
+9) Hormonal implant (Norplant, Implanon, or Nexplanon)	3	0.7
+10) Calendar rhythm, Standard Days, or CycleBeads method	20	4.9
+11) Safe period by temperature or cervical mucus test (Two Day, Billings Ovulation, Symptothermal Method, Marquette Method, Natural Cycles app)	6	1.5
+14) Foam	2	0.5
+15) Jelly or cream	2	0.5
+17) Suppository, insert	5	1.2
+19) IUD	10	2.4
+20) Emergency contraception pills (or Plan B, Preven, or Next Choice)	14	3.4
+24) Lunelle injectable (monthly shot)	1	0.2
+25) Contraceptive patch (Ortho-Evra or Xulane)	3	0.7
+26) Vaginal contraceptive ring	4	1.0
+Missing	7564
+
+
+25) WHATMETH3
+EG-4 Method(s) using when became pregnant - 3rd mention
+RANGE: 3 to 26
+	N	Mean	Std. Deviation
+Total	77	9.584	6.165
+3) Birth control pills	7	9.1
+4) Condom	7	9.1
+5) Partners vasectomy	1	1.3
+7) Withdrawal, pulling out	32	41.6
+8) Depo-Provera, injectables (shots)	1	1.3
+9) Hormonal implant (Norplant, Implanon, or Nexplanon)	2	2.6
+10) Calendar rhythm, Standard Days, or CycleBeads method	10	13.0
+11) Safe period by temperature or cervical mucus test (Two Day, Billings Ovulation, Symptothermal Method, Marquette Method, Natural Cycles app)	1	1.3
+12) Diaphragm	1	1.3
+13) Female condom, internal condom	1	1.3
+15) Jelly or cream	1	1.3
+17) Suppository, insert	2	2.6
+19) IUD	1	1.3
+20) Emergency contraception pills (or Plan B, Preven, or Next Choice)	4	5.2
+21) Other method	1	1.3
+25) Contraceptive patch (Ortho-Evra or Xulane)	1	1.3
+26) Vaginal contraceptive ring	4	5.2
+Missing	7896
+
+
+26) WHATMETH4
+EG-4 Method(s) using when became pregnant - 4th mention
+RANGE: 4 to 25
+	N	Mean	Std. Deviation
+Total	10	14.7	8.287
+4) Condom	2	20.0
+8) Depo-Provera, injectables (shots)	2	20.0
+13) Female condom, internal condom	1	10.0
+20) Emergency contraception pills (or Plan B, Preven, or Next Choice)	3	30.0
+25) Contraceptive patch (Ortho-Evra or Xulane)	2	20.0
+Missing	7963
+
+
+27) RESNOUSE
+EG-5 Reason not using/had stopped using method bec. wanted preg?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	3539	2.99	2.082
+1) Yes	1817	51.3
+5) No	1679	47.4
+8) Refused	18	0.5
+9) Don't know	25	0.7
+Missing	4434
+
+
+28) WANTBOLD
+EG-6 Right bef preg, want to have baby at any time in future?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3749	4.358	12.537
+1) Yes	2114	56.4
+5) No	1489	39.7
+6) Not sure, Don't know	82	2.2
+98) Refused	47	1.3
+99) Don't Know	17	0.5
+Missing	4224
+
+
+29) PROBBABE
+EG-7 probably want baby at any time in future or not?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	146	5.199	3.084
+1) Probably yes	45	30.8
+5) Probably not	27	18.5
+6) Didn't Care	15	10.3
+8) Refused	42	28.8
+9) Don't Know	17	11.6
+Missing	7827
+
+
+30) TIMINGOK
+EG-10 Become preg too soon, right time, or later than you wanted?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5960	1.994	0.959
+1) Too soon	1318	22.1
+2) Right time	3848	64.6
+3) Later	655	11.0
+4) Didn't care	60	1.0
+8) Refused	46	0.8
+9) Don't know	33	0.6
+Missing	2013
+
+
+31) TOOSOON_N
+EG-11a How much sooner than wanted became preg - number of months/years
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	1318	77.704	259.776
+998) Refused	11	0.8
+999) Don't know	86	6.5
+Missing	6655
+
+
+32) TOOSOON_P
+EG-11b How much sooner than wanted became preg - unit (months/years)
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1318	2.231	1.66
+1) Months	207	15.7
+2) Years	1036	78.6
+8) Refused	14	1.1
+9) Don't Know	61	4.6
+Missing	6655
+
+
+33) LATERNUM
+EG-11c How much later than wanted became preg - number of months/years
+RANGE: 1 to 999
+	N	Mean	Std. Deviation
+Total	655	35.101	171.197
+998) Refused	6	0.9
+999) Don't know	14	2.1
+Missing	7318
+
+
+34) LATERMY
+EG-11d How much later than wanted became preg - unit (months/years)
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	655	1.798	1.237
+1) Months	247	37.7
+2) Years	391	59.7
+8) Refused	4	0.6
+9) Don't Know	13	2.0
+Missing	7318
+
+
+35) WTHPART1
+EG-12a Right before preg, want to have baby with that partner?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	1179	1.245	0.809
+1) Definitely yes	1012	85.8
+2) Probably yes	109	9.2
+3) Probably no	24	2.0
+4) Definitely no	28	2.4
+9) Don't Know	6	0.5
+Missing	6794
+
+
+36) WTHPART2
+EG-12b Right before preg, think might ever want to have baby w/that partner?
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	427	2.7	1.768
+1) Definitely yes	141	33.0
+2) Probably yes	81	19.0
+3) Probably no	63	14.8
+4) Definitely no	120	28.1
+8) Refused	17	4.0
+9) Don't Know	5	1.2
+Missing	7546
+
+
+37) FEELINPG
+EG-13 How happy to be preg - scale (0-10)
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	1577	10.138	14.005
+98) Refused	22	1.4
+99) Don't know	15	1.0
+Missing	6396
+
+
+38) HPWNOLD
+EG-16 Right bef preg, did the father want R to have baby at any time in future?
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	7476	3.343	10.946
+1) Yes	5365	71.8
+5) No	1823	24.4
+6) Not sure, Don't know	193	2.6
+98) Refused	50	0.7
+99) Don't know	45	0.6
+Missing	497
+
+
+39) TIMOKHP
+EG-17 R became preg sooner, right time, or later than partner wanted
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	5365	1.995	0.746
+1) Sooner	865	16.1
+2) Right time	3880	72.3
+3) Later	549	10.2
+4) Didn't care	41	0.8
+8) Refused	5	0.1
+9) Don't know	25	0.5
+Missing	2608
+
+
+40) COHPBEG
+EG-18a Was R married to or living w/father of preg at beginning of preg
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4708	2.354	0.989
+1) Married to him	763	16.2
+2) Living with him, but not married	1836	39.0
+3) Neither	2047	43.5
+8) Refused	50	1.1
+9) Don't Know	12	0.3
+Missing	3265
+
+
+41) COHPEND
+EG-18b Was R married to or living w/father of preg when preg ended/baby was born
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	4499	2.339	0.982
+1) Married to him	771	17.1
+2) Living with him, but not married	1723	38.3
+3) Neither	1949	43.3
+8) Refused	47	1.0
+9) Don't Know	9	0.2
+Missing	3474
+
+
+42) TELLFATH
+EG-19 Did R tell father of preg that she was pregnant
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	750	1.805	1.618
+1) Yes	600	80.0
+5) No	149	19.9
+9) Don't know	1	0.1
+Missing	7223
+
+
+43) WHENTELL
+EG-20 When did R tell father of preg about pregnancy: during or after?
+RANGE: 1 to 8
+	N	Mean	Std. Deviation
+Total	600	1.092	0.392
+1) During the pregnancy	551	91.8
+2) After the pregnancy ended/After the baby was born	48	8.0
+8) Refused	1	0.2
+Missing	7373
+
+
+44) TRYSCALE
+EG-21 How hard trying to get/avoid pregnancy (0-10 scale - 0: trying hard not to get preg, 10: trying hard to get preg)
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	1577	9.594	17.092
+98) Refused	35	2.2
+99) Don't know	19	1.2
+Missing	6396
+
+
+45) WANTSCAL
+EG-22 How much wanted to get/avoid pregnancy (0-10 scale - 0: wanted to avoid a preg, 10: wanted to get preg)
+RANGE: 0 to 99
+	N	Mean	Std. Deviation
+Total	1577	9.646	16.63
+98) Refused	35	2.2
+99) Don't know	16	1.0
+Missing	6396
+
+
+46) WHYPRG1
+EG-23 (unintended preg): method fail or R wasnt using properly-1st mention
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	201	1.97	1.1
+1) Your birth control method failed	61	30.3
+2) You did not use your birth control method properly	103	51.2
+3) Wasn't using a method	34	16.9
+9) Don't Know	3	1.5
+Missing	7772
+
+
+47) WHYPRG2
+EG-23 (unintended preg): method fail or R wasnt using properly-2nd mention
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	9	1.444	0.527
+1) Your birth control method failed	5	55.6
+2) You did not use your birth control method properly	4	44.4
+Missing	7964
+
+
+48) WHYNOUSE1
+EG-24 (unintended preg) Reason didn't use contraception - 1st mention
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	293	9.218	20.955
+1) I did not expect to have sex	34	11.6
+2) I did not think I could get pregnant	63	21.5
+3) I didn't really mind if I got pregnant	43	14.7
+4) I was worried about the side effects of birth control	46	15.7
+5) My male partner did not want me to use a birth control method	4	1.4
+6) My male partner himself did not want to use a birth control method	9	3.1
+7) Respondent was using a method	14	4.8
+8) I could not get a method	6	2.0
+9) I was not taking, or using, my method consistently	59	20.1
+98) Refused	8	2.7
+99) Don't Know	7	2.4
+Missing	7680
+
+
+49) WHYNOUSE2
+EG-24 (unintended preg) Reason didn't use contraception - 2nd mention
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	45	4.489	2.573
+1) I did not expect to have sex	2	4.4
+2) I did not think I could get pregnant	10	22.2
+3) I didn't really mind if I got pregnant	7	15.6
+4) I was worried about the side effects of birth control	11	24.4
+5) My male partner did not want me to use a birth control method	2	4.4
+6) My male partner himself did not want to use a birth control method	3	6.7
+8) I could not get a method	3	6.7
+9) I was not taking, or using, my method consistently	7	15.6
+Missing	7928
+
+
+50) WHYNOUSE3
+EG-24 (unintended preg) Reason didn't use contraception - 3rd mention
+RANGE: 3 to 9
+	N	Mean	Std. Deviation
+Total	9	5.444	2.186
+3) I didn't really mind if I got pregnant	1	11.1
+4) I was worried about the side effects of birth control	3	33.3
+5) My male partner did not want me to use a birth control method	2	22.2
+6) My male partner himself did not want to use a birth control method	1	11.1
+9) I was not taking, or using, my method consistently	2	22.2
+Missing	7964
+
+
+51) WHYNOUSE4
+EG-24 (unintended preg) Reason didn't use contraception - 4th mention
+RANGE: 3 to 8
+	N	Mean	Std. Deviation
+Total	3	5	2.646
+3) I didn't really mind if I got pregnant	1	33.3
+4) I was worried about the side effects of birth control	1	33.3
+8) I could not get a method	1	33.3
+Missing	7970
+
+
+52) WHYNOUSE5
+EG-24 (unintended preg) Reason didn't use contraception - 5th mention
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	2	3.5	2.121
+2) I did not think I could get pregnant	1	50.0
+5) My male partner did not want me to use a birth control method	1	50.0
+Missing	7971
+
+
+53) WHYNOUSE6
+EG-24 (unintended preg) Reason didn't use contraception - 6th mention
+RANGE: 6 to 6
+	N	Mean	Std. Deviation
+Total	1	6	
+6) My male partner himself did not want to use a birth control method	1	100.0
+Missing	7972
+
+
+54) MAINOUSE
+EG-24a (unintended preg) Main reason didn't use contraception
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	45	3.933	2.3
+1) I did not expect to have sex	4	8.9
+2) I did not think I could get pregnant	9	20.0
+3) I didn't really mind if I got pregnant	9	20.0
+4) I was worried about the side effects of birth control	12	26.7
+5) My male partner did not want me to use a birth control method	4	8.9
+8) I could not get a method	3	6.7
+9) I was not taking, or using, my method consistently	4	8.9
+Missing	7928
+
+
+55) OUTCOME
+Pregnancy outcome
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	7973	1.764	1.336
+1) Live birth	5625	70.6
+2) Abortion	667	8.4
+3) Stillbirth	56	0.7
+4) Miscarriage	1355	17.0
+5) Ectopic pregnancy	106	1.3
+6) Current pregnancy	164	2.1
+
+
+56) BIRTHORD
+Birth order
+RANGE: 1 to 11
+	N	Mean	Std. Deviation
+Total	5625	1.815	1.051
+Missing	2348
+
+
+57) DATEND
+Year when pregnancy ended
+RANGE: 1988 to 9997
+	N	Mean	Std. Deviation
+Total	7809	2014.432	90.67
+9997) Not ascertained	1	0.0
+Missing	164
+
+
+58) AGEPREG
+R's age in years when pregnancy ended
+RANGE: 10 to 97
+	N	Mean	Std. Deviation
+Total	7809	26.712	6.309
+97) Not ascertained	1	0.0
+Missing	164
+
+
+59) GEST_LB
+Gestational length, categorical (if live birth)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	5625	2.958	0.603
+1) Early preterm (<34 weeks)	239	4.2
+2) Preterm (34-36 weeks)	429	7.6
+3) Term (37-40 weeks)	4289	76.2
+4) Post-term (>40 weeks)	668	11.9
+Missing	2348
+
+
+60) GEST_OTHR
+Gestational length, categorical (if not live birth or if a current pregnancy)
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1851	1.223	0.514
+1) 1st trimester (0-13 weeks)	1523	82.3
+2) 2nd trimester (14-26 weeks)	244	13.2
+3) 3rd trimester (27+ weeks)	84	4.5
+Missing	6122
+
+
+61) GESTIMP
+GEST_LB or GEST_OTHR variable based on imputed gestational length
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7973	1.992	0.089
+1) Yes	63	0.8
+2) No	7910	99.2
+
+
+62) DATECON
+Year when pregnancy began
+RANGE: 1987 to 9997
+	N	Mean	Std. Deviation
+Total	7476	2014.259	92.671
+9997) Not ascertained	1	0.0
+Missing	497
+
+
+63) AGECON
+R's age in years when pregnancy began
+RANGE: 10 to 97
+	N	Mean	Std. Deviation
+Total	7476	26.113	6.333
+97) Not ascertained	1	0.0
+Missing	497
+
+
+64) PMARPREG
+Whether pregnancy ended before R's first marriage (premarital)
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7809	1.529	0.499
+1) Yes	3675	47.1
+2) No	4134	52.9
+Missing	164
+
+
+65) BFEEDWKS
+Duration of breastfeeding in weeks (categorical)
+RANGE: 0 to 7
+	N	Mean	Std. Deviation
+Total	1560	3.38	2.299
+0) Never breastfed this child	303	19.4
+1) Breastfed less than 1 week	40	2.6
+2) Breastfed 1-13 weeks (LE 3 mos)	230	14.7
+3) Breastfed 14-26 weeks (>3/LE 6 mos)	195	12.5
+4) Breastfed 27-52 weeks (>6/LE 12 mos)	285	18.3
+5) Breastfed 53-104 weeks (>1/LE 2 yrs)	230	14.7
+6) Breastfed 105+ weeks (>2 yrs)	41	2.6
+7) Still breastfeeding this child	236	15.1
+Missing	6413
+
+
+66) RMAROUT3
+Informal marital status when pregnancy ended - 3 categories
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	7312	1.776	0.844
+1) Married to father of pregnancy	3607	49.3
+2) Living with father of pregnancy, but not married	1735	23.7
+3) Neither married nor cohabiting with father of pregnancy	1970	26.9
+Missing	661
+
+
+67) RMARCON3
+Informal marital status at pregnancy conception - 3 categories
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	7476	1.802	0.844
+1) Married to father of pregnancy	3554	47.5
+2) Living with father of pregnancy, but not married	1851	24.8
+3) Neither married nor cohabiting with father of pregnancy	2071	27.7
+Missing	497
+
+
+68) NEWWANTR
+Detailed Wantedness of Pregnancy - Respondent
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	7476	3.053	1.696
+1) Later, overdue	662	8.9
+2) Right time	3908	52.3
+3) Too soon: by less than 2 years	403	5.4
+4) Too soon: by 2 years or more	914	12.2
+5) Didn't care, indifferent	61	0.8
+6) Unwanted	1519	20.3
+7) Don't know, not sure	9	0.1
+Missing	497
+
+
+69) WANTRESP
+Wantedness of pregnancy - Respondent (based on NEWWANTR)
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	7476	2.718	1.277
+1) Later, overdue	662	8.9
+2) Right time	3908	52.3
+3) Too soon, mistimed	1317	17.6
+4) Didn't care, indifferent	61	0.8
+5) Unwanted	1519	20.3
+6) Don't know, not sure	9	0.1
+Missing	497
+
+
+70) WANTPART
+Wantedness of pregnancy -- Respondent's Partner (father of pregnancy)
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	7476	2.928	1.442
+1) Later, overdue	552	7.4
+2) Right time	3899	52.2
+3) Too soon, mistimed	872	11.7
+4) Didn't care, indifferent	41	0.5
+5) Unwanted	1913	25.6
+6) Don't know, not sure	199	2.7
+Missing	497
+
+
+71) AGER
+Age at interview or survey
+RANGE: 15 to 50
+	N	Mean	Std. Deviation
+Total	7973	37.448	7.042
+
+
+72) AGESCRN
+R's age at screener
+RANGE: 15 to 49
+	N	Mean	Std. Deviation
+Total	7973	37.427	7.048
+
+
+73) FMARITAL
+Formal (legal) marital status relative to opposite-sex spouses
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	7973	2.634	1.808
+1) Married to a person of the opposite sex	4109	51.5
+2) Widowed	114	1.4
+3) Divorced or annulled	917	11.5
+4) Separated	255	3.2
+5) Never married	2578	32.3
+
+
+74) RMARITAL
+Informal marital status relative to opposite-sex spouses
+RANGE: 1 to 6
+	N	Mean	Std. Deviation
+Total	7973	2.702	2.102
+1) Currently married to a person of the opposite sex	4109	51.5
+2) Not married but living with a partner of the opposite sex	957	12.0
+3) Widowed	92	1.2
+4) Divorced or annulled	720	9.0
+5) Separated (for reasons of marital discord)	208	2.6
+6) Never been married to, nor currently cohabiting with a person of the opposite sex	1887	23.7
+
+
+75) HIEDUC
+Highest completed year of school or highest degree received
+RANGE: 1 to 11
+	N	Mean	Std. Deviation
+Total	7973	5.845	2.552
+1) Less than high school completion	630	7.9
+2) 12th grade, no diploma	242	3.0
+3) GED or equivalent	502	6.3
+4) High school graduate	1195	15.0
+5) Some college, no degree	1310	16.4
+6) Associate degree: occup, tech, or voc	668	8.4
+7) Associate degree: academic	452	5.7
+8) Bachelor's degree	1712	21.5
+9) Master's degree	969	12.2
+10) Professional degree	161	2.0
+11) Doctoral degree	132	1.7
+
+
+76) HISPANIC
+Hispanic origin of respondent
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	7973	1.778	0.416
+1) Hispanic	1771	22.2
+2) Non-Hispanic	6202	77.8
+
+
+77) HISPRACE2
+Race and Hispanic origin - based on 1997 OMB guidelines
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	7973	2.139	0.858
+1) Hispanic (regardless of race reporting)	1771	22.2
+2) Non-Hispanic White, Single Race	4007	50.3
+3) Non-Hispanic Black, Single Race	1507	18.9
+4) Non-Hispanic Other or Multiple Race	688	8.6
+
+
+78) BRNOUT
+IB-4 R was born outside of US
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7973	4.345	1.522
+1) Yes	1341	16.8
+5) No	6586	82.6
+8) Refused	44	0.6
+9) Don't know	2	0.0
+
+
+79) PREGNUM
+Total number of pregnancies (including current)
+RANGE: 1 to 14
+	N	Mean	Std. Deviation
+Total	7973	3.59	2.011
+
+
+80) PARITY
+Number of live births
+RANGE: 0 to 11
+	N	Mean	Std. Deviation
+Total	7973	2.418	1.463
+
+
+81) CURR_INS
+Current health insurance coverage status
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	7973	1.775	1.028
+1) Currently covered by private health insurance or Medi-Gap	4307	54.0
+2) Currently covered by Medicaid, CHIP, or a state-sponsored health plan	2152	27.0
+3) Currently covered by Medicare, Military health care, or other government health care	511	6.4
+4) Currently covered only by a single-service plan, only by the Indian Health Service, or currently not covered by health insurance	1003	12.6
+
+
+82) POVERTY
+Family income as percentage of federal poverty threshold (top- and bottom-coded)
+RANGE: 50 to 700
+	N	Mean	Std. Deviation
+Total	7973	258.276	178.211
+50) 50% or less	1114	14.0
+700) 700% or more	175	2.2
+
+
+83) LABORFOR
+Labor force status
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	7973	3	2.222
+1) Working full-time	3424	42.9
+2) Working part-time	1262	15.8
+3) Temporarily not at work but still employed	306	3.8
+4) Not working but looking for work	510	6.4
+5) Going to school, taking classes, or on school vacation	175	2.2
+6) Taking care of house or family	1936	24.3
+7) Other	360	4.5
+
+
+84) RELIGION
+Current religious affiliation
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	7973	2.362	0.988
+1) No religion	2238	28.1
+2) Catholic	1347	16.9
+3) Protestant	3652	45.8
+4) Other religion	736	9.2
+
+
+85) METRO
+Place of residence (metropolitan-nonmetropolitan)
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	7973	1.656	0.6
+1) Principal City of MSA	3276	41.1
+2) Other MSA	4160	52.2
+3) Not MSA	537	6.7
+
+
+86) OUTCOME_I
+OUTCOME imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.004	0.084
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7959	99.8
+2) LOGICAL IMPUTATION	14	0.2
+
+
+87) DATEND_I
+DATEND imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.005	0.072
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7934	99.5
+1) MODEL-BASED IMPUTATION	38	0.5
+2) LOGICAL IMPUTATION	1	0.0
+
+
+88) PRGLNGTH_I
+PRGLNGTH imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.008	0.091
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7910	99.2
+1) MODEL-BASED IMPUTATION	62	0.8
+2) LOGICAL IMPUTATION	1	0.0
+
+
+89) DATECON_I
+DATECON imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.008	0.093
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7910	99.2
+1) MODEL-BASED IMPUTATION	61	0.8
+2) LOGICAL IMPUTATION	2	0.0
+
+
+90) BFEEDWKS_I
+BFEEDWKS imputation flag
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	7973	0.004	0.065
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7939	99.6
+1) MODEL-BASED IMPUTATION	34	0.4
+
+
+91) RMAROUT3_I
+RMAROUT3 imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.014	0.12
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7868	98.7
+1) MODEL-BASED IMPUTATION	101	1.3
+2) LOGICAL IMPUTATION	4	0.1
+
+
+92) RMARCON3_I
+RMARCON3 imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.014	0.123
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7865	98.6
+1) MODEL-BASED IMPUTATION	103	1.3
+2) LOGICAL IMPUTATION	5	0.1
+
+
+93) NEWWANTR_I
+NEWWANTR imputation flag
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	7973	0.029	0.169
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7738	97.1
+1) MODEL-BASED IMPUTATION	235	2.9
+
+
+94) WANTPART_I
+WANTPART imputation flag
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	7973	0.022	0.147
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7796	97.8
+1) MODEL-BASED IMPUTATION	177	2.2
+
+
+95) HIEDUC_I
+HIEDUC imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.001	0.045
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7969	99.9
+2) LOGICAL IMPUTATION	4	0.1
+
+
+96) HISPANIC_I
+HISPANIC imputation flag
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	7973	0	0
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7973	100.0
+
+
+97) HISPRACE2_I
+HISPRACE2 imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.001	0.05
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7968	99.9
+2) LOGICAL IMPUTATION	5	0.1
+
+
+98) PREGNUM_I
+PREGNUM imputation flag
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	7973	0	0
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7973	100.0
+
+
+99) CURR_INS_I
+CURR_INS imputation flag
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	7973	0.013	0.114
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7868	98.7
+1) MODEL-BASED IMPUTATION	105	1.3
+
+
+100) POVERTY_I
+POVERTY imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.105	0.32
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7166	89.9
+1) MODEL-BASED IMPUTATION	774	9.7
+2) LOGICAL IMPUTATION	33	0.4
+
+
+101) LABORFOR_I
+LABORFOR imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.015	0.144
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7876	98.8
+1) MODEL-BASED IMPUTATION	74	0.9
+2) LOGICAL IMPUTATION	23	0.3
+
+
+102) RELIGION_I
+RELIGION imputation flag
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	7973	0.033	0.206
+0) QUESTIONNAIRE DATA (NOT IMPUTED)	7746	97.2
+1) MODEL-BASED IMPUTATION	187	2.3
+2) LOGICAL IMPUTATION	40	0.5
+
+
+103) WGT2024_2025
+Final weight for the 2024-2025 NSFG
+RANGE: 1567.069 to 83802.55
+	N	Mean	Std. Deviation
+Total	7973	14379.92	12829.21
+
+
+104) VEST
+Randomized version of the Variance Estimation Stratum
+RANGE: 21 to 40
+	N	Mean	Std. Deviation
+Total	7973	30.277	5.939
+
+
+105) VECL
+Randomized version of the Variance Estimation Cluster
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	7973	2.479	1.147
+
+
+106) CMINTVW
+Century month for date of interview or time of survey (Computed in FC A-1)
+RANGE: 1489 to 1512
+	N	Mean	Std. Deviation
+Total	7973	1498.95	6.472
+
+
+107) CMLSTYR
+Century month for 1 year prior to interview or survey (Computed in FC A-1)
+RANGE: 1477 to 1500
+	N	Mean	Std. Deviation
+Total	7973	1486.95	6.472
+
+
+108) CMJAN3YR
+Century month of January of year 3 years prior to interview or survey (computed in FC A-1)
+RANGE: 1453 to 1465
+	N	Mean	Std. Deviation
+Total	7973	1457.952	5.908
+1453) January 2021	4683	58.7
+1465) January 2022	3290	41.3
+
+
+109) CMJAN4YR
+Century month of January of year 4 years prior to interview or survey (computed in FC A-1)
+RANGE: 1441 to 1453
+	N	Mean	Std. Deviation
+Total	7973	1445.952	5.908
+1441) January 2020	4683	58.7
+1453) January 2021	3290	41.3
+
+
+110) CMJAN5YR
+Century month of January of year 5 years prior to interview or survey (computed in FC A-1)
+RANGE: 1429 to 1441
+	N	Mean	Std. Deviation
+Total	7973	1433.952	5.908
+1429) January 2019	4683	58.7
+1441) January 2020	3290	41.3
+
+
+111) YEAR
+Year when interview or survey occurred
+RANGE: 3 to 4
+	N	Mean	Std. Deviation
+Total	7973	3.413	0.492
+3) Year 3 (2024)	4683	58.7
+4) Year 4 (2025)	3290	41.3
+
+
+112) QUARTER
+Quarter when case was sampled
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	7973	2.504	1.112
+
+
+113) PHASE1
+Whether case was selected for Phase 1 sample
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	7973	1	0
+1) Case was selected	7973	100.0
+
+
+114) PHASE2
+Whether case was selected for Phase 2 sample
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	7973	0.509	0.5
+0) Case was not selected	3914	49.1
+1) Case was selected	4059	50.9
+
+
+115) PHASE3
+Whether case was selected for Phase 3 sample
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	7973	0.162	0.369
+0) Case was not selected	6679	83.8
+1) Case was selected	1294	16.2
+
+

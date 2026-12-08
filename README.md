@@ -9,13 +9,13 @@ Raw-URL reads only work for files under 100 MB.
 | folder | what | coverage |
 |---|---|---|
 | `anes` | ANES cumulative file, 2024 time series, 2016-2020-2024 panel merged file (May 2026 release, .sav and .rds), 2018 pilot, 2012 turnout extract; 2008-2009 panel and 2020 Social Media Study from the ARDA (`anes/arda_manifest.tsv`) | 1948-2024 |
-| `cces` | CES common content 2018, 2020, 2022, 2024 (validated vote), older cumulative files, and the CES cumulative file 2006-2025 (`ces_cumulative_2006_2025.rds`) with guides | 2006-2025 |
+| `cces` | CES common content 2018, 2020, 2022, 2024 (validated vote), 2023 and 2025 (labelled, with questionnaires), older cumulative files, and the CES cumulative file 2006-2025 (`ces_cumulative_2006_2025.rds`) with guides | 2006-2025 |
 | `cmps` | Collaborative Multiracial Post-election Survey | 2008-2020 |
 | `vsg` | Democracy Fund VOTER Survey panel | 2011-2020 |
 | `ns_19_21` | Nationscape weekly files | Jul 2019-Jan 2021 |
 | `uas2020` | Understanding America Study 2020 election waves (Stata) | 2020 |
 | `spae` | Survey of the Performance of American Elections; `spae_stacked.rds` (+ `spae_stacked_vars.rds` column map) | 2007-2024 |
-| `cses` | Comparative Study of Electoral Systems modules 5-6 and IMD | 1996-2021 |
+| `cses` | Comparative Study of Electoral Systems modules 1-6 and IMD; module 6 is the third advance release (Nov 2026, 29 studies, elections 2022-2026) | 1996-2026 |
 | `wev` | West European Voter file | 1961-2020 |
 | `exit_polls` | Election-day polls: CBS/NYT, ABC, NBC, LAT, VNS, NEP, Edison 2020/2022 (national + states), AP VoteCast 2018-2024, harmonized midterm file, NORC Civic Health 2026 | 1972-2026 |
 | `cast_vote_records` | County cast-vote-record files | 2020 |
@@ -41,8 +41,8 @@ Raw-URL reads only work for files under 100 MB.
 | `polling_error` | poll-level accuracy data on 538's method | 1998-2026 |
 | `nyt_siena` | NYT Upshot/Siena College microdata from Roper: 94 House-district polls (Oct-Nov 2018) and 25 state and national polls (Sep-Oct 2020), plus the 2019 Commonwealth Fund/NYT/Harvard health survey. One labelled rds per Roper ID, the original .por, the Roper codebook PDF, and `catalog.csv` (ID, field dates, title) | 2018-2020 |
 | `nyt_sienna_xtab_2024` | NYT/Siena crosstabs | 2023-2024 |
-| `monmouth` | Monmouth University polls (Roper) | |
-| `yg_tracker` | YouGov tracker | Jan 2009-Jun 2023 |
+| `monmouth` | Monmouth University polls (Roper) | to Oct 2020 |
+| `yg_tracker` | YouGov public trackers, 250 items stacked long (`clean_yg_track_jan_09_to_dec_26.rds`; the Jun 2023 cut is kept) | Jan 2009-Dec 2026 |
 
 ## Media and university polls (microdata)
 
@@ -50,9 +50,9 @@ Raw-URL reads only work for files under 100 MB.
 |---|---|---|
 | `abc_wapo` | ABC News / Washington Post | 1996-2016 |
 | `cbs` | CBS News / NYT | 2014-2016 |
-| `fnc` | Fox News | 2011-2012 |
-| `ap_norc`, `apnorc_long` | AP-NORC polls and VoteCast; stacked 2014-2025 file | 2011-2026 |
-| `reuters_dnr` | Reuters/Ipsos daily files | 2020-2026 |
+| `fnc` | Fox News | 2011-2021 |
+| `ap_norc`, `apnorc_long` | AP-NORC polls and VoteCast; stacked file `apnorc_long/apnorc_microdata_2014_2026.rds` (one row per respondent x report page, 181 harmonized columns; append script in the folder) | 2011-2026 |
+| `reuters_dnr` | Reuters Institute Digital News Report | 2020-2026 |
 | `ampol_pulse` | American Political Pulse (Bright Line Watch / Polarization Research Lab) | Sep 2022-Sep 2026 |
 | `blw` | Bright Line Watch public and expert waves | 2017- |
 | `calpoll_igs` | Berkeley IGS California poll | 2012-2024 |
@@ -70,7 +70,7 @@ Raw-URL reads only work for files under 100 MB.
 |---|---|---|
 | `pew` | 232 phone-era studies by unit and year; `pew/catalog.csv` | 1999-2013 |
 | `atp` | American Trends Panel waves (SPSS, toplines) | W1-W169 |
-| `atp_long` | stacked ATP file in three parts plus metadata | W1-W155 |
+| `atp_long` | stacked ATP file in four parts plus metadata (W156-W169 part and append script added Dec 2026; W60 and the half-waves are not stacked) | W1-W169 |
 | `atp_theme` | national-problems items stacked | |
 | `gpss` | Gallup Poll Social Series files | 1973-2026 |
 
@@ -106,17 +106,18 @@ Raw-URL reads only work for files under 100 MB.
 | `atus` | American Time Use Survey multi-year respondent, activity summary, roster and activity (episode-level, `atusact_0325.rds`) files (2003-2024 and 2003-2025 releases) | 2003-2025 |
 | `oecd_trust` | OECD Trust Survey | 2021-2025 |
 | `wvs` | World Values Survey wave 7 and time series | 1981-2022 |
+| `lapop` | LAPOP AmericasBarometer: 2004-2026 stack (`ab_2004_2026.rds`, built by `build_lapop_stack.R`), 2026 regional merged file and single-country files | 2004-2026 |
 | `ispp` | ISSP module ZA4747 | |
 | `nsyr` | National Study of Youth and Religion, waves 1-4 (ARDA) | 2003-2013 |
 | `pals` | Portraits of American Life Study, waves 1-2 and merged (ARDA) | 2006-2012 |
-| `nsfg` | National Survey of Family Growth respondent and pregnancy files (ARDA) | 1995-2017 |
-| `nhanes` | NHANES demographic, exam, lab and questionnaire files (ARDA) | 1999-2008 |
+| `nsfg` | National Survey of Family Growth female, male and pregnancy files: 1995-2017 from the ARDA, 2017-2019, 2022-2023 and 2024-2025 built from CDC public-use files in the same form | 1995-2025 |
+| `nhanes` | NHANES demographic + exam, lab and questionnaire files: 1999-2008 from the ARDA, 2009-2010 to Aug 2021-Aug 2023 built from CDC files with the ARDA's component selection | 1999-2023 |
 | `first_amendment` | State of the First Amendment surveys (ARDA) | 1997-2006 |
 | `arda_news_polls` | ABC/ABC-WaPo religion polls, American Catholic Laity polls, Harris and Gallup Catholic polls (ARDA) | 1979-2005 |
-| `pew_religion_arda` | Pew religion studies not in `pew`/`atp`: Religion and Public Life 2001-2012, U.S. Jews 2013/2020, Muslim Americans 2007/2017, Latinos 2012-2018, Values combined 1987-2012, teens 2019 and more (ARDA) | 1987-2020 |
+| `pew_religion_arda` | Pew religion studies not in `pew`/`atp`: Religious Landscape Study 2007, 2014 and 2023-24, Religion and Public Life 2001-2012, U.S. Jews 2013/2020 (incl. 2020 household file), Muslim Americans 2007/2017, Latinos 2012-2018, Values combined 1987-2012, teens 2019 and more (ARDA) | 1987-2024 |
 | `pew_spirit_power` | Pew Spirit and Power: 10-country Pentecostal survey and country files (ARDA) | 2006 |
-| `arda_other_national` | other U.S. national religion surveys: ARIS, Faith Matters, ISPU American Muslim Poll, Study of Spirituality, American Mosaic, Social Capital Benchmark, NHIS 2002 and more (ARDA) | 1967-2025 |
-| `arda_cross_national` | multi-country religion surveys: ISSP Religion II-III, Arab and Caucasus Barometers, Muslim Attitudes, World's Muslims 2012, Religion in Latin America 2014, Pew science 2019, Pew Central/Eastern Europe 2017 and South/Southeast Asia 2022, East Asian religion and spirituality, Many-Analysts Religion Project, Attitudes and Behaviors of Youth and more (ARDA) | 1979-2022 |
+| `arda_other_national` | other U.S. national religion surveys: Pew NPORS 2020-2025, U.S. Mosque Study 2000/2011/2020, ARIS, Faith Matters, ISPU American Muslim Poll, Study of Spirituality, American Mosaic, Social Capital Benchmark, NHIS 2002 and more (ARDA) | 1967-2025 |
+| `arda_cross_national` | multi-country religion surveys: Pew Global Attitudes spring surveys 2014-2025 (no 2020), ISSP Religion II-III, Arab and Caucasus Barometers, Muslim Attitudes, World's Muslims 2012, Religion in Latin America 2014, Pew science 2019, Pew Central/Eastern Europe 2017 and South/Southeast Asia 2022, East Asian religion and spirituality, Many-Analysts Religion Project, Attitudes and Behaviors of Youth and more (ARDA) | 1979-2025 |
 | `project_canada` | Project Canada and Project Teen Canada, cross-sections and panels (ARDA) | 1975-2008 |
 | `taiwan_scs` | Taiwan Social Change Survey religion modules (ARDA) | 1985-2018 |
 | `arda_single_nation` | single-country religion surveys: Religion in Dutch Society, Korean GSS, Northern Ireland Life and Times, Survey of the Afghan People, Pew India/Israel and more (ARDA) | 1977-2023 |

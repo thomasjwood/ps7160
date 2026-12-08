@@ -1,0 +1,549 @@
+Data File: NHANES August 2021-August 2023 Demographic and Examination Data (CDC components: DEMO_L, BPXO_L, BMX_L) (Full Data Codebook)
+
+1) SEQN
+[Demographics: Demographic Variables and Sample Weights (DEMO_L)] Respondent sequence number
+RANGE: 130378 to 142310
+	N	Mean	Std. Deviation
+Total	11933	136344	3444.905
+
+
+2) SDDSRVYR
+Data release cycle
+RANGE: 12 to 12
+	N	Mean	Std. Deviation
+Total	11933	12	0
+12) NHANES August 2021-August 2023 public release	11933	100.0
+
+
+3) RIDSTATR
+Interview/Examination status
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11933	1.742	0.437
+1) Interviewed only	3073	25.8
+2) Both interviewed and MEC examined	8860	74.2
+
+
+4) RIAGENDR
+Gender
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11933	1.533	0.499
+1) Male	5575	46.7
+2) Female	6358	53.3
+
+
+5) RIDAGEYR
+Age in years at screening
+RANGE: 0 to 80
+	N	Mean	Std. Deviation
+Total	11933	38.318	25.602
+80) 80 years of age and over	525	4.4
+
+
+6) RIDAGEMN
+Age in months at screening - 0 to 24 mos
+RANGE: 0 to 24
+	N	Mean	Std. Deviation
+Total	377	11.629	6.805
+Missing	11556
+
+
+7) RIDRETH1
+Race/Hispanic origin
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	11933	3.105	1.076
+1) Mexican American	1117	9.4
+2) Other Hispanic	1373	11.5
+3) Non-Hispanic White	6217	52.1
+4) Non-Hispanic Black	1597	13.4
+5) Other Race - Including Multi-Racial	1629	13.7
+
+
+8) RIDRETH3
+Race/Hispanic origin w/ NH Asian
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	11933	3.321	1.518
+1) Mexican American	1117	9.4
+2) Other Hispanic	1373	11.5
+3) Non-Hispanic White	6217	52.1
+4) Non-Hispanic Black	1597	13.4
+6) Non-Hispanic Asian	681	5.7
+7) Other Race - Including Multi-Racial	948	7.9
+
+
+9) RIDEXMON
+Six-month time period
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	8860	1.52	0.5
+1) November 1 through April 30	4251	48.0
+2) May 1 through October 31	4609	52.0
+Missing	3073
+
+
+10) RIDEXAGM
+Age in months at exam - 0 to 19 years
+RANGE: 0 to 239
+	N	Mean	Std. Deviation
+Total	2787	121.909	67.159
+Missing	9146
+
+
+11) DMQMILIZ
+Served active duty in US Armed Forces
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	8301	1.917	0.282
+1) Yes	694	8.4
+2) No	7606	91.6
+7) Refused	1	0.0
+Missing	3632
+
+
+12) DMDBORN4
+Country of birth
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11914	1.157	0.364
+1) Born in 50 US states or Washington,	10039	84.3
+2) Others	1875	15.7
+Missing	19
+
+
+13) DMDYRUSR
+Length of time in US
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	1875	7.335	15.829
+1) Less than 1 year	101	5.4
+2) 1 to 4 years	260	13.9
+3) 5 to 9 years	225	12.0
+4) 10 to 14 years	160	8.5
+5) 15 to 19 years	158	8.4
+6) 20 years or more	912	48.6
+77) Refused	13	0.7
+99) Don't know	46	2.5
+Missing	10058
+
+
+14) DMDEDUC2
+Education level - Adults 20+
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	7794	3.805	1.154
+1) Less than 9th grade	373	4.8
+2) 9-11th grade (Includes 12th grade with no diploma)	666	8.5
+3) High school graduate/GED or equivalent	1749	22.4
+4) Some college or AA degree	2370	30.4
+5) College graduate or above	2625	33.7
+9) Don't know	11	0.1
+Missing	4139
+
+
+15) DMDMARTZ
+Marital status
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	7792	1.778	3.101
+1) Married/Living with partner	4136	53.1
+2) Widowed/Divorced/Separated	2022	25.9
+3) Never married	1625	20.9
+77) Refused	4	0.1
+99) Don't know	5	0.1
+Missing	4141
+
+
+16) RIDEXPRG
+Pregnancy status at exam
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1503	2.237	0.485
+1) Yes, positive lab pregnancy test or self-reported pregnant at exam	41	2.7
+2) The participant was not pregnant at exam	1065	70.9
+3) Cannot ascertain if the participant is pregnant at exam	397	26.4
+Missing	10430
+
+
+17) DMDHHSIZ
+Total number of people in the Household
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	11933	3.243	1.7
+7) 7 or more people in the Household	624	5.2
+
+
+18) DMDHRGND
+HH ref persons gender
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	4115	1.564	0.496
+1) Male	1793	43.6
+2) Female	2322	56.4
+Missing	7818
+
+
+19) DMDHRAGZ
+HH ref persons age in years
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	4124	2.54	0.641
+1) <20 years	83	2.0
+2) 20-39 years	1985	48.1
+3) 40-59 years	1804	43.7
+4) 60+ years	252	6.1
+Missing	7809
+
+
+20) DMDHREDZ
+HH ref persons education level
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	3746	2.171	0.66
+1) Less than high school degree	550	14.7
+2) High school grad/GED or some college/AA degree	2004	53.5
+3) College graduate or above	1192	31.8
+Missing	8187
+
+
+21) DMDHRMAZ
+HH ref persons marital status
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	4020	1.381	0.681
+1) Married/Living with partner	2947	73.3
+2) Widowed/Divorced/Separated	614	15.3
+3) Never Married	459	11.4
+Missing	7913
+
+
+22) DMDHSEDZ
+HH ref persons spouses education level
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	2127	2.275	0.694
+1) Less than high school degree	300	14.1
+2) High school grad/GED or some college/AA degree	942	44.3
+3) College graduate or above	885	41.6
+Missing	9806
+
+
+23) WTINT2YR
+Full sample 2-year interview weight
+RANGE: 4584.463 to 170968.3
+	N	Mean	Std. Deviation
+Total	11933	27404.14	19449.16
+
+
+24) WTMEC2YR
+Full sample 2-year MEC exam weight
+RANGE: 0 to 227108.3
+	N	Mean	Std. Deviation
+Total	11933	27404.14	27962.96
+0) Not MEC Examined	3073	25.8
+
+
+25) SDMVSTRA
+Masked variance pseudo-stratum
+RANGE: 173 to 187
+	N	Mean	Std. Deviation
+Total	11933	179.918	4.31
+
+
+26) SDMVPSU
+Masked variance pseudo-PSU
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11933	1.492	0.5
+
+
+27) INDFMPIR
+Ratio of family income to poverty
+RANGE: 0 to 5
+	N	Mean	Std. Deviation
+Total	9892	2.708	1.67
+5) Value greater than or equal to 5.00	2149	21.7
+Missing	2041
+
+
+28) BPAOARM
+[Examination: Blood Pressure - Oscillometric Measurements (BPXO_L)] Arm selected - oscillometric
+RANGE: (text)
+	N
+Total	7654
+Missing	4279
+
+
+29) BPAOCSZ
+Coded cuff size - oscillometric
+RANGE: 2 to 5
+	N	Mean	Std. Deviation
+Total	7611	3.523	0.671
+2) 17-21.9 (bladder size = 9.20 x 16.68 cm)	330	4.3
+3) 22-31.9 (bladder size = 12.49 x 23.52 cm)	3404	44.7
+4) 32-41.9 (bladder size = 14.98 x 31.19 cm)	3442	45.2
+5) 42-50 (bladder size = 17.98 x 37.89 cm)	435	5.7
+Missing	4322
+
+
+30) BPXOSY1
+Systolic - 1st oscillometric reading
+RANGE: 61 to 232
+	N	Mean	Std. Deviation
+Total	7517	119.289	18.561
+Missing	4416
+
+
+31) BPXODI1
+Diastolic - 1st oscillometric reading
+RANGE: 33 to 142
+	N	Mean	Std. Deviation
+Total	7517	72.748	11.896
+Missing	4416
+
+
+32) BPXOSY2
+Systolic - 2nd oscillometric reading
+RANGE: 59 to 233
+	N	Mean	Std. Deviation
+Total	7505	119.08	18.571
+Missing	4428
+
+
+33) BPXODI2
+Diastolic - 2nd oscillometric reading
+RANGE: 32 to 139
+	N	Mean	Std. Deviation
+Total	7505	72.09	11.848
+Missing	4428
+
+
+34) BPXOSY3
+Systolic - 3rd oscillometric reading
+RANGE: 50 to 232
+	N	Mean	Std. Deviation
+Total	7480	118.918	18.495
+Missing	4453
+
+
+35) BPXODI3
+Diastolic - 3rd oscillometric reading
+RANGE: 24 to 136
+	N	Mean	Std. Deviation
+Total	7480	71.806	11.767
+Missing	4453
+
+
+36) BPXOPLS1
+Pulse - 1st oscillometric reading
+RANGE: 35 to 158
+	N	Mean	Std. Deviation
+Total	7517	72.338	12.715
+Missing	4416
+
+
+37) BPXOPLS2
+Pulse - 2nd oscillometric reading
+RANGE: 32 to 141
+	N	Mean	Std. Deviation
+Total	7505	73.087	12.776
+Missing	4428
+
+
+38) BPXOPLS3
+Pulse - 3rd oscillometric reading
+RANGE: 31 to 154
+	N	Mean	Std. Deviation
+Total	7480	73.685	12.894
+Missing	4453
+
+
+39) BMDSTATS
+[Examination: Body Measures (BMX_L)] Body Measures Component Status Code
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	8860	1.132	0.504
+1) Complete data for age group	8235	92.9
+2) Partial: Only height and weight obtained	147	1.7
+3) Other partial exam	409	4.6
+4) No body measures exam data	69	0.8
+Missing	3073
+
+
+40) BMXWT
+Weight (kg)
+RANGE: 2.7 to 248.2
+	N	Mean	Std. Deviation
+Total	8754	70.549	30.389
+Missing	3179
+
+
+41) BMIWT
+Weight Comment
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	345	2.881	0.624
+1) Could not obtain	30	8.7
+3) Clothing	296	85.8
+4) Medical appliance	19	5.5
+Missing	11588
+
+
+42) BMXRECUM
+Recumbent Length (cm)
+RANGE: 48.5 to 118.8
+	N	Mean	Std. Deviation
+Total	454	84.33	14.058
+Missing	11479
+
+
+43) BMIRECUM
+Recumbent Length Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	18	1	0
+1) Could not obtain	18	100.0
+Missing	11915
+
+
+44) BMXHEAD
+Head Circumference (cm)
+RANGE: 34.4 to 46.5
+	N	Mean	Std. Deviation
+Total	70	41.933	2.798
+Missing	11863
+
+
+45) BMIHEAD
+Head Circumference Comment
+RANGE: (no data)
+	N	Mean	Std. Deviation
+Total	0		
+Missing	11933
+
+
+46) BMXHT
+Standing Height (cm)
+RANGE: 79.1 to 200.7
+	N	Mean	Std. Deviation
+Total	8499	159.665	19.865
+Missing	3434
+
+
+47) BMIHT
+Standing Height Comment
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	134	2.313	0.953
+1) Could not obtain	46	34.3
+3) Not straight	88	65.7
+Missing	11799
+
+
+48) BMXBMI
+Body Mass Index (kg/m**2)
+RANGE: 11.1 to 74.8
+	N	Mean	Std. Deviation
+Total	8471	27.247	8.138
+Missing	3462
+
+
+49) BMDBMIC
+BMI Category - Children/Youth
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	2492	2.561	0.877
+1) Underweight	92	3.7
+2) Normal weight	1469	58.9
+3) Overweight	372	14.9
+4) Obese	559	22.4
+Missing	9441
+
+
+50) BMXLEG
+Upper Leg Length (cm)
+RANGE: 24.9 to 51.6
+	N	Mean	Std. Deviation
+Total	7335	38.13	3.858
+Missing	4598
+
+
+51) BMILEG
+Upper Leg Length Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	396	1	0
+1) Could not obtain	396	100.0
+Missing	11537
+
+
+52) BMXARML
+Upper Arm Length (cm)
+RANGE: 10 to 49.2
+	N	Mean	Std. Deviation
+Total	8568	35.112	6.185
+Missing	3365
+
+
+53) BMIARML
+Upper Arm Length Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	200	1	0
+1) Could not obtain	200	100.0
+Missing	11733
+
+
+54) BMXARMC
+Arm Circumference (cm)
+RANGE: 12 to 63.3
+	N	Mean	Std. Deviation
+Total	8562	30.56	7.37
+Missing	3371
+
+
+55) BMIARMC
+Arm Circumference Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	205	1	0
+1) Could not obtain	205	100.0
+Missing	11728
+
+
+56) BMXWAIST
+Waist Circumference (cm)
+RANGE: 39.8 to 187
+	N	Mean	Std. Deviation
+Total	8190	92.121	22.05
+Missing	3743
+
+
+57) BMIWAIST
+Waist Circumference Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	347	1	0
+1) Could not obtain	347	100.0
+Missing	11586
+
+
+58) BMXHIP
+Hip Circumference (cm)
+RANGE: 69.9 to 187.1
+	N	Mean	Std. Deviation
+Total	6776	106.259	14.66
+Missing	5157
+
+
+59) BMIHIP
+Hip Circumference Comment
+RANGE: 1 to 1
+	N	Mean	Std. Deviation
+Total	361	1	0
+1) Could not obtain	361	100.0
+Missing	11572
+
+

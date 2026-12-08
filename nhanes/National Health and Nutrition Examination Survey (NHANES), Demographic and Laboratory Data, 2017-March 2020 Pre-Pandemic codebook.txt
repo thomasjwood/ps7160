@@ -1,0 +1,1826 @@
+Data File: NHANES 2017-March 2020 Pre-Pandemic Demographic and Laboratory Data (CDC components: P_DEMO, P_PBCD, P_IHGEM, P_TCHOL, P_CBC, P_HSCRP, P_FASTQX, P_FERTIN, P_GLU, P_INS, P_GHB, P_HEPA, P_HEPB_S, P_HEPBD, P_HEPC, P_COT, P_BIOPRO, P_TFR, P_UAS, P_UIO, P_UHG, P_ALB_CR, P_UM, P_UCPREG) (Full Data Codebook)
+
+1) SEQN
+[Demographics: Demographic Variables and Sample Weights (P_DEMO)] Respondent sequence number
+RANGE: 109263 to 124822
+	N	Mean	Std. Deviation
+Total	15560	117042.5	4491.929
+
+
+2) SDDSRVYR
+Data release cycle
+RANGE: 66 to 66
+	N	Mean	Std. Deviation
+Total	15560	66	0
+66) NHANES 2017-2020 public release	15560	100.0
+
+
+3) RIDSTATR
+Interview/Examination status
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.919	0.273
+1) Interviewed only	1260	8.1
+2) Both interviewed and MEC examined	14300	91.9
+
+
+4) RIAGENDR
+Gender
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.504	0.5
+1) Male	7721	49.6
+2) Female	7839	50.4
+
+
+5) RIDAGEYR
+Age in years at screening
+RANGE: 0 to 80
+	N	Mean	Std. Deviation
+Total	15560	33.742	25.321
+80) 80 years of age and over	682	4.4
+
+
+6) RIDAGEMN
+Age in months at screening - 0 to 24 mos
+RANGE: 0 to 24
+	N	Mean	Std. Deviation
+Total	987	10.519	7.079
+Missing	14573
+
+
+7) RIDRETH1
+Race/Hispanic origin
+RANGE: 1 to 5
+	N	Mean	Std. Deviation
+Total	15560	3.25	1.223
+1) Mexican American	1990	12.8
+2) Other Hispanic	1544	9.9
+3) Non-Hispanic White	5271	33.9
+4) Non-Hispanic Black	4098	26.3
+5) Other Race - Including Multi-Racial	2657	17.1
+
+
+8) RIDRETH3
+Race/Hispanic origin w/ NH Asian
+RANGE: 1 to 7
+	N	Mean	Std. Deviation
+Total	15560	3.486	1.623
+1) Mexican American	1990	12.8
+2) Other Hispanic	1544	9.9
+3) Non-Hispanic White	5271	33.9
+4) Non-Hispanic Black	4098	26.3
+6) Non-Hispanic Asian	1638	10.5
+7) Other Race - Including Multi-Racial	1019	6.5
+
+
+9) RIDEXMON
+Six month time period
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14300	1.474	0.499
+1) November 1 through April 30	7520	52.6
+2) May 1 through October 31	6780	47.4
+Missing	1260
+
+
+10) DMDBORN4
+Country of birth
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	15560	1.23	1.728
+1) Born in 50 US states or Washington, DC	12525	80.5
+2) Others	3028	19.5
+77) Refused	6	0.0
+99) Don't Know	1	0.0
+
+
+11) DMDYRUSZ
+Length of time in US
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	3028	6.701	18.534
+1) Less than 5 years	501	16.5
+2) 5 years or more, but less than 15 years	594	19.6
+3) 15 years or more, but less than 30 years	935	30.9
+4) 30 years or more	864	28.5
+77) Refused	42	1.4
+99) Don't Know	92	3.0
+Missing	12532
+
+
+12) DMDEDUC2
+Education level - Adults 20+
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	9232	3.552	1.214
+1) Less than 9th grade	719	7.8
+2) 9-11th grade (Includes 12th grade with no diploma)	1041	11.3
+3) High school graduate/GED or equivalent	2225	24.1
+4) Some college or AA degree	2975	32.2
+5) College graduate or above	2257	24.4
+7) Refused	2	0.0
+9) Don't Know	13	0.1
+Missing	6328
+
+
+13) DMDMARTZ
+Marital status
+RANGE: 1 to 99
+	N	Mean	Std. Deviation
+Total	9232	1.709	2.756
+1) Married/Living with Partner	5279	57.2
+2) Widowed/Divorced/Separated	2148	23.3
+3) Never married	1795	19.4
+77) Refused	8	0.1
+99) Don't Know	2	0.0
+Missing	6328
+
+
+14) RIDEXPRG
+Pregnancy status at exam
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1874	2.051	0.376
+1) Yes, positive lab pregnancy test or self-reported pregnant at exam	87	4.6
+2) The participant was not pregnant at exam	1604	85.6
+3) Cannot ascertain if the participant is pregnant at exam	183	9.8
+Missing	13686
+
+
+15) SIALANG
+Language of SP Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.1	0.3
+1) English	14003	90.0
+2) Spanish	1557	10.0
+
+
+16) SIAPROXY
+Proxy used in SP Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.645	0.478
+1) Yes	5519	35.5
+2) No	10041	64.5
+
+
+17) SIAINTRP
+Interpreter used in SP Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	15560	1.974	0.158
+1) Yes	401	2.6
+2) No	15159	97.4
+
+
+18) FIALANG
+Language of Family Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14481	1.095	0.293
+1) English	13112	90.5
+2) Spanish	1369	9.5
+Missing	1079
+
+
+19) FIAPROXY
+Proxy used in Family Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14481	1.998	0.043
+1) Yes	27	0.2
+2) No	14454	99.8
+Missing	1079
+
+
+20) FIAINTRP
+Interpreter used in Family Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	14481	1.978	0.146
+1) Yes	317	2.2
+2) No	14164	97.8
+Missing	1079
+
+
+21) MIALANG
+Language of MEC Interview
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11000	1.069	0.254
+1) English	10239	93.1
+2) Spanish	761	6.9
+Missing	4560
+
+
+22) MIAPROXY
+Proxy used in MEC Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11000	1.992	0.088
+1) Yes	86	0.8
+2) No	10914	99.2
+Missing	4560
+
+
+23) MIAINTRP
+Interpreter used in MEC Interview?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11000	1.977	0.151
+1) Yes	256	2.3
+2) No	10744	97.7
+Missing	4560
+
+
+24) AIALANGA
+Language of ACASI Interview
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	8224	1.117	0.359
+1) English	7372	89.6
+2) Spanish	745	9.1
+3) Asian languages	107	1.3
+Missing	7336
+
+
+25) WTINTPRP
+Full sample interview weight
+RANGE: 1017.784 to 338363.6
+	N	Mean	Std. Deviation
+Total	15560	20714.92	25323.92
+
+
+26) WTMECPRP
+Full sample MEC exam weight
+RANGE: 0 to 367555.7
+	N	Mean	Std. Deviation
+Total	15560	20714.92	27114.91
+
+
+27) SDMVPSU
+Masked variance pseudo-PSU
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	15560	1.541	0.541
+
+
+28) SDMVSTRA
+Masked variance pseudo-stratum
+RANGE: 149 to 172
+	N	Mean	Std. Deviation
+Total	15560	160.268	6.974
+
+
+29) INDFMPIR
+Ratio of family income to poverty
+RANGE: 0 to 5
+	N	Mean	Std. Deviation
+Total	13359	2.406	1.634
+5) Value greater than or equal to 5.00	2146	16.1
+Missing	2201
+
+
+30) LBXBPB
+[Laboratory: Lead, Cadmium, Total Mercury, Selenium, & Manganese - Blood (P_PBCD)] Blood lead (ug/dL)
+RANGE: 0.049 to 42.48
+	N	Mean	Std. Deviation
+Total	11107	1.034	1.162
+Missing	4453
+
+
+31) LBDBPBSI
+Blood lead (umol/L)
+RANGE: 0.002 to 2.052
+	N	Mean	Std. Deviation
+Total	11107	0.05	0.056
+Missing	4453
+
+
+32) LBDBPBLC
+Blood lead comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	11107	0	0.019
+0) At or above the detection limit	11103	100.0
+1) Below lower detection limit	4	0.0
+Missing	4453
+
+
+33) LBXBCD
+Blood cadmium (ug/L)
+RANGE: 0.071 to 13.03
+	N	Mean	Std. Deviation
+Total	12102	0.362	0.481
+Missing	3458
+
+
+34) LBDBCDSI
+Blood cadmium (nmol/L)
+RANGE: 0.632 to 115.928
+	N	Mean	Std. Deviation
+Total	12102	3.223	4.282
+Missing	3458
+
+
+35) LBDBCDLC
+Blood cadmium comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12102	0.197	0.398
+0) At or above the detection limit	9720	80.3
+1) Below lower detection limit	2382	19.7
+Missing	3458
+
+
+36) LBXTHG
+Blood mercury, total (ug/L)
+RANGE: 0.2 to 63.64
+	N	Mean	Std. Deviation
+Total	12102	1.066	2.062
+Missing	3458
+
+
+37) LBDTHGSI
+Blood mercury, total (nmol/L)
+RANGE: 1 to 317.56
+	N	Mean	Std. Deviation
+Total	12102	5.321	10.287
+Missing	3458
+
+
+38) LBDTHGLC
+Blood mercury, total comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12102	0.314	0.464
+0) At or above the detection limit	8296	68.6
+1) Below lower detection limit	3806	31.4
+Missing	3458
+
+
+39) LBXBSE
+Blood selenium (ug/L)
+RANGE: 74.8 to 562.23
+	N	Mean	Std. Deviation
+Total	12102	181.472	26.685
+Missing	3458
+
+
+40) LBDBSESI
+Blood selenium (umol/L)
+RANGE: 0.95 to 7.14
+	N	Mean	Std. Deviation
+Total	12102	2.305	0.339
+Missing	3458
+
+
+41) LBDBSELC
+Blood selenium comment code
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	12102	0	0
+0) At or above the detection limit	12102	100.0
+Missing	3458
+
+
+42) LBXBMN
+Blood manganese (ug/L)
+RANGE: 1.57 to 53.69
+	N	Mean	Std. Deviation
+Total	12102	10.076	3.661
+Missing	3458
+
+
+43) LBDBMNSI
+Blood manganese (nmol/L)
+RANGE: 28.58 to 977.27
+	N	Mean	Std. Deviation
+Total	12102	183.406	66.637
+Missing	3458
+
+
+44) LBDBMNLC
+Blood manganese comment code
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	12102	0	0
+0) At or above the detection limit	12102	100.0
+Missing	3458
+
+
+45) LBXIHG
+[Laboratory: Inorganic, Ethyl and Methyl - Blood (P_IHGEM)] Mercury, inorganic (ug/L)
+RANGE: 0.15 to 33.95
+	N	Mean	Std. Deviation
+Total	12029	0.216	0.574
+Missing	3531
+
+
+46) LBDIHGSI
+Mercury, inorganic (nmol/L)
+RANGE: 0.75 to 169.41
+	N	Mean	Std. Deviation
+Total	12029	1.08	2.865
+Missing	3531
+
+
+47) LBDIHGLC
+Mercury, inorganic comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12029	0.804	0.397
+0) At or above the detection limit	2352	19.6
+1) Below lower detection limit	9677	80.4
+Missing	3531
+
+
+48) LBXBGE
+Mercury, ethyl (ug/L)
+RANGE: 0.05 to 1.01
+	N	Mean	Std. Deviation
+Total	12029	0.05	0.01
+Missing	3531
+
+
+49) LBDBGESI
+Mercury, ethyl (nmol/L)
+RANGE: 0.25 to 5.04
+	N	Mean	Std. Deviation
+Total	12029	0.252	0.051
+Missing	3531
+
+
+50) LBDBGELC
+Mercury, ethyl comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12029	0.993	0.081
+0) At or above the detection limit	79	0.7
+1) Below lower detection limit	11950	99.3
+Missing	3531
+
+
+51) LBXBGM
+Mercury, methyl (ug/L)
+RANGE: 0.18 to 55.9
+	N	Mean	Std. Deviation
+Total	12029	0.893	1.779
+Missing	3531
+
+
+52) LBDBGMSI
+Mercury, methyl (nmol/L)
+RANGE: 0.9 to 278.94
+	N	Mean	Std. Deviation
+Total	12029	4.46	8.878
+Missing	3531
+
+
+53) LBDBGMLC
+Mercury, methyl comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12029	0.438	0.496
+0) At or above the detection limit	6760	56.2
+1) Below lower detection limit	5269	43.8
+Missing	3531
+
+
+54) LBXTC
+[Laboratory: Cholesterol - Total (P_TCHOL)] Total Cholesterol (mg/dL)
+RANGE: 71 to 446
+	N	Mean	Std. Deviation
+Total	10828	177.464	40.356
+Missing	4732
+
+
+55) LBDTCSI
+Total Cholesterol (mmol/L)
+RANGE: 1.84 to 11.53
+	N	Mean	Std. Deviation
+Total	10828	4.589	1.044
+Missing	4732
+
+
+56) LBXWBCSI
+[Laboratory: Complete Blood Count with 5-Part Differential in Whole Blood (P_CBC)] White blood cell count (1000 cells/uL)
+RANGE: 1.9 to 400
+	N	Mean	Std. Deviation
+Total	12156	7.278	4.245
+400) 400 and over	1	0.0
+Missing	3404
+
+
+57) LBXLYPCT
+Lymphocyte percent (%)
+RANGE: 3.1 to 89.7
+	N	Mean	Std. Deviation
+Total	12151	34.002	10.649
+Missing	3409
+
+
+58) LBXMOPCT
+Monocyte percent (%)
+RANGE: 0.7 to 57.2
+	N	Mean	Std. Deviation
+Total	12151	8.17	2.204
+Missing	3409
+
+
+59) LBXNEPCT
+Segmented neutrophils percent (%)
+RANGE: 8.4 to 92.8
+	N	Mean	Std. Deviation
+Total	12151	54.216	11.353
+Missing	3409
+
+
+60) LBXEOPCT
+Eosinophils percent (%)
+RANGE: 0 to 29.1
+	N	Mean	Std. Deviation
+Total	12151	2.968	2.34
+Missing	3409
+
+
+61) LBXBAPCT
+Basophils percent (%)
+RANGE: 0.1 to 4.8
+	N	Mean	Std. Deviation
+Total	12151	0.768	0.328
+Missing	3409
+
+
+62) LBDLYMNO
+Lymphocyte number (1000 cells/uL)
+RANGE: 0.2 to 358.8
+	N	Mean	Std. Deviation
+Total	12151	2.445	3.455
+Missing	3409
+
+
+63) LBDMONO
+Monocyte number (1000 cells/uL)
+RANGE: 0.1 to 6.7
+	N	Mean	Std. Deviation
+Total	12151	0.578	0.207
+Missing	3409
+
+
+64) LBDNENO
+Segmented neutrophils num (1000 cell/uL)
+RANGE: 0.4 to 35.2
+	N	Mean	Std. Deviation
+Total	12151	3.998	1.714
+Missing	3409
+
+
+65) LBDEONO
+Eosinophils number (1000 cells/uL)
+RANGE: 0 to 3.8
+	N	Mean	Std. Deviation
+Total	12151	0.212	0.186
+Missing	3409
+
+
+66) LBDBANO
+Basophils number (1000 cells/uL)
+RANGE: 0 to 0.5
+	N	Mean	Std. Deviation
+Total	12151	0.05	0.052
+Missing	3409
+
+
+67) LBXRBCSI
+Red blood cell count (million cells/uL)
+RANGE: 2.32 to 7.97
+	N	Mean	Std. Deviation
+Total	12156	4.72	0.478
+Missing	3404
+
+
+68) LBXHGB
+Hemoglobin (g/dL)
+RANGE: 5.4 to 19.9
+	N	Mean	Std. Deviation
+Total	12156	13.701	1.525
+Missing	3404
+
+
+69) LBXHCT
+Hematocrit (%)
+RANGE: 21.1 to 58.8
+	N	Mean	Std. Deviation
+Total	12156	40.763	4.192
+Missing	3404
+
+
+70) LBXMCVSI
+Mean cell volume (fL)
+RANGE: 35.4 to 114.6
+	N	Mean	Std. Deviation
+Total	12156	86.625	6.573
+Missing	3404
+
+
+71) LBXMC
+Mean Cell Hgb Conc. (g/dL)
+RANGE: 25.2 to 38.4
+	N	Mean	Std. Deviation
+Total	12156	33.58	0.948
+Missing	3404
+
+
+72) LBXMCHSI
+Mean cell hemoglobin (pg)
+RANGE: 10.2 to 39.8
+	N	Mean	Std. Deviation
+Total	12156	29.105	2.553
+Missing	3404
+
+
+73) LBXRDW
+Red cell distribution width (%)
+RANGE: 11.3 to 36.5
+	N	Mean	Std. Deviation
+Total	12156	13.803	1.313
+Missing	3404
+
+
+74) LBXPLTSI
+Platelet count (1000 cells/uL)
+RANGE: 8 to 1021
+	N	Mean	Std. Deviation
+Total	12156	262.641	72.548
+Missing	3404
+
+
+75) LBXMPSI
+Mean platelet volume (fL)
+RANGE: 5.4 to 13
+	N	Mean	Std. Deviation
+Total	12156	8.117	0.919
+Missing	3404
+
+
+76) LBXNRBC
+Nucleated red blood cells (/100 WBC)
+RANGE: 0 to 3
+	N	Mean	Std. Deviation
+Total	12151	0.082	0.092
+Missing	3409
+
+
+77) LBXHSCRP
+[Laboratory: High-Sensitivity C-Reactive Protein (P_HSCRP)] HS C-Reactive Protein (mg/L)
+RANGE: 0.11 to 246.86
+	N	Mean	Std. Deviation
+Total	11614	3.422	7.793
+Missing	3946
+
+
+78) LBDHRPLC
+HS C-Reactive Protein Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	11614	0.034	0.182
+0) At or above detection limit	11216	96.6
+1) Below lower detection limit	398	3.4
+Missing	3946
+
+
+79) PHQ020
+[Laboratory: Fasting Questionnaire (P_FASTQX)] Coffee or tea with cream or sugar?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	13311	1.988	0.109
+1) Yes	159	1.2
+2) No	13152	98.8
+Missing	2249
+
+
+80) PHACOFHR
+Coffee/tea fast time (hours)
+RANGE: 0 to 17
+	N	Mean	Std. Deviation
+Total	159	4.849	3.648
+Missing	15401
+
+
+81) PHACOFMN
+Coffee/tea fast time (minutes)
+RANGE: 0 to 59
+	N	Mean	Std. Deviation
+Total	159	28.78	18.381
+Missing	15401
+
+
+82) PHQ030
+Alcohol, such as beer, wine, or liquor?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	13311	1.995	0.07
+1) Yes	66	0.5
+2) No	13245	99.5
+Missing	2249
+
+
+83) PHAALCHR
+Alcohol fast time (hours)
+RANGE: 0 to 17
+	N	Mean	Std. Deviation
+Total	66	9.697	4.618
+Missing	15494
+
+
+84) PHAALCMN
+Alcohol fast time (minutes)
+RANGE: 0 to 59
+	N	Mean	Std. Deviation
+Total	66	30.485	17.871
+Missing	15494
+
+
+85) PHQ040
+Gum, mints, lozenges or cough drops
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	13311	1.969	0.172
+1) Yes	407	3.1
+2) No	12904	96.9
+Missing	2249
+
+
+86) PHAGUMHR
+Gum, mints cough drops fast time (hours)
+RANGE: 0 to 23
+	N	Mean	Std. Deviation
+Total	407	2.521	3.508
+Missing	15153
+
+
+87) PHAGUMMN
+Gum, mints, cough fast time (minutes)
+RANGE: 0 to 59
+	N	Mean	Std. Deviation
+Total	407	24.742	18.126
+Missing	15153
+
+
+88) PHQ050
+Antacids, laxatives, or anti-diarrheals?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	13311	1.992	0.091
+1) Yes	110	0.8
+2) No	13201	99.2
+Missing	2249
+
+
+89) PHAANTHR
+Antacids, laxatives fast time (hours)
+RANGE: 0 to 20
+	N	Mean	Std. Deviation
+Total	110	5.427	4.996
+Missing	15450
+
+
+90) PHAANTMN
+Antacids, laxatives fast time (minutes)
+RANGE: 0 to 59
+	N	Mean	Std. Deviation
+Total	110	31.3	17.314
+Missing	15450
+
+
+91) PHQ060
+Dietary supplements?
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	13311	1.979	0.142
+1) Yes	273	2.1
+2) No	13038	97.9
+Missing	2249
+
+
+92) PHASUPHR
+Dietary supplements fast time (hours)
+RANGE: 0 to 16
+	N	Mean	Std. Deviation
+Total	273	4.256	3.742
+Missing	15287
+
+
+93) PHASUPMN
+Dietary supplements fast time (minutes)
+RANGE: 0 to 59
+	N	Mean	Std. Deviation
+Total	273	29.868	17.524
+Missing	15287
+
+
+94) PHAFSTHR
+Total length of "food fast," hours
+RANGE: 0 to 30
+	N	Mean	Std. Deviation
+Total	13305	7.972	5.379
+30) 30 hours or more	36	0.3
+Missing	2255
+
+
+95) PHAFSTMN
+Total length of "food fast," minutes
+RANGE: 0 to 59
+	N	Mean	Std. Deviation
+Total	13305	28.892	17.478
+Missing	2255
+
+
+96) PHDSESN
+Session in which SP was examined
+RANGE: 0 to 2
+	N	Mean	Std. Deviation
+Total	13772	0.693	0.732
+0) morning	6454	46.9
+1) afternoon	5090	37.0
+2) evening	2228	16.2
+Missing	1788
+
+
+97) LBXFER
+[Laboratory: Ferritin (P_FERTIN)] Ferritin (ng/mL)
+RANGE: 1.04 to 5190
+	N	Mean	Std. Deviation
+Total	10557	132.798	174.238
+Missing	5003
+
+
+98) LBDFERSI
+Ferritin (ug/L)
+RANGE: 1.04 to 5190
+	N	Mean	Std. Deviation
+Total	10557	132.798	174.238
+Missing	5003
+
+
+99) WTSAFPRP
+[Laboratory: Plasma Fasting Glucose (P_GLU)] Fasting Subsample Weight
+RANGE: 0 to 741259.2
+	N	Mean	Std. Deviation
+Total	5090	53883.96	68538.13
+0) No Lab Result or Not Fasting for 8 -< 24 Hours	614	12.1
+Missing	10470
+
+
+100) LBXGLU
+Fasting Glucose (mg/dL)
+RANGE: 47 to 524
+	N	Mean	Std. Deviation
+Total	4744	111.182	36.315
+Missing	10816
+
+
+101) LBDGLUSI
+Fasting Glucose (mmol/L)
+RANGE: 2.61 to 29.1
+	N	Mean	Std. Deviation
+Total	4744	6.172	2.016
+Missing	10816
+
+
+102) LBXIN
+Insulin (µU/mL)
+RANGE: 0.71 to 512.5
+	N	Mean	Std. Deviation
+Total	4625	14.976	22.845
+Missing	10935
+
+
+103) LBDINSI
+Insulin (pmol/L)
+RANGE: 4.26 to 3075
+	N	Mean	Std. Deviation
+Total	4625	89.854	137.07
+Missing	10935
+
+
+104) LBDINLC
+Insulin Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.002	0.039
+0) At or above the detection limit	4618	99.8
+1) Below lower detection limit	7	0.2
+Missing	10935
+
+
+105) LBXGH
+[Laboratory: Glycohemoglobin (P_GHB)] Glycohemoglobin (%)
+RANGE: 2.8 to 16.2
+	N	Mean	Std. Deviation
+Total	9737	5.766	1.066
+Missing	5823
+
+
+106) LBXHA
+[Laboratory: Hepatitis A (P_HEPA)] Hepatitis A antibody
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	11521	1.395	0.491
+1) Positive	6987	60.6
+2) Negative	4522	39.3
+3) Indeterminate	12	0.1
+Missing	4039
+
+
+107) LBXHBS
+[Laboratory: Hepatitis B Surface Antibody (P_HEPB_S)] Hepatitis B Surface Antibody
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	11610	1.695	0.46
+1) Positive	3541	30.5
+2) Negative	8069	69.5
+Missing	3950
+
+
+108) LBXHBC
+[Laboratory: Hepatitis B: Core antibody, Surface antigen, and Hepatitis D: antibody (P_HEPBD)] Hepatitis B core antibody
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	10917	1.941	0.235
+1) Positive	641	5.9
+2) Negative	10275	94.1
+3) Indeterminate	1	0.0
+Missing	4643
+
+
+109) LBDHBG
+Hepatitis B surface antigen
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10915	1.996	0.064
+1) Positive	45	0.4
+2) Negative	10870	99.6
+Missing	4645
+
+
+110) LBDHD
+Hepatitis D antibody (anti-HDV)
+RANGE: 1 to 2
+	N	Mean	Std. Deviation
+Total	10914	1.999	0.023
+1) Positive	6	0.1
+2) Negative	10908	99.9
+Missing	4646
+
+
+111) SSLBDHD
+Hepatitis D antibody (anti-HDV)retesting
+RANGE: 0 to 6
+	N	Mean	Std. Deviation
+Total	10914	5.979	0.329
+0) Hep B sAg positive, no surplus sample	24	0.2
+2) Hep B sAg positive, non-reactive	20	0.2
+6) Hep B sAg negative, not retested	10870	99.6
+Missing	4646
+
+
+112) LBXHCR
+[Laboratory: Hepatitis C: RNA (HCV-RNA), Confirmed Antibody (INNO-LIA), & Genotype (P_HEPC)] Hepatitis C RNA
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	10807	2.968	0.218
+1) Positive	89	0.8
+2) Negative	168	1.6
+3) Negative Screening HCV Antibody	10550	97.6
+Missing	4753
+
+
+113) LBDHCI
+Hepatitis C Antibody (confirmed)
+RANGE: 1 to 4
+	N	Mean	Std. Deviation
+Total	10789	2.985	0.222
+1) Positive	98	0.9
+2) Negative	52	0.5
+3) Negative Screening HCV Antibody	10550	97.8
+4) Positive HCV RNA	89	0.8
+Missing	4771
+
+
+114) LBXHCG
+Hepatitis C Genotype
+RANGE: 1 to 9
+	N	Mean	Std. Deviation
+Total	87	2.276	1.927
+1) Genotype 1a	49	56.3
+2) Genotype 1b	14	16.1
+3) Gen 1 other than a/b/not determined	1	1.1
+4) Genotype 2	9	10.3
+5) Genotype 3	10	11.5
+6) Genotype 4	1	1.1
+8) Genotype 6	1	1.1
+9) Genotype undetermined	2	2.3
+Missing	15473
+
+
+115) LBXCOT
+[Laboratory: Cotinine and Hydroxycotinine - Serum (P_COT)] Cotinine, Serum (ng/mL)
+RANGE: 0.011 to 1620
+	N	Mean	Std. Deviation
+Total	11395	41.492	112.831
+Missing	4165
+
+
+116) LBDCOTLC
+Cotinine, Serum Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	11395	0.329	0.47
+0) At or above the detection limit	7651	67.1
+1) Below lower detection limit	3744	32.9
+Missing	4165
+
+
+117) LBXHCOT
+Hydroxycotinine, Serum (ng/mL)
+RANGE: 0.011 to 1520
+	N	Mean	Std. Deviation
+Total	11395	16.448	52.838
+Missing	4165
+
+
+118) LBDHCOLC
+Hydroxycotinine, Serum Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	11395	0.526	0.499
+0) At or above detection limit	5401	47.4
+1) Below lower detection limit	5994	52.6
+Missing	4165
+
+
+119) LBXSATSI
+[Laboratory: Standard Biochemistry Profile (P_BIOPRO)] Alanine Aminotransferase (ALT) (U/L)
+RANGE: 2 to 682
+	N	Mean	Std. Deviation
+Total	9473	21.266	18.257
+Missing	6087
+
+
+120) LBDSATLC
+ALT Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	9473	0	0.015
+0) At or above detection limit	9471	100.0
+1) Below lower detection limit	2	0.0
+Missing	6087
+
+
+121) LBXSAL
+Albumin, refrigerated serum (g/dL)
+RANGE: 2.1 to 5.4
+	N	Mean	Std. Deviation
+Total	9477	4.084	0.353
+Missing	6083
+
+
+122) LBDSALSI
+Albumin, refrigerated serum (g/L)
+RANGE: 21 to 54
+	N	Mean	Std. Deviation
+Total	9477	40.844	3.525
+Missing	6083
+
+
+123) LBXSAPSI
+Alkaline Phosphatase (ALP) (IU/L)
+RANGE: 16 to 638
+	N	Mean	Std. Deviation
+Total	9474	89.263	51.376
+Missing	6086
+
+
+124) LBXSASSI
+Aspartate Aminotransferase (AST) (U/L)
+RANGE: 6 to 489
+	N	Mean	Std. Deviation
+Total	9435	21.575	13.967
+Missing	6125
+
+
+125) LBXSC3SI
+Bicarbonate (mmol/L)
+RANGE: 14 to 38
+	N	Mean	Std. Deviation
+Total	9473	25.358	2.41
+Missing	6087
+
+
+126) LBXSBU
+Blood Urea Nitrogen (mg/dL)
+RANGE: 2 to 79
+	N	Mean	Std. Deviation
+Total	9473	14.485	5.887
+Missing	6087
+
+
+127) LBDSBUSI
+Blood Urea Nitrogen (mmol/L)
+RANGE: 0.71 to 28.2
+	N	Mean	Std. Deviation
+Total	9473	5.171	2.102
+Missing	6087
+
+
+128) LBXSCLSI
+Chloride (mmol/L)
+RANGE: 84 to 117
+	N	Mean	Std. Deviation
+Total	9476	101.407	2.833
+Missing	6084
+
+
+129) LBXSCK
+Creatine Phosphokinase (CPK) (IU/L)
+RANGE: 11 to 16959
+	N	Mean	Std. Deviation
+Total	9469	172.806	375.811
+Missing	6091
+
+
+130) LBXSCR
+Creatinine, refrigerated serum (mg/dL)
+RANGE: 0.25 to 14.97
+	N	Mean	Std. Deviation
+Total	9475	0.878	0.491
+Missing	6085
+
+
+131) LBDSCRSI
+Creatinine, refrigerated serum (umol/L)
+RANGE: 22.1 to 1323.35
+	N	Mean	Std. Deviation
+Total	9475	77.584	43.393
+Missing	6085
+
+
+132) LBXSGB
+Globulin (g/dL)
+RANGE: 1.3 to 6
+	N	Mean	Std. Deviation
+Total	9473	3.085	0.435
+Missing	6087
+
+
+133) LBDSGBSI
+Globulin (g/L)
+RANGE: 13 to 60
+	N	Mean	Std. Deviation
+Total	9473	30.853	4.345
+Missing	6087
+
+
+134) LBXSGL
+Glucose, refrigerated serum (mg/dL)
+RANGE: 39 to 626
+	N	Mean	Std. Deviation
+Total	9473	100.328	34.883
+Missing	6087
+
+
+135) LBDSGLSI
+Glucose, refrigerated serum (mmol/L)
+RANGE: 2.16 to 34.75
+	N	Mean	Std. Deviation
+Total	9473	5.569	1.936
+Missing	6087
+
+
+136) LBXSGTSI
+Gamma Glutamyl Transferase (GGT) (IU/L)
+RANGE: 2 to 2394
+	N	Mean	Std. Deviation
+Total	9473	29.597	48.301
+Missing	6087
+
+
+137) LBDSGTLC
+GGT Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	9473	0	0.01
+0) At or above detection limit	9472	100.0
+1) Below lower detection limit	1	0.0
+Missing	6087
+
+
+138) LBXSIR
+Iron, refrigerated serum (ug/dL)
+RANGE: 8 to 476
+	N	Mean	Std. Deviation
+Total	9473	85.918	36.13
+Missing	6087
+
+
+139) LBDSIRSI
+Iron, refrigerated serum (umol/L)
+RANGE: 1.4 to 85.3
+	N	Mean	Std. Deviation
+Total	9473	15.389	6.47
+Missing	6087
+
+
+140) LBXSLDSI
+Lactate Dehydrogenase (LDH) (IU/L)
+RANGE: 49 to 779
+	N	Mean	Std. Deviation
+Total	9263	159.226	35.445
+Missing	6297
+
+
+141) LBXSOSSI
+Osmolality (mmol/Kg)
+RANGE: 246 to 314
+	N	Mean	Std. Deviation
+Total	9473	281.204	5.528
+Missing	6087
+
+
+142) LBXSPH
+Phosphorus (mg/dL)
+RANGE: 1.6 to 9.6
+	N	Mean	Std. Deviation
+Total	9473	3.661	0.591
+Missing	6087
+
+
+143) LBDSPHSI
+Phosphorus (mmol/L)
+RANGE: 0.517 to 3.1
+	N	Mean	Std. Deviation
+Total	9473	1.182	0.191
+Missing	6087
+
+
+144) LBXSKSI
+Potassium (mmol/L)
+RANGE: 2.6 to 7.1
+	N	Mean	Std. Deviation
+Total	9466	4.1	0.355
+Missing	6094
+
+
+145) LBXSNASI
+Sodium (mmol/L)
+RANGE: 121 to 151
+	N	Mean	Std. Deviation
+Total	9476	140.57	2.59
+Missing	6084
+
+
+146) LBXSTB
+Total Bilirubin (mg/dL)
+RANGE: 0.1 to 3.8
+	N	Mean	Std. Deviation
+Total	9475	0.457	0.283
+Missing	6085
+
+
+147) LBDSTBSI
+Total Bilirubin (umol/L)
+RANGE: 1.71 to 64.98
+	N	Mean	Std. Deviation
+Total	9474	7.813	4.835
+Missing	6086
+
+
+148) LBDSTBLC
+Total Bilirubin Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	9475	0	0.01
+0) At or above detection limit	9474	100.0
+1) Below lower detection limit	1	0.0
+Missing	6085
+
+
+149) LBXSCA
+Total Calcium (mg/dL)
+RANGE: 6.4 to 12.3
+	N	Mean	Std. Deviation
+Total	9473	9.305	0.379
+Missing	6087
+
+
+150) LBDSCASI
+Total Calcium (mmol/L)
+RANGE: 1.6 to 3.075
+	N	Mean	Std. Deviation
+Total	9473	2.326	0.095
+Missing	6087
+
+
+151) LBXSCH
+Cholesterol, refrigerated serum (mg/dL)
+RANGE: 72 to 438
+	N	Mean	Std. Deviation
+Total	9475	180.75	41.067
+Missing	6085
+
+
+152) LBDSCHSI
+Cholesterol, refrigerated serum (mmol/L)
+RANGE: 1.862 to 11.327
+	N	Mean	Std. Deviation
+Total	9475	4.674	1.062
+Missing	6085
+
+
+153) LBXSTP
+Total Protein (g/dL)
+RANGE: 4.4 to 10
+	N	Mean	Std. Deviation
+Total	9473	7.17	0.447
+Missing	6087
+
+
+154) LBDSTPSI
+Total Protein (g/L)
+RANGE: 44 to 100
+	N	Mean	Std. Deviation
+Total	9473	71.697	4.474
+Missing	6087
+
+
+155) LBXSTR
+Triglycerides, refrig serum (mg/dL)
+RANGE: 25 to 2923
+	N	Mean	Std. Deviation
+Total	9473	131.474	101.569
+Missing	6087
+
+
+156) LBDSTRSI
+Triglycerides, refrig serum (mmol/L)
+RANGE: 0.282 to 33.001
+	N	Mean	Std. Deviation
+Total	9473	1.484	1.147
+Missing	6087
+
+
+157) LBXSUA
+Uric acid (mg/dL)
+RANGE: 0.8 to 15.1
+	N	Mean	Std. Deviation
+Total	9473	5.343	1.46
+Missing	6087
+
+
+158) LBDSUASI
+Uric acid (umol/L)
+RANGE: 47.6 to 898.1
+	N	Mean	Std. Deviation
+Total	9473	317.823	86.829
+Missing	6087
+
+
+159) LBXTFR
+[Laboratory: Transferrin Receptor (P_TFR)] Transferrin receptor (mg/L)
+RANGE: 1.24 to 35.1
+	N	Mean	Std. Deviation
+Total	3622	3.723	2.27
+Missing	11938
+
+
+160) LBDTFRSI
+Transferrin receptor (nmol/L)
+RANGE: 14.6 to 414
+	N	Mean	Std. Deviation
+Total	3622	43.932	26.782
+Missing	11938
+
+
+161) WTSAPRP
+[Laboratory: Arsenics - Speciated - Urine (P_UAS)] Subsample A Weights Pre-Pandemic
+RANGE: 0 to 955677.3
+	N	Mean	Std. Deviation
+Total	4890	63570.9	86637.74
+0) No Lab Specimen	163	3.3
+Missing	10670
+
+
+162) URXUAS3
+Urinary Arsenous acid (ug/L)
+RANGE: 0.08 to 5.77
+	N	Mean	Std. Deviation
+Total	4625	0.341	0.466
+Missing	10935
+
+
+163) URDUA3LC
+Urinary Arsenous acid comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.633	0.482
+0) At or above the detection limit	1698	36.7
+1) Below lower detection limit	2927	63.3
+Missing	10935
+
+
+164) URXUAS5
+Urinary Arsenic acid (ug/L)
+RANGE: 0.56 to 7
+	N	Mean	Std. Deviation
+Total	4625	0.593	0.199
+Missing	10935
+
+
+165) URDUA5LC
+Urinary Arsenic acid comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.944	0.231
+0) At or above the detection limit	261	5.6
+1) Below lower detection limit	4364	94.4
+Missing	10935
+
+
+166) URXUAB
+Urinary Arsenobetaine (ug/L)
+RANGE: 0.82 to 2505.42
+	N	Mean	Std. Deviation
+Total	4625	8.699	49.314
+Missing	10935
+
+
+167) URDUABLC
+Urinary Arsenobetaine comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.6	0.49
+0) At or above the detection limit	1848	40.0
+1) Below lower detection limit	2777	60.0
+Missing	10935
+
+
+168) URXUAC
+Urinary Arsenocholine (ug/L)
+RANGE: 0.08 to 23.64
+	N	Mean	Std. Deviation
+Total	4625	0.149	0.667
+Missing	10935
+
+
+169) URDUACLC
+Urinary Arsenocholine comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.907	0.29
+0) At or above the detection limit	428	9.3
+1) Below lower detection limit	4197	90.7
+Missing	10935
+
+
+170) URXUDMA
+Urinary Dimethylarsinic acid (ug/L)
+RANGE: 1.35 to 181.55
+	N	Mean	Std. Deviation
+Total	4625	4.751	6.94
+Missing	10935
+
+
+171) URDUDALC
+Urinary Dimethylarsinic acid comment
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.289	0.453
+0) At or above the detection limlt	3289	71.1
+1) Below lower detection limit	1336	28.9
+Missing	10935
+
+
+172) URXUMMA
+Urinary Monomethylarsonic acid (ug/L)
+RANGE: 0.14 to 6.43
+	N	Mean	Std. Deviation
+Total	4625	0.512	0.589
+Missing	10935
+
+
+173) URDUMMAL
+Urinary Monomethylarsonic acid comment
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4625	0.544	0.498
+0) At or above the detection limit	2108	45.6
+1) below lower detection limit	2517	54.4
+Missing	10935
+
+
+174) URXUIO
+Iodine, urine (ug/L)
+RANGE: 2.6 to 24623.7
+	N	Mean	Std. Deviation
+Total	4600	249.558	764.347
+Missing	10960
+
+
+175) URDUIOLC
+Iodine, urine comment code
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	4600	0	0
+0) At or above detection limit	4600	100.0
+Missing	10960
+
+
+176) URXUHG
+Urine Mercury (ug/L)
+RANGE: 0.09 to 30.1
+	N	Mean	Std. Deviation
+Total	4600	0.323	0.872
+Missing	10960
+
+
+177) URDUHGLC
+Mercury, Urine Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4600	0.577	0.494
+0) At or above the detection limit	1947	42.3
+1) Below lower detection limit	2653	57.7
+Missing	10960
+
+
+178) URXUMA
+[Laboratory: Albumin & Creatinine - Urine (P_ALB_CR)] Albumin, urine (ug/mL)
+RANGE: 0.21 to 16070
+	N	Mean	Std. Deviation
+Total	12510	46.511	316.169
+Missing	3050
+
+
+179) URXUMS
+Albumin, urine (mg/L)
+RANGE: 0.21 to 16070
+	N	Mean	Std. Deviation
+Total	12510	46.511	316.169
+Missing	3050
+
+
+180) URDUMALC
+Albumin, urine comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12510	0	0.013
+0) At or above the detection limit	12508	100.0
+1) Below lower detection limit	2	0.0
+Missing	3050
+
+
+181) URXUCR
+Creatinine, urine (mg/dL)
+RANGE: 3.54 to 739
+	N	Mean	Std. Deviation
+Total	12509	127.24	85.751
+Missing	3051
+
+
+182) URXCRS
+Creatinine, urine (umol/L)
+RANGE: 312.9 to 65327.6
+	N	Mean	Std. Deviation
+Total	12509	11248.06	7580.398
+Missing	3051
+
+
+183) URDUCRLC
+Creatinine, urine comment code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	12509	0	0.013
+0) At or above the detection limit	12507	100.0
+1) Below lower detection limit	2	0.0
+Missing	3051
+
+
+184) URDACT
+Albumin creatinine ratio (mg/g)
+RANGE: 0.27 to 11676.92
+	N	Mean	Std. Deviation
+Total	12509	44.06	302.926
+Missing	3051
+
+
+185) URXUBA
+Barium, urine (ug/L)
+RANGE: 0.059 to 92.612
+	N	Mean	Std. Deviation
+Total	4595	1.795	2.951
+Missing	10965
+
+
+186) URDUBALC
+Urinary Barium Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.011	0.105
+0) At or above the detection limit	4544	98.9
+1) Below lower detection limit	51	1.1
+Missing	10965
+
+
+187) URXUCD
+Cadmium, urine (ug/L)
+RANGE: 0.039 to 7.581
+	N	Mean	Std. Deviation
+Total	4595	0.256	0.408
+Missing	10965
+
+
+188) URDUCDLC
+Urinary Cadmium Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.296	0.457
+0) At or above the detection limit	3235	70.4
+1) Below lower detection limit	1360	29.6
+Missing	10965
+
+
+189) URXUCO
+Cobalt, urine (ug/L)
+RANGE: 0.017 to 32.377
+	N	Mean	Std. Deviation
+Total	4594	0.563	1.018
+Missing	10966
+
+
+190) URDUCOLC
+Urinary Cobalt Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4594	0.006	0.076
+0) At or above the detection limit	4567	99.4
+1) Below lower detection limit	27	0.6
+Missing	10966
+
+
+191) URXUCS
+Cesium, urine (ug/L)
+RANGE: 0.223 to 33.27
+	N	Mean	Std. Deviation
+Total	4595	5.228	3.388
+Missing	10965
+
+
+192) URDUCSLC
+Urinary Cesium Comment Code
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	4595	0	0
+0) At or above the detection limit	4595	100.0
+Missing	10965
+
+
+193) URXUMO
+Molybdenum, urine (ug/L)
+RANGE: 0.93 to 665.23
+	N	Mean	Std. Deviation
+Total	4595	58.967	54.821
+Missing	10965
+
+
+194) URDUMOLC
+Urinary Molybdenum Comment Code
+RANGE: 0 to 0
+	N	Mean	Std. Deviation
+Total	4595	0	0
+0) At or above the detection limit	4595	100.0
+Missing	10965
+
+
+195) URXUMN
+Manganese, urine (ug/L)
+RANGE: 0.092 to 11.844
+	N	Mean	Std. Deviation
+Total	4595	0.168	0.386
+Missing	10965
+
+
+196) URDUMNLC
+Urinary Mn Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.674	0.469
+0) At or above the detection limit	1499	32.6
+1) Below lower detection limit	3096	67.4
+Missing	10965
+
+
+197) URXUPB
+Lead, urine (ug/L)
+RANGE: 0.021 to 19.34
+	N	Mean	Std. Deviation
+Total	3937	0.434	0.591
+Missing	11623
+
+
+198) URDUPBLC
+Urinary Lead Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	3937	0.008	0.09
+0) At or above the detection limit	3905	99.2
+1) Below lower detection limit	32	0.8
+Missing	11623
+
+
+199) URXUSB
+Antimony, urine (ug/L)
+RANGE: 0.016 to 4.285
+	N	Mean	Std. Deviation
+Total	4595	0.084	0.175
+Missing	10965
+
+
+200) URDUSBLC
+Urinary Antimony Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.171	0.376
+0) At or above the detection limit	3811	82.9
+1) Below lower detection limit	784	17.1
+Missing	10965
+
+
+201) URXUSN
+Tin, urine (ug/L)
+RANGE: 0.14 to 132.29
+	N	Mean	Std. Deviation
+Total	4595	1.637	4.916
+Missing	10965
+
+
+202) URDUSNLC
+USN Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.179	0.383
+0) At or above the detection limit	3772	82.1
+1) Below lower detection limit	823	17.9
+Missing	10965
+
+
+203) URXUTL
+Thallium, urine (ug/L)
+RANGE: 0.013 to 1.492
+	N	Mean	Std. Deviation
+Total	4595	0.21	0.146
+Missing	10965
+
+
+204) URDUTLLC
+Urinary Thallium Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.003	0.053
+0) At or above the detection limit	4582	99.7
+1) Below lower detection limit	13	0.3
+Missing	10965
+
+
+205) URXUTU
+Tungsten, urine (ug/L)
+RANGE: 0.013 to 29.4
+	N	Mean	Std. Deviation
+Total	4595	0.153	0.567
+Missing	10965
+
+
+206) URDUTULC
+Urinary Tungsten Comment Code
+RANGE: 0 to 1
+	N	Mean	Std. Deviation
+Total	4595	0.093	0.291
+0) At or above the detection limit	4166	90.7
+1) Below lower detection limit	429	9.3
+Missing	10965
+
+
+207) URXPREG
+[Laboratory: Urine Pregnancy Test (P_UCPREG)] Urine Pregnancy Result
+RANGE: 1 to 3
+	N	Mean	Std. Deviation
+Total	1747	1.971	0.257
+1) Positive	84	4.8
+2) Negative	1630	93.3
+3) Not Done	33	1.9
+Missing	13813
+
+
