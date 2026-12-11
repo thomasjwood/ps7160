@@ -16,10 +16,11 @@ Raw-URL reads only work for files under 100 MB.
 | `uas2020` | Understanding America Study 2020 election waves (Stata) | 2020 |
 | `spae` | Survey of the Performance of American Elections; `spae_stacked.rds` (+ `spae_stacked_vars.rds` column map) | 2007-2024 |
 | `cses` | Comparative Study of Electoral Systems modules 1-6 and IMD; module 6 is the third advance release (Nov 2026, 29 studies, elections 2022-2026) | 1996-2026 |
+| `ces_canada` | Canadian Election Study 2019 (online and phone surveys), 2021 and 2025 (C-Dem, Harvard Dataverse), labelled `.rds` with technical reports and codebooks. Licence CC BY-NC 4.0: cite Stephenson, Harell, Rubenson and Loewen (2019, 2021) and Stephenson, Harell and Rubenson (2025) | 2019-2025 |
 | `wev` | West European Voter file | 1961-2020 |
 | `exit_polls` | Election-day polls: CBS/NYT, ABC, NBC, LAT, VNS, NEP, Edison 2020/2022 (national + states), AP VoteCast 2018-2024, harmonized midterm file, NORC Civic Health 2026 | 1972-2026 |
 | `cast_vote_records` | County cast-vote-record files | 2020 |
-| `cps_voting` | CPS November 2024 Voting and Registration Supplement: all basic and supplement items (`cps_nov2024_voting_supplement.rds`), fixed-width layout, Census documentation, prep script. Weights divided by 10,000; nonresponse coded -1/-2/-3/-9 as in the raw file | 2024 |
+| `cps_voting` | CPS November Voting and Registration Supplements, every federal election 2010-2024: all basic and supplement items, one file per year (`cps_nov<year>_voting_supplement.rds`), fixed-width layouts (`cps_nov<year>_layout.csv`), Census documentation, prep scripts. Weights divided by 10,000; nonresponse coded -1/-2/-3/-9 as in the raw files (from 2022 supplement nonrespondents are -1, not -9); age is `PEAGE` in 2010, `PRTAGE` after. Weighted turnout and registration among citizen adults reproduce Census Table A-1 in every year | 2010-2024 |
 
 ## Election returns and context
 
