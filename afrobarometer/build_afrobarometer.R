@@ -36,7 +36,12 @@ downloads <- list(
   )
 )
 
+r10_sav <- "raw/unzipped/AB_R10.Merge Dataset_25Feb26.38ctry.release.sav"
+
 for (d in downloads) {
+  # only the .sav files are kept locally; skip fetching the R10 zip when
+  # its unzipped .sav is already on disk
+  if (grepl("\\.zip$", d$dest) && file.exists(r10_sav)) next
   if (!file.exists(d$dest)) {
     download.file(
       d$url,
@@ -46,7 +51,7 @@ for (d in downloads) {
   }
 }
 
-if (!file.exists("raw/unzipped/AB_R10.Merge Dataset_25Feb26.38ctry.release.sav")) {
+if (!file.exists(r10_sav)) {
   unzip(
     "raw/AB_R10_EN.sav.zip",
     exdir = "raw/unzipped"

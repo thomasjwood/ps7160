@@ -89,21 +89,28 @@ downloads <- list(
   )
 )
 
-for (d in downloads) {
-  if (!file.exists(d$dest)) {
-    download.file(
-      d$url,
-      d$dest,
-      mode = "wb"
-    )
-  }
-  exdir <- file.path("raw/unzipped", tools::file_path_sans_ext(basename(d$dest)))
-  if (!dir.exists(exdir)) {
-    dir.create(exdir, showWarnings = FALSE, recursive = TRUE)
-    unzip(
-      d$dest,
-      exdir = exdir
-    )
+# only the .sav files are kept locally; when all 11 wave/part .sav files
+# are already unzipped there, skip fetching the producer zips entirely
+have_savs <- list.files("raw/unzipped", pattern = "\\.sav$", recursive = TRUE)
+have_savs <- have_savs[!grepl("__MACOSX", have_savs)]
+
+if (length(have_savs) < length(downloads)) {
+  for (d in downloads) {
+    if (!file.exists(d$dest)) {
+      download.file(
+        d$url,
+        d$dest,
+        mode = "wb"
+      )
+    }
+    exdir <- file.path("raw/unzipped", tools::file_path_sans_ext(basename(d$dest)))
+    if (!dir.exists(exdir)) {
+      dir.create(exdir, showWarnings = FALSE, recursive = TRUE)
+      unzip(
+        d$dest,
+        exdir = exdir
+      )
+    }
   }
 }
 
