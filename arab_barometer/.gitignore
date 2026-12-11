@@ -1,0 +1,12 @@
+# Keep producer downloads (and built .rds) out of the public repo.
+# Arab Barometer policy: "does not allow any full text reproduction of any
+# Arab Barometer content on any website other than the Arab Barometer's own
+# website" (https://www.arabbarometer.org/policies/). Rebuild locally with
+# build_arab_barometer.R.
+raw/
+*.rds
+*.sav
+*.zip
+*.dta
+*.csv
+!manifest.csv
