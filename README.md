@@ -13,7 +13,7 @@ Raw-URL reads only work for files under 100 MB.
 | `cmps` | Collaborative Multiracial Post-election Survey | 2008-2020 |
 | `vsg` | Democracy Fund VOTER Survey panel | 2011-2020 |
 | `ns_19_21` | Nationscape weekly files | Jul 2019-Jan 2021 |
-| `uas2020` | Understanding America Study 2020 election waves (Stata). Full-panel access barred by UAS terms (no sharing, no automated download, no LLM use with microdata) -- see `uas/README.md` | 2020 |
+| `uas2020` | Understanding America Study 2020 election waves (Stata) | 2020 |
 | `spae` | Survey of the Performance of American Elections; `spae_stacked.rds` (+ `spae_stacked_vars.rds` column map) | 2007-2024 |
 | `cses` | Comparative Study of Electoral Systems modules 1-6 and IMD; module 6 is the third advance release (Nov 2026, 29 studies, elections 2022-2026) | 1996-2026 |
 | `wev` | West European Voter file | 1961-2020 |
@@ -107,10 +107,6 @@ Raw-URL reads only work for files under 100 MB.
 | `oecd_trust` | OECD Trust Survey | 2021-2025 |
 | `wvs` | World Values Survey wave 7 and time series | 1981-2022 |
 | `lapop` | LAPOP AmericasBarometer: 2004-2026 stack (`ab_2004_2026.rds`, built by `build_lapop_stack.R`), 2026 regional merged file and single-country files | 2004-2026 |
-| `afrobarometer` | Afrobarometer merged files R9-R10, labelled `.rds` built by `build_afrobarometer.R` (microdata gitignored; producer policy does not explicitly license redistribution -- re-run the script to rebuild). Rounds 1-8 are country-files/request only | 2023-2025 |
-| `arab_barometer` | Arab Barometer waves I-IX (English), labelled `.rds` per wave (VI in its three fieldwork parts), built by `build_arab_barometer.R` (microdata gitignored per Arab Barometer policy). Full producer series supersedes the ARDA sample in `arda_cross_national` | 2006-2026 |
-| `nlsy` | National Longitudinal Surveys (NLSY79/NLSY97/children): not fetched -- Investigator account required, geocodes restricted. Manual-download instructions in `nlsy/README.md`; 2024 NLSY79 release (Nov 2026) is the target | 1979-2024 |
-| `ipums_usa` | IPUMS USA/CPS extracts live in the private `ps7160-restricted` repo (IPUMS bars public redistribution); CPS Nov Voting 1976-2024 is there, ACS/decennial extracts not yet specified. See `ipums_usa/README.md` | |
 | `ispp` | ISSP module ZA4747 | |
 | `nsyr` | National Study of Youth and Religion, waves 1-4 (ARDA) | 2003-2013 |
 | `pals` | Portraits of American Life Study, waves 1-2 and merged (ARDA) | 2006-2012 |
