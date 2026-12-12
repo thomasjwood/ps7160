@@ -1,0 +1,884 @@
+[userid]: Participant unique identifer,,
+Open text response,,
+,,
+"[Q1_1]: Consider a typical home (house/apartment) in your zip code. What is your best guess of the value of such a home as of today?(By value, we mean how much that typical home would approximately sell for.)",,
+Values: 0-999999999,,
+,,
+HYear: Year insert,,
+Values: 0-9999,,
+,[HYearr0],Current year
+,[HYearr1],over the next 12 months
+,[HYearr2],over the next 5 years
+,[HYearr3],Over the next three years
+,[HYearr4],over the past 12 months
+,[HYearr5],over the past 5 years
+,,
+[HVersion]: Randomly pick one version,,
+Values: 1-2,,
+,1,Version1
+,2,Version2
+,,
+"Q3a: You estimated the current value of a typical home in your zip code to be $[pipe: Q1hiddencomma].Now, we would like you to think about the future value of such a home. What do you think the value of such a home will be:",,
+Values: 0-100000000,,
+,[Q3ar1],one year from today (in [pipe: MonthS] $ {HYear.r1.val})?
+,[Q3ar2],five years from today (in [pipe: MonthS] $ {HYear.r2.val})?
+,,
+HQ3b_Q3c: Q3b and Q3c calculation,,
+Open text response,,
+,[HQ3b_Q3cr1],0.95*Q1
+,[HQ3b_Q3cr2],1.1*Q1
+,[HQ3b_Q3cr3],0.9*Q1
+,[HQ3b_Q3cr4],1.2*Q1
+,,
+Q3b: You estimated the current value of a typical home in your zip code to be $[pipe: Q1hiddencomma].What do you think is the percent chance that the value of such a home 12 months from today (in [pipe: MonthS] ) will be...,,
+Values: 0-100,,
+,[Q3br1],Less than $ {HQ3b_Q3c.r1.val} dollars?
+,[Q3br2],Between $ {HQ3b_Q3c.r1.val} and [pipe: Q1hiddencomma] dollars?
+,[Q3br3],Between [pipe: Q1hiddencomma] and $ {HQ3b_Q3c.r2.val} dollars?
+,[Q3br4],More than $ {HQ3b_Q3c.r2.val} dollars?
+,,
+Q3c: You estimated the current value of a typical home in your zip code to be $[pipe: Q1hiddencomma].What do you think is the percent chance that the value of such a home 5 years from today (in [pipe: MonthS] ) will be...,,
+Values: 0-100,,
+,[Q3cr1],Less than $ {HQ3b_Q3c.r3.val} dollars?
+,[Q3cr2],Between $ {HQ3b_Q3c.r3.val} and [pipe: Q1hiddencomma] dollars?
+,[Q3cr3],Between [pipe: Q1hiddencomma] and $ {HQ3b_Q3c.r4.val} dollars?
+,[Q3cr4],More than $ {HQ3b_Q3c.r4.val} dollars?
+,,
+"Q3d: If the typical home in your zip code (the house/apartment you have considered so far) could be rented, what do you think the average monthly rent of such a home (excluding utilities) would be...",,
+Values: 0-100000000,,
+,[Q3d_1],today
+,[Q3d_3],one year from today (in [pipe: MonthS] $ {HYear.r1.val})?
+,[Q3d_5],five years from today (in [pipe: MonthS] $ {HYear.r2.val})?
+,,
+"[Q2a]: You estimated the current value of a typical home in your zip code to be $[pipe: Q1hiddencomma]. Now, we would like you to think about the past value of a typical home in your zip code.Over the past 12 months (since [pipe: MonthS] ), I think the value of such a home has...",,
+Values: 1-2,,
+,1,increased
+,2,decreased
+,,
+[Q2apart2_1]: By about what percent do you think the value of such a home has increased over the past 12 months? Please give your best guess. By about what percent do you think the value of such a home has decreased over the past 12 months? Please give your best guess.,,
+Values: 0-999,,
+,,
+"[Q2a2]: Over the past 5 years (since [pipe: MonthS] ), I think the value of such a typical home in my zip code has...",,
+Values: 1-2,,
+,1,increased
+,2,decreased
+,,
+[Q2a2part2]: By about what percent do you think the value of such a home has increased IN TOTAL over the past 5 years? Please give your best guess. By about what percent do you think the value of such a home has decreased IN TOTAL over the past 5 years? Please give your best guess.,,
+Values: 0-9999,,
+,,
+[Q38]: Are you currently married or living with a partner (not including roommates)?,,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+[Q6ey_1c1]: How long have you lived in your town/city since?,,
+Values: 1949-2023,,
+,1950,1950
+,1951,1951
+,1952,1952
+,1953,1953
+,1954,1954
+,1955,1955
+,1956,1956
+,1957,1957
+,1958,1958
+,1959,1959
+,1960,1960
+,1961,1961
+,1962,1962
+,1963,1963
+,1964,1964
+,1965,1965
+,1966,1966
+,1967,1967
+,1968,1968
+,1969,1969
+,1970,1970
+,1971,1971
+,1972,1972
+,1972,1973
+,1974,1974
+,1975,1975
+,1976,1976
+,1977,1977
+,1978,1978
+,1979,1979
+,1980,1980
+,1981,1981
+,1982,1982
+,1983,1983
+,1984,1984
+,1985,1985
+,1986,1986
+,1987,1987
+,1988,1988
+,1989,1989
+,1990,1990
+,1991,1991
+,1992,1992
+,1993,1993
+,1994,1994
+,1995,1995
+,1996,1996
+,1997,1997
+,1998,1998
+,1999,1999
+,2000,2000
+,2001,2001
+,2002,2002
+,2003,2003
+,2004,2004
+,2005,2005
+,2006,2006
+,2007,2007
+,2008,2008
+,2009,2009
+,2010,2010
+,2011,2011
+,2012,2012
+,2013,2013
+,2014,2014
+,2015,2015
+,2016,2016
+,2017,2017
+,2018,2018
+,2019,2019
+,2020,2020
+,2021,2021
+,2022,2022
+,2023,2023
+,1949,Before 1950
+,,
+[Q6em_1c1]: Q6ey_1 (Year),,
+Values: 1-12,,
+,1,January
+,2,February
+,3,March
+,4,April
+,5,May
+,6,June
+,7,July
+,8,August
+,9,September
+,10,October
+,11,November
+,12,December
+,,
+[Q4b]: Please indicate the type of your current primary residence. Is your primary residence a…,,
+Values: 1-5,,
+,1,House
+,2,Apartment/Condo/Co-op
+,3,Townhouse/Duplex
+,4,Mobile/manufactured home
+,5,Other (please specify)
+,,
+[Q4b1]: Please indicate your best guess as to when your primary residence was built:,,
+Values: 1-4,,
+,1,0 - 5 years ago
+,2,5 - 20 years ago
+,3,20 - 40 years ago
+,4,More than 40 years ago
+,,
+[Q4b2]: Which of the following best describes where you live?,,
+Values: 1-6,,
+,1,City center/urban area
+,2,Suburb less than 20 miles from a city center
+,3,Suburb 20 miles or more from a city center
+,4,In a small town
+,5,In a rural area
+,6,Other
+,,
+[Q4new]: Which of the following best describes your current housing situation?,,
+Values: 1-6,,
+,1,Live in residence that I/we own
+,2,Renting a residence
+,3,Staying with family or friends
+,4,Unstable housing
+,5,Houseless or unhoused
+,6,"Other, please describe"
+,,
+[QH1aa]: When did you move to your current primary residence?,,
+Values: 1949-2023,,
+,2023,2023
+,2022,2022
+,2021,2021
+,2020,2020
+,2019,2019
+,2018,2018
+,2017,2017
+,2016,2016
+,2015,2015
+,2014,2014
+,2013,2013
+,2012,2012
+,2011,2011
+,2010,2010
+,2009,2009
+,2008,2008
+,2007,2007
+,2006,2006
+,2005,2005
+,2004,2004
+,2003,2003
+,2002,2002
+,2001,2001
+,2000,2000
+,1999,1999
+,1998,1998
+,1997,1997
+,1996,1996
+,1995,1995
+,1994,1994
+,1993,1993
+,1992,1992
+,1991,1991
+,1990,1990
+,1989,1989
+,1988,1988
+,1987,1987
+,1986,1986
+,1985,1985
+,1984,1984
+,1983,1983
+,1982,1982
+,1981,1981
+,1980,1980
+,1979,1979
+,1978,1978
+,1977,1977
+,1976,1976
+,1975,1975
+,1974,1974
+,1973,1973
+,1972,1972
+,1971,1971
+,1970,1970
+,1969,1969
+,1968,1968
+,1967,1967
+,1966,1966
+,1965,1965
+,1964,1964
+,1963,1963
+,1962,1962
+,1961,1961
+,1960,1960
+,1959,1959
+,1957,1957
+,1956,1956
+,1955,1955
+,1954,1954
+,1953,1953
+,1952,1952
+,1951,1951
+,1950,1950
+,1949,Before 1950
+,,
+[HQH1aa]: QH6ay_1 value,,
+Values: 0-9999,,
+,,
+"[QH1b]: When you moved to your primary residence, how long did you expect to stay in this home?",,
+Values: 1-7,,
+,1,Less than 2 years
+,2,2-3 years
+,3,4-5 years
+,4,6-7 years
+,5,8-10 years
+,6,More than 10 years
+,7,Had no specific time frame in mind
+,,
+[QH1c]: How many more years do you expect to stay in this home as of today?,,
+Values: 1-6,,
+,1,Less than 2 years
+,2,2-3 years
+,3,4-5 years
+,4,6-7 years
+,5,8-10 years
+,6,More than 10 years
+,,
+[Q10_1]: Working full-time (for someone or self-employed) - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_2]: Working part-time (for someone or self-employed) - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+"[Q10_3]: Not working, but would like to work - What is your current employment situation?",,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_4]: Temporarily laid off - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_5]: On sick or other leave - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_6]: Permanently disabled or unable to work - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_7]: Retiree or early retiree - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+"[Q10_8]: Student, at school or in training - What is your current employment situation?",,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_9]: Homemaker - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q10_10]: Other (Please specify) - What is your current employment situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[QH2newb]: How did you acquire your primary residence?,,
+Values: 1-4,,
+,1,Financed with a mortgage
+,2,Cash purchase
+,3,Inherited/gift
+,4,Other. Please describe
+,,
+[QH2_1]: What was the purchase price of this home?,,
+Values: 0-100000000,,
+,,
+[QH2new_1]: How much was your down payment?,,
+Values: 0-100000000,,
+,,
+"QH3: Now, please think about the current and future value of your home, under the assumption that you don't make any investments in your home other than regular maintenance/repairs. What do you think your home would sell for:",,
+Values: 0-100000000,,
+,[QH3_1],today
+,[QH3_2],one year from today (in [pipe:MonthS] $ {HYear.r1.val})?
+,[QH3_3],five years from today (in [pipe:MonthS] $ {HYear.r2.val})?
+,,
+[QH3bnew]: What is the percent chance that you will put your primary residence up for sale in the next 12 months?,,
+Values: 0-100,,
+,,
+"QH4Bnew: What do you think is the percent chance that you will make any investments in your home (such as remodeling, additions, upgrades, landscaping, but not including regular maintenance and repairs) costing more than $5,000 total?",,
+Values: 0-100,,
+,[QH4Bnewr1],Over the next 12 months ([pipe:MonthS] $ {HYear.r0.val} to [pipe:MonthS] $ {HYear.r1.val})
+,[QH4Bnewr2],Over the next three years ([pipe:MonthS] $ {HYear.r0.val} to [pipe:MonthS] $ {HYear.r3.val})
+,,
+"[QH5]: Do you have any outstanding loans against the value of your home, including all mortgages, home equity loans, and home equity lines of credit?",,
+Values: 1-4,,
+,1,"Yes, mortgage(s) only"
+,2,"Yes, home equity loans/lines of credit only"
+,3,"Yes, both mortgage(s) and home equity loans/lines of credit"
+,4,No
+,,
+"[QH5a_1]: Approximately, what is the total amount of outstanding loans against your primary residence as of today, including all mortgages and home equity loans?",,
+Values: 0-100000000,,
+,,
+"[QH5c_1]: Approximately, how much do you pay per month in total on all outstanding loans against your primary residence (including all mortgages and home equity loans)?",,
+Values: 0-100000000,,
+,,
+"[QH5d]: During the past 12 months, did you miss two or more payments on any outstanding loans against your primary residence (including all mortgages and home equity loans)?",,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+QH5d2: Which of the following are reasons you missed two or more payments on loans against your home?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH5d2_1],Health issues/medical bills
+,[QH5d2_2],A disability
+,[QH5d2_3],Job loss/unemployment
+,[QH5d2_4],Reduction in income
+,[QH5d2_5],Death of a spouse
+,[QH5d2_6],Separation or divorce
+,[QH5d2_7],Increase in monthly mortgage payment due
+,[QH5d2_8],Decline in home value
+,[QH5d2_9],Accidentally forgot to pay
+,[QH5d2_10],To get lender to modify the loan
+,[QH5d2_11],Other (please specify)
+,,
+[QH5enew]: What do you think is the percent chance that over the next 12 months you will miss two or more payments on any outstanding loans against your home (including all mortgages and home equity loans)?,,
+Values: 0-100,,
+,,
+[Qh5l_1]: What is the percent chance that over the next 12 months you will enter foreclosure or lose your home through a repossession?,,
+Values: 0-100,,
+,,
+[QH5m2_1]: What is the current interest rate on your mortgage?,,
+Values: 0-999999999,,
+,,
+[QH6b]: What is the percent chance that over the next 12 months you will refinance the mortgage on your primary residence?,,
+Values: 0-100,,
+,,
+[QH6a0]: Have you ever refinanced your mortgage (on your current primary residence or an earlier one)?,,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+QH6am_1r1c1: When did you last refinance your mortgage?,,
+Values: 1-12,,
+,1,January
+,2,February
+,3,March
+,4,April
+,5,May
+,6,June
+,7,July
+,8,August
+,9,September
+,10,October
+,11,November
+,12,December
+,[QH6am_1r1c1],Month
+,,
+QH6ay_1r1c1: QH6ay_1 (Year),,
+Values: 1949-2023,,
+,1950,1950
+,1951,1951
+,1952,1952
+,1953,1953
+,1954,1954
+,1955,1955
+,1956,1956
+,1957,1957
+,1958,1958
+,1959,1959
+,1960,1960
+,1961,1961
+,1962,1962
+,1963,1963
+,1964,1964
+,1965,1965
+,1966,1966
+,1967,1967
+,1968,1968
+,1969,1969
+,1970,1970
+,1971,1971
+,1972,1972
+,1972,1973
+,1974,1974
+,1975,1975
+,1976,1976
+,1977,1977
+,1978,1978
+,1979,1979
+,1980,1980
+,1981,1981
+,1982,1982
+,1983,1983
+,1984,1984
+,1985,1985
+,1986,1986
+,1987,1987
+,1988,1988
+,1989,1989
+,1990,1990
+,1991,1991
+,1992,1992
+,1993,1993
+,1994,1994
+,1995,1995
+,1996,1996
+,1997,1997
+,1998,1998
+,1999,1999
+,2000,2000
+,2001,2001
+,2002,2002
+,2003,2003
+,2004,2004
+,2005,2005
+,2006,2006
+,2007,2007
+,2008,2008
+,2009,2009
+,2010,2010
+,2011,2011
+,2012,2012
+,2013,2013
+,2014,2014
+,2015,2015
+,2016,2016
+,2017,2017
+,2018,2018
+,2019,2019
+,2020,2020
+,2021,2021
+,2022,2022
+,2023,2023
+,1949,Before 1950
+,[QH6ay_1r1c1],Year
+,,
+"QH6a2: When you last refinanced, how did the terms of your mortgage change?",,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH6a2r1],The interest rate was lowered
+,[QH6a2r2],The balance on the mortgage increased (I cashed out some of the equity in my home)
+,[QH6a2r3],"The terms of the mortgage changed (for instance, changed from a 15-year to a 30-year mortgage, changed from an adjustable/floating rate mortgage to a fixed-rate mortgage or vice versa)"
+,[QH6a2r4],Other (please specify)
+,,
+QH6a2b: You indicated that you increased the balance on your mortgage when you last refinanced. What did you use this money for?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH6a2br1],To make renovations or improvements to the home
+,[QH6a2br2],"To help pay my other debt, such as credit card debt, auto loans, student loans, or medical bills"
+,[QH6a2br3],To make purchases unrelated to home improvements
+,[QH6a2br4],Put it into my savings or investments
+,[QH6a2br5],Other (please specify)
+,,
+"QH6c: If you do end up refinancing over the next 12 months, what would be your reasons for doing so?",,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH6cr1],"Lower the interest rate on my mortgage, and thus my monthly payment"
+,[QH6cr2],Increase the balance on my mortgage (cash out some of the equity in my home)
+,[QH6cr3],"Change my mortgage terms (for instance, change from a 15-year to a 30-year mortgage, change from an adjustable/floating rate mortgage to a fixed-rate mortgage or vice versa)"
+,[QH6cr4],Other (please specify)
+,[QH6cr5],I/we have no interest in refinancing over the next 12 months
+,,
+"[QH7_1]: What is the percent chance that over the next 12 months, you will apply for an additional loan on your primary residence?",,
+Values: 0-100,,
+,,
+"QH7b: If you do end up taking out an additional loan on your primary residence over the next 12 months, what would you use it for?",,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH7b_1],To make renovations or improvements to the home
+,[QH7b_2],"To help pay my other debt, such as credit card debt, auto loans, student loans, or medical bills"
+,[QH7b_3],To make purchases unrelated to home improvements
+,[QH7b_4],To put in a savings or investments account
+,[QH7b_5],Other (please specify)
+,,
+[QR2a_1]: How much is the total monthly rent for your home (regardless of whether you pay the whole amount yourself or you split it with others)?,,
+Values: 0-100000000,,
+,,
+[QR2anew]: Does this amount include some or all utilities?,,
+Values: 1-3,,
+,1,Includes some utilities
+,2,Includes all utilities
+,3,Does not include any utilities
+,,
+[QR2anew2]: Do you split your rent with anybody other than your spouse/partner?,,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+"[QR2anew2part1]: How many roommates/housemates, other than your spouse/partner?",,
+Values: 1-99,,
+,,
+[QR2anew2part2_1]: What is your share of the monthly rent in dollars?,,
+Values: 0-100000000,,
+,,
+QR2c: What do you think the total monthly rent for the home you are currently in will be:,,
+Values: 0-100000000,,
+,[QR2c_1],one year from today (in [pipe:MonthS] $ {HYear.r1.val})?
+,[QR2c_2],five years from today (in [pipe:MonthS] $ {HYear.r2.val})?
+,,
+[QR3]: Were you unable to make a rent payment over the past 12 months?,,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+QR3b: Which of the following are reasons you were unable to make a rent payment?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QR3b_1],Health issues/medical bills
+,[QR3b_2],A disability
+,[QR3b_3],Job loss/unemployment
+,[QR3b_4],Reduction in income
+,[QR3b_5],Death of a spouse
+,[QR3b_6],Separation or divorce
+,[QR3b_7],Increase in rent
+,[QR3b_8],Accidentally forgot to pay
+,[QR3b_9],Other (please specify)
+,,
+[QR4_1]: What do you think is the percent chance that over the next 12 months you will be unable to make a rent payment?,,
+Values: 0-100,,
+,,
+QR11a: What do you think is the percent chance that you will be evicted* from your primary residence,,
+Values: 0-100,,
+,[QR11ar1],Over the next 12 months (by [pipe:MonthS] $ {HYear.r1.val})?
+,[QR11ar2],Over the next three years (by [pipe:MonthS] $ {HYear.r3.val})?
+,,
+"[QR5_1]: If you wanted to buy a home today, do you think it would be easy or difficult for you to obtain a home mortgage?",,
+Values: 1-5,,
+,1,Very easy
+,2,Somewhat easy
+,3,Neither easy nor difficult
+,4,Somewhat difficult
+,5,Very difficult
+,,
+[QR7a]: Have you ever owned a home?,,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+"[QR8]: Assuming you had the financial resources to do so, would you like to own instead of rent your primary residence? By primary residence, we mean the place where you usually live.",,
+Values: 1-5,,
+,1,"Yes, would strongly prefer owning"
+,2,"Yes, would prefer owning"
+,3,Indifferent between owning and renting
+,4,"No, would prefer renting"
+,5,"No, would strongly prefer renting"
+,,
+[QR9_1]: What do you think is the percent chance that you will own a primary residence at some point in the future?,,
+Values: 0-100,,
+,,
+[QR9b]: At what point in the future do you think you will own a primary residence? Please provide us with your best guess.,,
+Values: 1-5,,
+,1,In less than 1 year
+,2,In 1-2 years
+,3,In 3-5 years
+,4,In 5-10 years
+,5,More than 10 years in the future
+,,
+QR12: Which of the following describes how changes in home prices over the last year have affected your housing investment plans?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QR12r1],My household still prefers to rent despite changes in house prices
+,[QR12r2],Recent changes in prices have accelerated my household’s search to purchase a home
+,[QR12r3],"My household wants to purchase a home, but is waiting until prices come down"
+,[QR12r4],"My household was previously planning to purchase a home, but now prefers to save or invest in other assets such as stocks"
+,[QR12r5],"My household was previously planning to purchase a home, but now renting is a better financial decision (i.e. renting is more affordable)"
+,,
+[Q5_1]: Assume that you applied for a 30-year fixed-rate mortgage today. What mortgage interest rate do you think you would qualify for?,,
+Values: 0-99999999,,
+,,
+[Q5dk_1]: No Answer,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,,
+[Q5b_1]: What do you think is the average interest rate (for all borrowers) on a new 30-year fixed-rate mortgage as of today?,,
+Values: 0-99999999,,
+,,
+Q5c: What do you think the average interest rate on a 30-year fixed-rate mortgage will be:,,
+Values: 0-99999999,,
+,[Q5cr1],one year from today (in [pipe:MonthS] $ {HYear.r1.val})?
+,[Q5cr2],three years from today (in [pipe:MonthS] $ {HYear.r3.val})?
+,,
+"Q5d: In the previous question, you said that you think the 30-year fixed mortgage rate will be % one year from today.What do you think is the percent chance that one year from today (in February ) the average interest rate on a 30-year fixed-rate mortgage will be…",,
+Values: 0-100,,
+,[Q5dr1],Lower than $ {Q5b.ival - 1}%?
+,[Q5dr2],Between $ {Q5b.ival - 1}% and $ {Q5b.ival}%?
+,[Q5dr3],Between $ {Q5b.ival}% and $ {Q5b.ival+2}%?
+,[Q5dr4],Higher than $ {Q5b.ival + 2}%?
+,,
+"[Q5f_1]: Compared to 12 months ago, do you think it is generally harder or easier these days for people to obtain a mortgage?",,
+Values: 1-5,,
+,1,Much harder
+,2,Somewhat harder
+,3,Equally easy/hard
+,4,Somewhat easier
+,5,Much easier
+,,
+"[Q5g_1]: Looking ahead, do you think that 12 months from now it will generally be harder or easier for people to obtain a mortgage than it is currently?",,
+Values: 1-5,,
+,1,Much harder
+,2,Somewhat harder
+,3,Equally easy/hard
+,4,Somewhat easier
+,5,Much easier
+,,
+"[Q5h_1]: And looking further into the future, do you think that three years from now it will generally be harder or easier for people to obtain a mortgage than it is currently?",,
+Values: 1-5,,
+,1,Much harder
+,2,Somewhat harder
+,3,Equally easy/hard
+,4,Somewhat easier
+,5,Much easier
+,,
+[Q5i_1]: Do you think that 12 months from now economic conditions in your town/city will be better or worse than they are currently?,,
+Values: 1-5,,
+,1,Much worse
+,2,Somewhat worse
+,3,Unchanged
+,4,Somewhat better
+,5,Much better
+,,
+"[Q5j_1]: And looking further into the future, do you think that three years from now economic conditions in your town/city will be better or worse than they are currently?",,
+Values: 1-5,,
+,1,Much worse
+,2,Somewhat worse
+,3,Unchanged
+,4,Somewhat better
+,5,Much better
+,,
+[Q6d_1]: We would now like you to think about your future moving plans. What is the percent chance that over the next 12 months (by [pipe: MonthS] ) you will move to a different primary residence?,,
+Values: 0-100,,
+,,
+"[Q6a_1]: And looking further into the future, what is the percent chance that over the next three years (by [pipe: MonthS] ) you will move to a different primary residence?",,
+Values: 0-100,,
+,,
+"[Q6b_1]: If you were to move to a different primary residence over the next three years, what is the percent chance that this home would be in your current county?",,
+Values: 0-100,,
+,,
+"[Q6c_1]: And if you were to move to a different primary residence over the next three years, what is the percent chance that you would buy (as opposed to rent) your new home?",,
+Values: 0-100,,
+,,
+"[Q7]: If someone had a large sum of money that they wanted to invest, would you say that relative to other possible financial investments, buying property in your zip code today is",,
+Values: 1-5,,
+,1,A very good investment
+,2,A somewhat good investment
+,3,Neither good nor bad as an investment
+,4,A somewhat bad investment
+,5,A very bad investment
+,,
+[Q14]: What would you say is your credit score?,,
+Values: 1-6,,
+,1,Below 620
+,2,620-679
+,3,680-719
+,4,720-760
+,5,Above 760
+,6,Don't know
+,,
+[HVersion2]: Randomly pick one version,,
+Values: 1-2,,
+,1,VersionA
+,2,VersionB
+,,
+HQ3b_Q3c1: Q3b1 and Q3c1 calculation,,
+Open text response,,
+,[HQ3b_Q3c1r1],0.8*Q1
+,[HQ3b_Q3c1r2],0.9*Q1
+,[HQ3b_Q3c1r3],0.95*Q1
+,[HQ3b_Q3c1r4],0.98*Q1
+,[HQ3b_Q3c1r5],1.02*Q1
+,[HQ3b_Q3c1r6],1.05*Q1
+,[HQ3b_Q3c1r7],1.1*Q1
+,[HQ3b_Q3c1r8],1.2*Q1
+,[HQ3b_Q3c1r9],1.4*Q1
+,,
+Q3b1: You estimated the current value of a typical home in your zip code to be $[pipe: Q1hiddencomma].What do you think is the percent chance that the value of such a home 12 months from today (in [pipe: MonthS] ) will be...,,
+Values: 0-100,,
+,[Q3b1r1],Less than $ {HQ3b_Q3c1.r1.val} dollars?
+,[Q3b1r2],Between $ {HQ3b_Q3c1.r1.val} and $ {HQ3b_Q3c1.r2.val} dollars?
+,[Q3b1r3],Between $ {HQ3b_Q3c1.r2.val} and $ {HQ3b_Q3c1.r3.val} dollars?
+,[Q3b1r4],Between $ {HQ3b_Q3c1.r3.val} and $ {HQ3b_Q3c1.r4.val} dollars?
+,[Q3b1r5],Between $ {HQ3b_Q3c1.r4.val} and [pipe: Q1hiddencomma] dollars?
+,[Q3b1r6],Between [pipe: Q1hiddencomma] and $ {HQ3b_Q3c1.r5.val} dollars?
+,[Q3b1r7],Between $ {HQ3b_Q3c1.r5.val} and $ {HQ3b_Q3c1.r6.val} dollars?
+,[Q3b1r8],Between $ {HQ3b_Q3c1.r6.val} and $ {HQ3b_Q3c1.r7.val} dollars?
+,[Q3b1r9],Between $ {HQ3b_Q3c1.r7.val} and $ {HQ3b_Q3c1.r8.val} dollars?
+,[Q3b1r10],More than $ {HQ3b_Q3c1.r8.val} dollars?
+,,
+Q3c1: You estimated the current value of a typical home in your zip code to be $[pipe: Q1hiddencomma].What do you think is the percent chance that the value of such a home 5 years from today (in [pipe: MonthS] ) will be...,,
+Values: 0-100,,
+,[Q3c1r1],Less than $ {HQ3b_Q3c1.r1.val} dollars?
+,[Q3c1r2],Between $ {HQ3b_Q3c1.r1.val} and $ {HQ3b_Q3c1.r2.val} dollars?
+,[Q3c1r3],Between $ {HQ3b_Q3c1.r2.val} and $ {HQ3b_Q3c1.r3.val} dollars?
+,[Q3c1r4],Between $ {HQ3b_Q3c1.r3.val} and $ {HQ3b_Q3c1.r4.val} dollars?
+,[Q3c1r5],Between $ {HQ3b_Q3c1.r4.val} and [pipe: Q1hiddencomma] dollars?
+,[Q3c1r6],Between [pipe: Q1hiddencomma] and $ {HQ3b_Q3c1.r5.val} dollars?
+,[Q3c1r7],Between $ {HQ3b_Q3c1.r5.val} and $ {HQ3b_Q3c1.r6.val} dollars?
+,[Q3c1r8],Between $ {HQ3b_Q3c1.r6.val} and $ {HQ3b_Q3c1.r7.val} dollars?
+,[Q3c1r9],Between $ {HQ3b_Q3c1.r7.val} and $ {HQ3b_Q3c1.r8.val} dollars?
+,[Q3c1r10],Between $ {HQ3b_Q3c1.r8.val} and $ {HQ3b_Q3c1.r9.val} dollars?
+,[Q3c1r11],More than $ {HQ3b_Q3c1.r9.val} dollars?
+,,
+QH5enew_b: Which of the following are reasons you expect to miss two or more payments on loans against your home over the next 12 months?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH5enew_br1],Health issues/medical bills
+,[QH5enew_br2],A disability
+,[QH5enew_br3],Job loss/unemployment
+,[QH5enew_br4],Reduction in income
+,[QH5enew_br5],Death of a spouse
+,[QH5enew_br6],Separation or divorce
+,[QH5enew_br7],Increase in monthly mortgage payment due
+,[QH5enew_br8],Decline in home value
+,[QH5enew_br9],Accidentally forgot to pay
+,[QH5enew_br10],To get lender to modify the loan
+,[QH5enew_br11],Other (please specify)
+,,
+[Q5e_new1]: How likely would you be to intentionally stop paying your mortgage if your house was worth less than you owed even if you could still afford to pay?,,
+Values: 0-100,,
+,,
+Q5e_new2: For what reasons would you continue paying your mortgage even if your house was worth less than you owed?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[Q5e_new2r1],I like where I live (house / neighborhood) and wouldn’t want to leave
+,[Q5e_new2r2],I consider it unethical not to pay if I am able
+,[Q5e_new2r3],Failing to pay would damage my credit score and I want to preserve future access to credit
+,[Q5e_new2r4],Moving would be too costly for me and my family
+,[Q5e_new2r5],My mortgage has a low interest rate and I want to keep it
+,[Q5e_new2r6],Other (please specify)
+,,
+[QH6b_3y]: What is the percent chance that over the next 3 years you will refinance the mortgage on your primary residence?,,
+Values: 0-100,,
+,,
+[QH6b_10y]: What is the percent chance that over the next 10 years you will refinance the mortgage on your primary residence?,,
+Values: 0-100,,
+,,
+[QH13a]: Imagine that a general economic slowdown was to result in a substantial loss of income for your household. In this situation would you consider drawing down some of your home equity/borrowing against your home to maintain your spending?,,
+Values: 1-2,,
+,1,Yes
+,2,No
+,,
+QH13b: Why wouldn’t you want to borrow against your home to maintain your spending in this situation?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QH13br1],I wouldn’t know how to borrow against my home
+,[QH13br2],I have enough liquid savings to maintain my spending
+,[QH13br3],I would rather reduce my spending than borrow against my home
+,[QH13br4],I would rather borrow on my credit cards to maintain my spending
+,[QH13br5],I would rather draw down or borrow against my retirement savings to maintain my spending
+,[QH13br6],I would rather borrow in other ways to maintain my spending
+,[QH13br7],Other (please explain)
+,,
+[QR10]: How many homes do you currently own?,,
+Values: 0-11,,
+,0,0
+,1,1
+,2,2
+,3,3
+,4,4
+,5,5
+,6,6
+,7,7
+,8,8
+,9,9
+,10,10
+,11,More than 10
+,,
+QR7dd: What do you use this/these additional residence(s) for?,,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[QR7ddr1],"As a vacation/second home (which may include renting it out part-time, including AirBnB/Vrbo etc.)"
+,[QR7ddr2],"As an investment property (to rent it out full-time, or to sell at a higher price later, including AirBnB/Vrbo etc.)"
+,[QR7ddr3],As residence for a family member or other associated person
+,[QR7ddr4],Other (please specify)
+,,
+"[Q6a_lock]: Assume now that if you were to move and buy a different home, you could keep the same interest rate as your current mortgage. In this scenario, what is the percent chance that over the next three years (by [pipe: MonthS] ) you would move to a different primary residence?",,
+Values: 0-100,,
+,,
+"Q6g: Which of the following are factors influencing the likelihood you would stay in your current primary residence, versus move to a new primary residence?",,
+Values: 0-1,,
+,0,Unchecked
+,1,Checked
+,[Q6gr1],Home prices or rental prices
+,[Q6gr2],Mortgage rates
+,[Q6gr3],Employment opportunities (including job flexibility or job loss)
+,[Q6gr4],Size of home (e.g. number of rooms or number of members in household)
+,[Q6gr5],Location of residence
+,[Q6gr6],Quality of school district
+,[Q6gr9],Other (please specify)
