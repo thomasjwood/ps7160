@@ -8,7 +8,7 @@ Raw-URL reads only work for files under 100 MB.
 
 | folder | what | coverage |
 |---|---|---|
-| `anes` | ANES cumulative file, 2024 time series, 2016-2020-2024 panel merged file (May 2026 release, .sav and .rds), 2018 pilot, 2012 turnout extract; 2008-2009 panel and 2020 Social Media Study from the ARDA (`anes/arda_manifest.tsv`) | 1948-2024 |
+| `anes` | ANES cumulative file, 2024 time series, 2020 time series (Feb 2022 release, labelled `.rds` with user guide/codebook), 2016-2020-2024 panel merged file (May 2026 release, .sav and .rds), 2018 pilot, 2012 turnout extract; 2008-2009 panel and 2020 Social Media Study from the ARDA (`anes/arda_manifest.tsv`) | 1948-2024 |
 | `cces` | CES common content 2018, 2020, 2022, 2024 (validated vote), 2023 and 2025 (labelled, with questionnaires), older cumulative files, and the CES cumulative file 2006-2025 (`ces_cumulative_2006_2025.rds`) with guides | 2006-2025 |
 | `cmps` | Collaborative Multiracial Post-election Survey | 2008-2020 |
 | `vsg` | Democracy Fund VOTER Survey panel | 2011-2020 |
@@ -104,6 +104,7 @@ Raw-URL reads only work for files under 100 MB.
 | `sca` | Michigan Surveys of Consumers microdata | 1978-2026 |
 | `fedres_scf` | Survey of Consumer Finances full public data (five implicates, labelled) for 2022 and 2025; 2025 summary extract | 2022-2025 |
 | `fanniemae_hspi` | Fannie Mae National Housing Survey | 2016-2017 |
+| `household_pulse` | Census Household Pulse Survey (weeks 1-63, Apr 2020-Oct 2023; 2024 cycles 1-9 plus October and December 2024) and its HTOPS successor (2025-2026): one labelled `.rds` per wave (`pulse_<year>_wk<nn>`, `pulse_2024_cycle<nn>`, `pulse_<year>_<mm>`; variable labels = question wording or Census label, value labels from the Census dictionaries), Census data dictionaries in `dictionaries/`, `manifest.csv` (rows, columns, source zips), prep script. Census's supplemental files (Oct and Dec 2024, Feb 2025) are merged into their wave on `SCRAMID`. Replicate weights are not included: they are in each wave's Census zip (URL in the manifest), joined on `SCRAM`/`SCRAMID`. 2020 weeks 1-12 have `HWEIGHT` merged in from Census's separate household-weight release | 2020-2026 |
 | `atus` | American Time Use Survey multi-year respondent, activity summary, roster and activity (episode-level, `atusact_0325.rds`) files (2003-2024 and 2003-2025 releases) | 2003-2025 |
 | `oecd_trust` | OECD Trust Survey | 2021-2025 |
 | `wvs` | World Values Survey wave 7 and time series | 1981-2022 |
