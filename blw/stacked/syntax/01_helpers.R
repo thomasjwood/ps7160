@@ -288,7 +288,15 @@ ORDER_P30 <- c("judiciary_check", "judiciary_check_scotus", "judiciary_check_lwr
                "participation", "funds_transparent", "contributions", "opinions", "common_und",
                "compromise", "candidates_disclose", "gov_stats", "concede_defeat", "military_neutral",
                "use_military")
-stopifnot(all(c(ORDER_YG30, ORDER_STD35, setdiff(ORDER_P28, "COURT"), ORDER_P30) %in% blw_items$key))
+# Wave 31 (Nov 2026), public statements_US_1..17 and expert PERF_1..17: a 17-item subset in one
+# shared order. Source: BLW's codebook CSVs (w31-november-2026-{public,expert}-codebook.csv), which
+# give each variable's full statement. The expert instrument PDF prints the grid in randomized
+# display order, so it does not give the variable order.
+ORDER_W31 <- c("foreign_influence", "ban_ideology", "voting_rights", "votes_impact", "election_fraud",
+               "districts", "concede_defeat", "expand_executive", "legislature_check", "judiciary_check_lwr",
+               "judiciary_check_scotus", "free_speech", "candidates_disclose", "participation",
+               "funds_transparent", "contributions", "patriotism")
+stopifnot(all(c(ORDER_YG30, ORDER_STD35, setdiff(ORDER_P28, "COURT"), ORDER_P30, ORDER_W31) %in% blw_items$key))
 
 # Battery index specs: (survey, wave, battery, regex with one capture = position, order, provenance)
 # `role = "map"` defines the mapping; `role = "check"` only verifies labelled waves.
@@ -314,6 +322,7 @@ battery_specs <- tribble(
   "public",  28,  "perf", "^statements_US_(\\d+)$",       list(ORDER_P28),     "map",   "DART0057_w3-1.pdf",
   "public",  28,  "imp",  "^imp_items_(\\d+)$",           list(ORDER_P28),     "map",   "DART0057_w3-1.pdf",
   "public",  30,  "perf", "^statements_US_(\\d+)$",       list(ORDER_P30),     "map",   "wave-30-public-survey-instrument-v10.pdf",
+  "public",  31,  "perf", "^statements_US_(\\d+)$",       list(ORDER_W31),     "map",   "w31-november-2026-public-codebook.csv",
   "expert",   9,  "perf", "^Q158_(\\d+)$",                list(ORDER_STD35),   "map",   "labels (truncated) + BLW base order",
   "expert",  10,  "perf", "^Q158_(\\d+)$",                list(ORDER_STD35),   "map",   "labels (truncated) + BLW base order",
   "expert",  14,  "perf", "^Q2_6_(\\d+)$",                list(ORDER_STD35),   "map",   "labels (truncated) + BLW base order",
@@ -330,5 +339,6 @@ battery_specs <- tribble(
   "expert",  24,  "perf", "^PERF_(\\d+)$",                list(ORDER_STD35),   "map",   "BLW_wave_24_experts.pdf",
   "expert",  25,  "perf", "^PERF_(\\d+)$",                list(ORDER_STD35),   "map",   "expert_instrument_w25.pdf",
   "expert",  26,  "perf", "^PERF_(\\d+)$",                list(ORDER_STD35),   "map",   "BLW_wave_26_experts.pdf",
-  "expert",  27,  "perf", "^PERF_now_(\\d+)$",            list(ORDER_STD35),   "map",   "BLW_wave_27_experts.pdf"
+  "expert",  27,  "perf", "^PERF_now_(\\d+)$",            list(ORDER_STD35),   "map",   "BLW_wave_27_experts.pdf",
+  "expert",  31,  "perf", "^PERF_(\\d+)$",                list(ORDER_W31),     "map",   "w31-november-2026-expert-codebook.csv"
 )

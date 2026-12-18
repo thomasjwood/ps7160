@@ -6,7 +6,7 @@
 # =============================================================================
 suppressPackageStartupMessages(library(tidyverse))
 out <- "docs/source_variable_inventory"; dir.create(out, showWarnings = FALSE, recursive = TRUE)
-raw_dir <- if (file.exists("raw/public_wave30.rds")) "raw" else ".."
+raw_dir <- if (file.exists("raw/public_wave31.rds")) "raw" else ".."
 fs <- list.files(raw_dir, "^(public|expert)_wave[0-9]+[.]rds$|^expert_waves1_to_7[.]rds$")
 for (f in fs) {
   d <- readRDS(file.path(raw_dir, f))

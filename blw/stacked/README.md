@@ -4,11 +4,11 @@ Every Bright Line Watch (BLW) wave in `ps7160/blw`, harmonized into one file per
 
 | File | Rows | Columns | Waves |
 |---|---|---|---|
-| `data/blw_public_stacked_w03-30.rds` / `.dta` | 69,277 | 127 | 3–10, 12–30 (YouGov national samples) |
-| `data/blw_expert_stacked_w01-30.rds` / `.dta` | 21,889 | 96 | 1–30 (political scientists) |
-| `data/blw_battery_long_w01-30.rds` | 1,015,124 | 17 | PERF and IMP answers, one row per respondent × item, both surveys |
+| `data/blw_public_stacked_w03-31.rds` / `.dta` | 72,027 | 127 | 3–10, 12–31 (YouGov national samples) |
+| `data/blw_expert_stacked_w01-31.rds` / `.dta` | 22,275 | 96 | 1–31 (political scientists) |
+| `data/blw_battery_long_w01-31.rds` | 1,028,396 | 17 | PERF and IMP answers, one row per respondent × item, both surveys |
 
-Each file name carries the waves it covers (`_w03-30`), so a rebuild after new waves writes new files next to the old ones. BLW numbers waves the same way in both surveys. Waves 1, 2 and 11 were expert-only.
+Each file name carries the waves it covers (`_w03-31`), so a rebuild after new waves writes new files next to the old ones (the `_w03-30` / `_w01-30` files from the previous build are still here). BLW numbers waves the same way in both surveys. Waves 1, 2 and 11 were expert-only.
 
 Source: brightlinewatch.org/survey-data-and-replication-material/, mirrored at github.com/thomasjwood/ps7160/tree/master/blw.
 
@@ -16,8 +16,8 @@ Source: brightlinewatch.org/survey-data-and-replication-material/, mirrored at g
 
 ```r
 library(haven); library(dplyr)
-pub <- readRDS("data/blw_public_stacked_w03-30.rds")
-exp <- readRDS("data/blw_expert_stacked_w01-30.rds")
+pub <- readRDS("data/blw_public_stacked_w03-31.rds")
+exp <- readRDS("data/blw_expert_stacked_w01-31.rds")
 
 pub |> group_by(wave_label) |> summarise(fraud = weighted.mean(perf_election_fraud, weight, na.rm = TRUE))
 attr(pub$perf_election_fraud, "wording")      # full statement text
@@ -25,13 +25,13 @@ as_factor(pub$pid7)                            # labelled -> factor
 na_tag(pub$perf_misconduct) %in% "s"           # who answered "Not sure"
 ```
 
-In Stata, `use data/blw_public_stacked_w03-30.dta`. Value labels are attached, and "Not sure" is stored as `.s`.
+In Stata, `use data/blw_public_stacked_w03-31.dta`. Value labels are attached, and "Not sure" is stored as `.s`.
 
 ## What's in each file
 
 **Both surveys**
 - `survey`, `wave`, `wave_label` ("Wave 23 (Nov 2024)"), `field_start`, `field_end`, `field_date`
-- `resp_id`: respondent ID, complete and unique within every wave
+- `resp_id`: respondent ID, complete and unique within every wave except wave 31, whose files ship no ID (`resp_id` is `NA`; use `source_row`)
 - `rating_USA`: how democratic the U.S. is today, 0–100
 - `perf_<key>`: performance battery ("How well do the following statements describe the United States as of today?"). 1 = does not meet the standard, 2 = partly meets, 3 = mostly meets, 4 = fully meets. "Not sure" is `NA`, tagged `"s"`. It drops out of means but stays recoverable.
 - `imp_<key>`: importance battery ("How important are these characteristics for democratic government?"). 1 = not relevant, 2 = beneficial, 3 = important, 4 = essential.
@@ -43,7 +43,7 @@ In Stata, `use data/blw_public_stacked_w03-30.dta`. Value labels are attached, a
 - Ideology: `ideo7` (higher = more conservative; recoded from BLW's reversed coding), `ideo5`
 - Demographics: `birthyr`, `age`, `age4`, `gender`, `educ7`, `educ6`, `educ4`, `race8`, `ethnicity`, `hispanic`, `race5`, `faminc`, `income5`, `state_fips`, `state_abb`, `region`
 - Politics: `votereg`, `newsint`, `polinterest`, `presvote16`, `presvote20`, `presvote24`
-- `approve_pres`: job approval of the sitting president (Trump in waves 3–13 and 24–30, Biden in waves 14–23), with `approve_pres_who`
+- `approve_pres`: job approval of the sitting president (Trump in waves 3–13 and 24–31, Biden in waves 14–23), with `approve_pres_who`
 - Religion and household: `religpew`, `pew_churatd`, `pew_bornagain`, `pew_religimp`, `pew_prayer`, `marstat`, `employ`, `child18`, `ownhome`
 
 **Expert only**
@@ -53,7 +53,7 @@ Every column has a variable label. Every coded column has value labels. Every it
 
 ## Items
 
-There are 40 democratic principles, listed in `docs/blw_item_dictionary_w01-30.csv` with key, short label, family and full wording. Twenty-eight PERF items appear in 20 or more waves of each survey. Newer items start later:
+There are 40 democratic principles, listed in `docs/blw_item_dictionary_w01-31.csv` with key, short label, family and full wording. Twenty-eight PERF items appear in 20 or more waves of each survey. Newer items start later:
 - `gov_stats`: Oct 2019
 - `equal_enforce`, `concede_defeat`: Oct 2020
 - `org_pressure`: 2025
@@ -74,13 +74,13 @@ Item order and naming change from wave to wave. Some examples: `perf_misconduct`
 2. **Grid position**, read from BLW's questionnaires (kept in `questionnaires/`). Three orders are in use:
    - a YouGov order for public waves 16–23
    - a base order used by every Qualtrics expert instrument and by public waves 24–27
-   - wave-specific orders for public waves 28 and 30
+   - wave-specific orders for public waves 28 and 30, and a 17-item order shared by both wave 31 files (from BLW's wave 31 codebook CSVs; the expert PDF prints the grid in randomized display order)
 
    They are coded in `syntax/01_helpers.R`, with the PDF each one came from.
 3. **Variable labels**, matched to the dictionary by keyword, or by prefix where Stata cut the label at 80 characters.
 
 Checks, all reproduced by `syntax/03_checks.R`:
-- All 1,058 labelled source variables that were also mapped by position agree with their labels. There are 0 disagreements.
+- All 1,091 labelled source variables that were also mapped by position agree with their labels. There are 0 disagreements.
 - Every non-missing source value was placed on a code. There are 0 unmatched values.
 - Each wave's item-mean profile correlates .88–.99 with the previous wave's.
 - As a substantive check, Republicans' rating of election integrity drops from 2.2 to 1.8 after the 2020 election and recovers after the 2024 election. Democrats' rating of press freedom falls in 2025, including in waves mapped only from questionnaires.
@@ -92,14 +92,15 @@ Checks, all reproduced by `syntax/03_checks.R`:
 - Expert wave 23's questionnaire PDF is a scanned image. Its item order is inferred from waves 22 and 24, which use the same variable names and length. Its item means line up with both neighbours (r = .96 and .88).
 - Public waves 18, 24 and 28 have no `caseid`. Their own-wave YouGov IDs (`caseid_DART0049_W3`, `caseid_w9`, `caseid_DART0057_W3`) are used instead.
 - Expert waves 29–30 have no response ID, so `resp_id` = `luthid`. Expert wave 30 has no timestamps, so `field_start` is set to 2026-10-01 from the instrument date.
+- Wave 31 (Nov 2026) ships with no respondent ID and no timestamps in either file, so `resp_id` is `NA`. The public file has no demographics beyond party, ideology (`ideo5`), recalled vote, registration and news interest. The expert file has no `luthid`, field or position. Public field dates come from YouGov's codebook (Nov 16–30, 2026). Expert `field_start` is set to 2026-11-01 because BLW names the file "November 2026". Each public respondent rated 4 of the 17 PERF items, and each expert rated 6. The expert item `reform_threat_4` is empty in BLW's release.
 - Public wave 28's first grid row was piped: "The judiciary / The Supreme Court / Lower courts is able to…". Answers are split across the three judiciary items using `limit_executive_power_text`.
 - Expert wave 20 asked the battery in two random half-forms (`Q2_6_a_*`, `Q2_6_b_*`); these are combined. Expert wave 17 asked `rating_USA` under two slider defaults (`rusa_d50_now_1`, `rusa_dblank_now_1`); these are combined too.
 
 ## Docs
 
-- `docs/codebook_public_w03-30.csv`, `docs/codebook_expert_w01-30.csv`: every variable with its label, wording, value codes, n, the waves it appears in, and the source variable in each wave
-- `docs/blw_battery_crosswalk_w01-30.csv`: one row per source battery variable, giving its target, method (name / grid position / label), provenance, and label check
-- `docs/blw_waves_w01-30.csv`: one row per survey × wave, with field dates, n, item counts, mean `rating_USA` and notes
+- `docs/codebook_public_w03-31.csv`, `docs/codebook_expert_w01-31.csv`: every variable with its label, wording, value codes, n, the waves it appears in, and the source variable in each wave
+- `docs/blw_battery_crosswalk_w01-31.csv`: one row per source battery variable, giving its target, method (name / grid position / label), provenance, and label check
+- `docs/blw_waves_w01-31.csv`: one row per survey × wave, with field dates, n, item counts, mean `rating_USA` and notes
 - `build/qa_*.csv`, `build/build_log.txt`: check output from the last build (overwritten each run)
 - `docs/source_variable_inventory/`: every variable in every source file, with storage type, n, label and values. Start here to add wave-specific items.
 

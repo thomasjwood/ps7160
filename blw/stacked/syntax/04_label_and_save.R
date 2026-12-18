@@ -52,7 +52,7 @@ var_labels <- c(
   rating_USA = "How democratic is the U.S. today? (0 = least, 100 = most democratic)",
   pid3 = "Party ID (3 categories)", pid7 = "Party ID (7-point; higher = more Republican)",
   pid3_lean = "Party ID with leaners (from pid7)",
-  ideo7 = "Ideology (7-point; higher = more conservative)", ideo5 = "Ideology (5-point; wave 9 and 25 only)",
+  ideo7 = "Ideology (7-point; higher = more conservative)", ideo5 = "Ideology (5-point; waves 9, 25 and 31 only)",
   birthyr = "Birth year", age = "Age in years (field year - birth year)", age4 = "Age group",
   gender = "Gender", educ7 = "Education (7 categories)", educ6 = "Education (YouGov 6 categories)",
   educ4 = "Education (4 categories)", race8 = "Race (YouGov 8 categories)",
@@ -119,8 +119,8 @@ ds_note <- function(sv) paste0(
   "PERF items: 1 = does not meet ... 4 = fully meets the standard; 'Not sure' is NA tagged 's' (haven::na_tag). ",
   "IMP items: 1 = not relevant ... 4 = essential. Item wording varies slightly across waves; see docs/codebook_<survey>_<waves>.csv ",
   "and docs/blw_battery_crosswalk_<waves>.csv for the source variable behind every value.")
-attr(public, "label") <- "Bright Line Watch public surveys (YouGov), stacked waves 3-30"
-attr(expert, "label") <- "Bright Line Watch expert surveys (political scientists), stacked waves 1-30"
+attr(public, "label") <- sprintf("Bright Line Watch public surveys (YouGov), stacked waves %d-%d", min(public$wave), max(public$wave))
+attr(expert, "label") <- sprintf("Bright Line Watch expert surveys (political scientists), stacked waves %d-%d", min(expert$wave), max(expert$wave))
 attr(public, "notes") <- ds_note("public"); attr(expert, "notes") <- ds_note("expert")
 
 # ---- long (respondent x item) file -------------------------------------------
@@ -158,6 +158,8 @@ waves$notes <- case_when(
   waves$survey == "expert" & waves$wave == 23 ~ "Item order inferred (instrument PDF is a scanned image); matches waves 22/24 and item means",
   waves$survey == "expert" & waves$wave == 30 ~ "No timestamps in source file; field_start set to 2026-10-01 (instrument dated Oct 2026)",
   waves$survey == "expert" & waves$wave %in% 29:30 ~ "No response ID in source file; resp_id = panel ID (luthid)",
+  waves$survey == "expert" & waves$wave == 31 ~ "No response ID, panel ID, timestamps, field or position in source file; field_start set to 2026-11-01 (BLW file named November 2026); each expert rated 6 of the 17 PERF items",
+  waves$survey == "public" & waves$wave == 31 ~ "No caseid, timestamps or demographics in source file; field dates from YouGov codebook (Nov 16-30, 2026); each respondent rated 4 of the 17 PERF items (2 from items 1-7, 2 from 8-17; PERF_groupA/B)",
   waves$survey == "public" & waves$wave == 28 ~ "First grid row piped judiciary / Supreme Court / lower courts (limit_executive_power_text)",
   waves$survey == "public" & waves$wave == 18 ~ "Post-election wave: battery and profile items carry _post suffix in source",
   TRUE ~ "")

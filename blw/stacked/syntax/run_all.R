@@ -8,7 +8,7 @@
 # (syntax/05_download_raw.R fetches them).
 # =============================================================================
 t0 <- Sys.time()
-if (!file.exists("raw/public_wave30.rds") && !file.exists("../public_wave30.rds")) source("syntax/05_download_raw.R")
+if (!file.exists("raw/public_wave31.rds") && !file.exists("../public_wave31.rds")) source("syntax/05_download_raw.R")
 source("syntax/02_build_stacked.R")   # harmonize every wave, build crosswalk
 source("syntax/03_checks.R")          # QA: crosswalk vs labels, unmatched values, item profiles
 source("syntax/04_label_and_save.R")  # labels, codebooks, .rds/.dta export

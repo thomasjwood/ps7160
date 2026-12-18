@@ -14,7 +14,7 @@ source("syntax/01_helpers.R")
 
 # per-wave source files: raw/ in a standalone copy, or the parent folder when this
 # lives at ps7160/blw/stacked/ next to the original .rds files
-raw_dir <- if (file.exists("raw/public_wave30.rds")) "raw" else ".."
+raw_dir <- if (file.exists("raw/public_wave31.rds")) "raw" else ".."
 for (dd in c("data", "docs", "build")) dir.create(dd, showWarnings = FALSE)
 
 # ---- 1. which file holds which wave ------------------------------------------
@@ -28,8 +28,8 @@ for (dd in c("data", "docs", "build")) dir.create(dd, showWarnings = FALSE)
 #  * The *_waves1_to_N / *_waves3_to_N files are BLW's earlier cumulative files and
 #    duplicate the single-wave files (used here only for expert wave 7).
 wave_files <- bind_rows(
-  tibble(survey = "public", wave = c(3:10, 12:30)) |> mutate(file = paste0("public_wave", wave, ".rds")),
-  tibble(survey = "expert", wave = 1:30) |> mutate(file = if_else(wave == 7, "expert_waves1_to_7.rds", paste0("expert_wave", wave, ".rds")))
+  tibble(survey = "public", wave = c(3:10, 12:31)) |> mutate(file = paste0("public_wave", wave, ".rds")),
+  tibble(survey = "expert", wave = 1:31) |> mutate(file = if_else(wave == 7, "expert_waves1_to_7.rds", paste0("expert_wave", wave, ".rds")))
 )
 
 read_wave <- function(survey, wave, file) {
@@ -154,7 +154,8 @@ build_public_core <- function(d, wave) {
   start <- parse_dt(g("starttime", "start_date", "start")); end <- parse_dt(g("endtime", "end_date", "end"))
   out <- tibble(
     # waves 18/24/28 have no `caseid`; their own-wave YouGov id sits under the project code
-    # (complete and unique in each file; the other caseid_* columns are recontact links)
+    # (complete and unique in each file; the other caseid_* columns are recontact links).
+    # Wave 31 ships no respondent id at all, so resp_id is NA there (use source_row).
     resp_id     = as.character(g("caseid", "caseid_DART0049_W3", "caseid_w9", "caseid_DART0057_W3") %||% rep(NA, n)),
     weight      = as.numeric(g("weight", "wt") %||% na_vec(n)),
     start_time  = start %||% as.POSIXct(rep(NA, n)),
@@ -194,7 +195,7 @@ build_public_core <- function(d, wave) {
   out$educ7 <- if (!is.null(e7)) recode_scheme(e7, S$educ7, "educ7", num_valid = 1:7) else if (e_is7) recode_scheme(e, S$educ7, "educ7") else na_vec(n)
   out$educ6 <- if (!is.null(e) && !e_is7) recode_scheme(e, S$educ6, "educ6", num_valid = 1:6) else na_vec(n)
 
-  # sitting-president job approval (Trump: waves 3-13 and 24-30; Biden: waves 14-23)
+  # sitting-president job approval (Trump: waves 3-13 and 24-31; Biden: waves 14-23)
   pres_var <- if (wave <= 13) c("approve_trmp", "approve_trump") else if (wave <= 23) c("approve_biden", "approve_Biden")
               else c("approve_Trump_second_term", "trump_appr", "approve_trump")
   out$approve_pres     <- r(g(pres_var), "approve", "approve_pres", num_valid = 1:4)
@@ -216,7 +217,8 @@ build_expert_core <- function(d, wave) {
   fld <- find_by_values(d, c("^american", "^comparative")); fld_src <- .ctx$var
   occ <- find_by_values(d, c("faculty", "^adjunct|^post-?doc")); occ_src <- .ctx$var
   tibble(
-    # waves 29-30 ship only the panel identifier (luthid); it doubles as the respondent id there
+    # waves 29-30 ship only the panel identifier (luthid); it doubles as the respondent id there.
+    # Wave 31 ships neither, so resp_id and panel_id are NA there (use source_row).
     resp_id      = as.character(g("ResponseId", "responseid", "record_id", "recordID", "caseid", "response_id", "luthid") %||% rep(NA, n)),
     panel_id     = as.character(g("LuthID", "luth_id", "luthid") %||% rep(NA, n)),
     start_time   = parse_dt(g("StartDate", "startdate", "start", "start_date")) %||% as.POSIXct(rep(NA, n)),
@@ -272,6 +274,12 @@ expert <- bind_rows(stacked$expert) |> finalize_common()
 
 # expert wave 30 file has no timestamps; BLW fielded it in October 2026 (instrument dated Oct 2026)
 expert <- expert |> mutate(field_start = if_else(wave == 30 & is.na(field_start), as.Date("2026-10-01"), field_start))
+# wave 31 files have no timestamps. Public: YouGov's field period, Nov 16-30 2026
+# (wave-31-public-survey-codebook.pdf). Expert: BLW names the file "november-2026"; the
+# instrument carries no date, so field_start is set to 2026-11-01 as for wave 30.
+public <- public |> mutate(field_start = if_else(wave == 31 & is.na(field_start), as.Date("2026-11-16"), field_start),
+                           field_end   = if_else(wave == 31 & is.na(field_end),   as.Date("2026-11-30"), field_end))
+expert <- expert |> mutate(field_start = if_else(wave == 31 & is.na(field_start), as.Date("2026-11-01"), field_start))
 
 public <- public |>
   mutate(

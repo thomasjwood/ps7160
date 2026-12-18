@@ -120,8 +120,8 @@ blw_match_order <- function(txt) {
 blw_match_label <- function(lab) {
   purrr::map_chr(lab, \(l) {
     if (is.na(l) || !nzchar(l)) return(NA_character_)
-    # strip the question preamble: "How well do ... today? - ", "PERF items -- ", "Statements - " ...
-    stem <- stringr::str_remove(l, "^.*(\\?\\s*-+|--|^Statements\\s*-|^Importance\\s*-|^Democracy\\s*-|^Description\\s*-)\\s*")
+    # strip the question preamble: "How well do ... today? - ", "PERF items -- ", "Statements - ", "PERF - " (expert wave 31) ...
+    stem <- stringr::str_remove(l, "^.*(\\?\\s*-+|--|^Statements\\s*-|^Importance\\s*-|^Democracy\\s*-|^Description\\s*-|^PERF\\s*-)\\s*")
     k <- blw_items$key[stringr::str_detect(stem, stringr::regex(blw_items$rx, ignore_case = TRUE))]
     if (all(c("districts", "districts_state") %in% k)) k <- "districts_state"
     if (length(k) == 0) {

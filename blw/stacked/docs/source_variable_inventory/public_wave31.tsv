@@ -1,0 +1,148 @@
+var	class	n	label	values
+weight	numeric	2750	Weight	[1927 uniq] 1.26403020926808 | 0.897633116261334 | 0.516189450954487 | 0.909394146793045 | 1.24625600490753 | 0.999535227608428 | 1.91701630673489 | 2.11478686320318
+DART0057_W5_recontact	haven_labelled	1969	DART0057_W5 clean completes for recontact	1=DART0057_W5 clean complete
+rating_treat	haven_labelled	2750	Year to show in Rating of US in future - treatment	1=2027 | 2=2032 | 8=skipped | 9=not asked
+PERF_groupA	character	2750	PERF_groupA	[42 uniq] [7, 1] | [4, 2] | [4, 7] | [2, 7] | [5, 7] | [4, 1] | [2, 6] | [3, 1]
+PERF_groupB	character	2750	PERF_groupB	[90 uniq] [11, 9] | [9, 13] | [12, 16] | [12, 17] | [16, 14] | [9, 14] | [12, 11] | [17, 13]
+access_admin_version_treat	haven_labelled	2750	Confidence in election question	1=Access | 2=Administrator | 8=skipped | 9=not asked
+access_confidence_wording_treat	haven_labelled	2750	Wording for Confidence in eligible voters' access question choice 3	1=Not too confident | 2=Not very confident | 8=skipped | 9=not asked
+frequency_scale_version_treat	haven_labelled	2750	Frequency Scale Treatment	1=six_point | 2=seven_point | 8=skipped | 9=not asked
+politicalSystems_treat	haven_labelled	2750	Treatment for Political Systems Questions	1=Combined | 2=Separate | 8=skipped | 9=not asked
+reformStrat_treat	haven_labelled	2750	Reform Strategies Treatment	1=Redistricting commissions | 2=National popular vote | 3=Eliminate filibuster | 8=skipped | 9=not asked
+rating_USA	numeric	2750	Rating of how democratic US political system is	[101 uniq] 54 | 100 | 29 | 91 | 80 | 24 | 50 | 41
+future_rating_USA	numeric	2750	Rating of US under different future scenarios	[101 uniq] 42 | 100 | 21 | 91 | 80 | 7 | 50 | 70
+regime_type	haven_labelled	2750	Regime Type	1=A system with free and fair elections and strong checks on those in power | 2=A system with free and fair elections but only moderate checks on those in power | 3=A system with unfair, tilted elections and weak checks on those in power | 4=A system in which those in power can't be voted out and...
+statements_US_1	haven_labelled	799	PERF Items - How well do statements describe USA -- Elections are free from fore	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_2	haven_labelled	770	PERF Items - How well do statements describe USA -- Parties and candidates are n	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_3	haven_labelled	802	PERF Items - How well do statements describe USA -- All adult citizens have equa	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_4	haven_labelled	805	PERF Items - How well do statements describe USA -- All votes have equal impact	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_5	haven_labelled	790	PERF Items - How well do statements describe USA -- Elections are conducted, bal	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_6	haven_labelled	771	PERF Items - How well do statements describe USA -- The geographic boundaries of	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_7	haven_labelled	762	PERF Items - How well do statements describe USA -- Politicians who lose free an	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_8	haven_labelled	532	PERF Items - How well do statements describe USA -- Executive authority cannot b	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_9	haven_labelled	601	PERF Items - How well do statements describe USA -- The legislature is able to e	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_10	haven_labelled	565	PERF Items - How well do statements describe USA -- Lower courts are able to eff	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_11	haven_labelled	560	PERF Items - How well do statements describe USA -- The Supreme Court is able to	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_12	haven_labelled	530	PERF Items - How well do statements describe USA -- Government protects individu	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_13	haven_labelled	538	PERF Items - How well do statements describe USA -- Citizens have access to info	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_14	haven_labelled	557	PERF Items - How well do statements describe USA -- Voter participation in elect	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_15	haven_labelled	534	PERF Items - How well do statements describe USA -- Information about the source	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_16	haven_labelled	533	PERF Items - How well do statements describe USA -- Public policy is not determi	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+statements_US_17	haven_labelled	549	PERF Items - How well do statements describe USA -- Political competition occurs	1=The U.S. does not meet this standard | 2=The U.S. partly meets this standard | 3=The U.S. mostly meets this standard | 4=The U.S. fully meets this standard | 5=Not sure | 8=skipped | 9=not asked
+elect_conf	haven_labelled	2750	Election Confidence - Nationwide Vote-Count Confidence	1=Very confident | 2=Somewhat confident | 3=Not very confident | 4=Not at all confident | 8=skipped | 9=not asked
+elec_turnout	haven_labelled	2750	Election Turnout	1=I did not vote in the election this November | 2=I thought about voting this time, but didn't | 3=I usually vote, but didn't this time | 4=I am sure I voted | 8=skipped | 9=not asked
+ownVote_conf	haven_labelled	2069	Own-vote Confidence	1=Very confident | 2=Somewhat confident | 3=Not very confident | 4=Not at all confident | 8=skipped | 9=not asked
+state_voteCount_conf	haven_labelled	2750	State Vote-count Confidence	1=Very confident | 2=Somewhat confident | 3=Not very confident | 4=Not at all confident | 8=skipped | 9=not asked
+conf_eligVoters_access	haven_labelled	1359	Confidence in eligible voters' access	1=Very confident | 2=Somewhat confident | 3=$access_confidence_wording_treat | 4=Not at all confident | 8=skipped | 9=not asked
+admin_conf_2026	haven_labelled	1391	Confidence in election administrators	1=Very confident | 2=Somewhat confident | 3=Not very confident | 4=Not at all confident | 8=skipped | 9=not asked
+fraud_prevalence6_1	haven_labelled	1374	Fraud Prevalence - 6 point frequency -- Voting more than once in an election	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+fraud_prevalence6_2	haven_labelled	1374	Fraud Prevalence - 6 point frequency -- Stealing or tampering with ballots	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+fraud_prevalence6_3	haven_labelled	1374	Fraud Prevalence - 6 point frequency -- Pretending to be someone else when votin	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+fraud_prevalence6_4	haven_labelled	1374	Fraud Prevalence - 6 point frequency -- People voting who are not U.S. citizens	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+fraud_prevalence6_5	haven_labelled	1374	Fraud Prevalence - 6 point frequency -- Voting with an absentee ballot intended	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+fraud_prevalence6_6	haven_labelled	1374	Fraud Prevalence - 6 point frequency -- Vote changed by manipulation of voter ma	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+fraud_prevalence7_1	haven_labelled	1376	Fraud Prevalence - 7 point frequency -- Voting more than once in an election	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+fraud_prevalence7_2	haven_labelled	1376	Fraud Prevalence - 7 point frequency -- Stealing or tampering with ballots	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+fraud_prevalence7_3	haven_labelled	1376	Fraud Prevalence - 7 point frequency -- Pretending to be someone else when votin	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+fraud_prevalence7_4	haven_labelled	1376	Fraud Prevalence - 7 point frequency -- People voting who are not U.S. citizens	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+fraud_prevalence7_5	haven_labelled	1376	Fraud Prevalence - 7 point frequency -- Voting with an absentee ballot intended	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+fraud_prevalence7_6	haven_labelled	1376	Fraud Prevalence - 7 point frequency -- Vote changed by manipulation of voter ma	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+voteBarrier_prevalence6_1	haven_labelled	1374	Eligible and ineligible voting barriers - 6 point frequency -- Eligible voters b	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+voteBarrier_prevalence6_2	haven_labelled	1374	Eligible and ineligible voting barriers - 6 point frequency -- Ineligible voters	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+voteBarrier_prevalence6_3	haven_labelled	1374	Eligible and ineligible voting barriers - 6 point frequency -- Eligible voters b	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+voteBarrier_prevalence6_4	haven_labelled	1374	Eligible and ineligible voting barriers - 6 point frequency -- Ineligible voters	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+voteBarrier_prevalence6_5	haven_labelled	1374	Eligible and ineligible voting barriers - 6 point frequency -- Eligible voters b	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+voteBarrier_prevalence6_6	haven_labelled	1374	Eligible and ineligible voting barriers - 6 point frequency -- Ineligible voters	1=A million or more | 2=A few thousand | 3=A few hundred | 4=A few dozen | 5=Fewer than a dozen | 6=Never | 8=skipped | 9=not asked
+voteBarrier_prevalence7_1	haven_labelled	1376	Eligible and ineligible voting barriers - 7 point frequency -- Eligible voters b	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+voteBarrier_prevalence7_2	haven_labelled	1376	Eligible and ineligible voting barriers - 7 point frequency -- Ineligible voters	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+voteBarrier_prevalence7_3	haven_labelled	1376	Eligible and ineligible voting barriers - 7 point frequency -- Eligible voters b	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+voteBarrier_prevalence7_4	haven_labelled	1376	Eligible and ineligible voting barriers - 7 point frequency -- Ineligible voters	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+voteBarrier_prevalence7_5	haven_labelled	1376	Eligible and ineligible voting barriers - 7 point frequency -- Eligible voters b	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+voteBarrier_prevalence7_6	haven_labelled	1376	Eligible and ineligible voting barriers - 7 point frequency -- Ineligible voters	1=A million or more | 2=Hundreds of thousands | 3=Tens of thousands | 4=Thousands | 5=Hundreds | 6=Less than a hundred | 7=Less than ten | 98=skipped | 99=not asked
+elecStatements_1	haven_labelled	2750	Election Statements - accurate or inaccurate -- The 2026 U.S. midterm elections	1=Very accurate | 2=Somewhat accurate | 3=Not very accurate | 4=Not at all accurate | 8=skipped | 9=not asked
+elecStatements_2	haven_labelled	2750	Election Statements - accurate or inaccurate -- At least one candidate for congr	1=Very accurate | 2=Somewhat accurate | 3=Not very accurate | 4=Not at all accurate | 8=skipped | 9=not asked
+rightful_winner	haven_labelled	2750	Rightful Winner 2020	1=Definitely the rightful winner | 2=Probably the rightful winner | 3=Probably not the rightful winner | 4=Definitely not the rightful winner | 8=skipped | 9=not asked
+pick1	character	2750	mandate_mq1 option picks	[56 uniq] [7, 4] | [4, 6] | [7, 2] | [8, 6] | [5, 3] | [3, 1] | [3, 8] | [5, 6]
+pick2	character	2750	mandate_mq2 option picks	[56 uniq] [8, 7] | [8, 1] | [1, 8] | [7, 2] | [8, 2] | [7, 5] | [5, 2] | [3, 5]
+pick3	character	2750	mandate_mq3 option picks	[56 uniq] [4, 5] | [1, 2] | [2, 8] | [8, 5] | [1, 6] | [5, 6] | [5, 1] | [2, 3]
+pick4	character	2750	mandate_mq4 option picks	[56 uniq] [7, 2] | [4, 3] | [3, 1] | [4, 5] | [6, 2] | [8, 1] | [5, 1] | [3, 5]
+pick5	character	2750	mandate_mq5 option picks	[56 uniq] [4, 3] | [8, 2] | [5, 1] | [8, 3] | [8, 4] | [8, 7] | [7, 4] | [4, 6]
+pick6	character	2750	mandate_mq6 option picks	[56 uniq] [2, 8] | [7, 5] | [2, 1] | [2, 6] | [1, 4] | [4, 8] | [5, 8] | [7, 1]
+mandate_mq1	haven_labelled	2750	Why democrats won - match 1	1=Americans were unhappy with the cost of living | 2=Americans were unhappy with the war with Iran | 3=Americans were unhappy with immigration policy | 4=Democrats committed widespread voter and election fraud | 5=Democratic candidates were more appealing than Republican candidates | 6=Americans ...
+mandate_mq2	haven_labelled	2749	Why democrats won - match 2	1=Americans were unhappy with the cost of living | 2=Americans were unhappy with the war with Iran | 3=Americans were unhappy with immigration policy | 4=Democrats committed widespread voter and election fraud | 5=Democratic candidates were more appealing than Republican candidates | 6=Americans ...
+mandate_mq3	haven_labelled	2749	Why democrats won - match 3	1=Americans were unhappy with the cost of living | 2=Americans were unhappy with the war with Iran | 3=Americans were unhappy with immigration policy | 4=Democrats committed widespread voter and election fraud | 5=Democratic candidates were more appealing than Republican candidates | 6=Americans ...
+mandate_mq4	haven_labelled	2750	Why democrats won - match 4	1=Americans were unhappy with the cost of living | 2=Americans were unhappy with the war with Iran | 3=Americans were unhappy with immigration policy | 4=Democrats committed widespread voter and election fraud | 5=Democratic candidates were more appealing than Republican candidates | 6=Americans ...
+mandate_mq5	haven_labelled	2750	Why democrats won - match 5	1=Americans were unhappy with the cost of living | 2=Americans were unhappy with the war with Iran | 3=Americans were unhappy with immigration policy | 4=Democrats committed widespread voter and election fraud | 5=Democratic candidates were more appealing than Republican candidates | 6=Americans ...
+mandate_mq6	haven_labelled	2749	Why democrats won - match 6	1=Americans were unhappy with the cost of living | 2=Americans were unhappy with the war with Iran | 3=Americans were unhappy with immigration policy | 4=Democrats committed widespread voter and election fraud | 5=Democratic candidates were more appealing than Republican candidates | 6=Americans ...
+politicalSystems_1	haven_labelled	1395	Political Systems -- Having a strong leader who does not have to bother with Con	1=Very good | 2=Fairly good | 3=Fairly bad | 4=Very bad | 8=skipped | 9=not asked
+politicalSystems_2	haven_labelled	1355	Political Systems -- Having a strong leader who does not have to bother with Con	1=Very good | 2=Fairly good | 3=Fairly bad | 4=Very bad | 8=skipped | 9=not asked
+politicalSystems_3	haven_labelled	1355	Political Systems -- Having a strong leader who does not have to bother with ele	1=Very good | 2=Fairly good | 3=Fairly bad | 4=Very bad | 8=skipped | 9=not asked
+politicalSystems_4	haven_labelled	2750	Political Systems -- Having a strong leader who does not have to bother with cou	1=Very good | 2=Fairly good | 3=Fairly bad | 4=Very bad | 8=skipped | 9=not asked
+politicalSystems_5	haven_labelled	2750	Political Systems -- Having a democratic political system	1=Very good | 2=Fairly good | 3=Fairly bad | 4=Very bad | 8=skipped | 9=not asked
+redistrictComm_impact	haven_labelled	916	Reform Strategy Impact - Redistricting Commissions	1=Benefit to American democracy | 2=Will not affect American democracy | 3=Threat to American democracy | 8=skipped | 9=not asked
+natPopVote_impact	haven_labelled	922	Reform Strategy Impact - National popular vote	1=Benefit to American democracy | 2=Will not affect American democracy | 3=Threat to American democracy | 8=skipped | 9=not asked
+elimFilib_impact	haven_labelled	912	Reform Strategy Impact - Eliminate filibuster	1=Benefit to American democracy | 2=Will not affect American democracy | 3=Threat to American democracy | 8=skipped | 9=not asked
+redistrictComm_degofBnft	haven_labelled	465	Reform Strategy Degree of Benefit - Redistricting Commissions	1=Little benefit to American democracy | 2=Moderate benefit to American democracy | 3=Serious benefit to American democracy | 4=Extraordinary benefit to American democracy | 8=skipped | 9=not asked
+natPopVote_degofBnft	haven_labelled	496	Reform Strategy Degree of Benefit - National popular vote	1=Little benefit to American democracy | 2=Moderate benefit to American democracy | 3=Serious benefit to American democracy | 4=Extraordinary benefit to American democracy | 8=skipped | 9=not asked
+elimFilib_degofBnft	haven_labelled	371	Reform Strategy Degree of Benefit - Eliminate filibuster	1=Little benefit to American democracy | 2=Moderate benefit to American democracy | 3=Serious benefit to American democracy | 4=Extraordinary benefit to American democracy | 8=skipped | 9=not asked
+redistrictComm_degofThrt	haven_labelled	182	Reform Strategy Degree of Threat - Redistricting Commissions	1=Little threat to American democracy | 2=Moderate threat to American democracy | 3=Serious threat to American democracy | 4=Extraordinary threat to American democracy | 8=skipped | 9=not asked
+natPopVote_degofThrt	haven_labelled	301	Reform Strategy Degree of Threat - National popular vote	1=Little threat to American democracy | 2=Moderate threat to American democracy | 3=Serious threat to American democracy | 4=Extraordinary threat to American democracy | 8=skipped | 9=not asked
+elimFilib_degofThrt	haven_labelled	318	Reform Strategy Degree of Threat - Eliminate filibuster	1=Little threat to American democracy | 2=Moderate threat to American democracy | 3=Serious threat to American democracy | 4=Extraordinary threat to American democracy | 8=skipped | 9=not asked
+trump_appr	haven_labelled	2750	Trump Job Approval	1=Strongly approve | 2=Somewhat approve | 3=Somewhat disapprove | 4=Strongly disapprove | 8=skipped | 9=not asked
+trump_v_party	haven_labelled	1311	Trump Versus Party Support	1=Supporter of Donald Trump | 2=Supporter of the Republican Party | 8=skipped | 9=not asked
+looked_up	haven_labelled	2750	Looked up information	1=Yes, I looked up information | 2=No, I did not look up information | 8=skipped | 9=not asked
+pid3	haven_labelled	2750	3 point party ID	1=Democrat | 2=Republican | 3=Independent | 4=Other | 5=Not sure | 8=skipped | 9=not asked
+pid7	haven_labelled	2750	7 point Party ID	1=Strong Democrat | 2=Not very strong Democrat | 3=Lean Democrat | 4=Independent | 5=Lean Republican | 6=Not very strong Republican | 7=Strong Republican | 8=Not sure | 9=Don't know | 98=skipped | 99=not asked
+presvote20post	haven_labelled	2750	2020 President Vote Post Election	1=Joe Biden | 2=Donald Trump | 3=Jo Jorgensen | 4=Howie Hawkins | 5=Other | 6=Did not vote for President | 8=skipped | 9=not asked
+presvote24post	haven_labelled	2750	2024 President Vote Post Election	1=Kamala Harris | 2=Donald Trump | 3=Robert F. Kennedy, Jr. | 4=Jill Stein | 5=Cornel West | 6=Chase Oliver | 8=Other | 9=Did not vote for President | 98=skipped | 99=not asked
+votereg	haven_labelled	2750	Voter Registration Status	1=Yes | 2=No | 3=Don't know | 8=skipped | 9=not asked
+ideo5	haven_labelled	2750	Ideology	1=Very liberal | 2=Liberal | 3=Moderate | 4=Conservative | 5=Very conservative | 6=Not sure | 8=skipped | 9=not asked
+newsint	haven_labelled	2750	Political Interest	1=Most of the time | 2=Some of the time | 3=Only now and then | 4=Hardly at all | 7=Don't know | 98=skipped | 99=not asked
+mandate_pair1_1	numeric	669	mandate_pair1_1	2 | 1
+mandate_pair1_2	numeric	683	mandate_pair1_2	2 | 1
+mandate_pair1_3	numeric	688	mandate_pair1_3	2 | 1
+mandate_pair1_4	numeric	713	mandate_pair1_4	2 | 1
+mandate_pair1_5	numeric	683	mandate_pair1_5	1 | 2
+mandate_pair1_6	numeric	669	mandate_pair1_6	2 | 1
+mandate_pair1_7	numeric	702	mandate_pair1_7	1 | 2
+mandate_pair1_8	numeric	693	mandate_pair1_8	1 | 2
+mandate_pair2_1	numeric	682	mandate_pair2_1	2 | 1
+mandate_pair2_2	numeric	719	mandate_pair2_2	2 | 1
+mandate_pair2_3	numeric	677	mandate_pair2_3	1 | 2
+mandate_pair2_4	numeric	685	mandate_pair2_4	1 | 2
+mandate_pair2_5	numeric	705	mandate_pair2_5	2 | 1
+mandate_pair2_6	numeric	690	mandate_pair2_6	1 | 2
+mandate_pair2_7	numeric	675	mandate_pair2_7	2 | 1
+mandate_pair2_8	numeric	667	mandate_pair2_8	1 | 2
+mandate_pair3_1	numeric	704	mandate_pair3_1	1 | 2
+mandate_pair3_2	numeric	621	mandate_pair3_2	2 | 1
+mandate_pair3_3	numeric	704	mandate_pair3_3	2 | 1
+mandate_pair3_4	numeric	699	mandate_pair3_4	1 | 2
+mandate_pair3_5	numeric	658	mandate_pair3_5	2 | 1
+mandate_pair3_6	numeric	703	mandate_pair3_6	2 | 1
+mandate_pair3_7	numeric	714	mandate_pair3_7	2 | 1
+mandate_pair3_8	numeric	697	mandate_pair3_8	2 | 1
+mandate_pair4_1	numeric	701	mandate_pair4_1	2 | 1
+mandate_pair4_2	numeric	682	mandate_pair4_2	2 | 1
+mandate_pair4_3	numeric	705	mandate_pair4_3	2 | 1
+mandate_pair4_4	numeric	669	mandate_pair4_4	1 | 2
+mandate_pair4_5	numeric	693	mandate_pair4_5	2 | 1
+mandate_pair4_6	numeric	710	mandate_pair4_6	1 | 2
+mandate_pair4_7	numeric	692	mandate_pair4_7	1 | 2
+mandate_pair4_8	numeric	648	mandate_pair4_8	1 | 2
+mandate_pair5_1	numeric	681	mandate_pair5_1	2 | 1
+mandate_pair5_2	numeric	698	mandate_pair5_2	2 | 1
+mandate_pair5_3	numeric	687	mandate_pair5_3	2 | 1
+mandate_pair5_4	numeric	668	mandate_pair5_4	1 | 2
+mandate_pair5_5	numeric	713	mandate_pair5_5	1 | 2
+mandate_pair5_6	numeric	701	mandate_pair5_6	2 | 1
+mandate_pair5_7	numeric	677	mandate_pair5_7	2 | 1
+mandate_pair5_8	numeric	675	mandate_pair5_8	1 | 2
+mandate_pair6_1	numeric	705	mandate_pair6_1	2 | 1
+mandate_pair6_2	numeric	695	mandate_pair6_2	1 | 2
+mandate_pair6_3	numeric	668	mandate_pair6_3	2 | 1
+mandate_pair6_4	numeric	680	mandate_pair6_4	2 | 1
+mandate_pair6_5	numeric	674	mandate_pair6_5	2 | 1
+mandate_pair6_6	numeric	658	mandate_pair6_6	2 | 1
+mandate_pair6_7	numeric	701	mandate_pair6_7	1 | 2
+mandate_pair6_8	numeric	719	mandate_pair6_8	2 | 1
