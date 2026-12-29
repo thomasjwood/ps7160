@@ -57,7 +57,7 @@ Raw-URL reads only work for files under 100 MB.
 | `fnc` | Fox News | 2011-2021 |
 | `ap_norc`, `apnorc_long` | AP-NORC polls and VoteCast; stacked file `apnorc_long/apnorc_microdata_2014_2026.rds` (one row per respondent x report page, 181 harmonized columns; append script in the folder) | 2011-2026 |
 | `reuters_dnr` | Reuters Institute Digital News Report | 2020-2026 |
-| `ampol_pulse` | American Political Pulse (Bright Line Watch / Polarization Research Lab) | Sep 2022-Sep 2026 |
+| `ampol_pulse` | American Political Pulse (Bright Line Watch / Polarization Research Lab) | Sep 2022-Dec 2026 |
 | `blw` | Bright Line Watch public and expert waves | 2017- |
 | `calpoll_igs` | Berkeley IGS California poll, original files from the Berkeley Dataverse (`.sav`; `.dta` from mid-2024 on, `igs_poll_<year>_<nn>` numbered in field order within each year) | 2012-2026 |
 | `ppic` | PPIC Statewide Survey, 210 waves (`ppic_<month>_<year>.rds`); `ppic_long_*.rds` stacks every wave long (one row per respondent x item, harmonized demographics and party, a `series` id on 56 trend questions such as governor approval and CA right direction), plus respondent, variable, wave, recode and series-crosswalk tables; built and documented by `prepare ppic long.R` | 1998-2026 |
