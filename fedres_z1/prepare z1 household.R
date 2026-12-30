@@ -91,7 +91,7 @@ lab <- c(year = "Year", quarter = "Quarter (missing on annual rows)", date = "La
 d <- d[, names(lab), with = FALSE]
 for (v in names(lab)) setattr(d[[v]], "label", lab[[v]])
 d <- tibble::as_tibble(d); attr(d, "source") <- paste("Federal Reserve Board, Financial Accounts of the United States (Z.1), release of December 10, 2026.", base)
-saveRDS(d, file.path(out, "z1_household_long.rds"), compress = "xz")
+saveRDS(d, file.path(out, "z1_household_long.rds"))   # default gzip: readRDS(url()) cannot read xz
 fwrite(m[order(sector_code, instrument_code, series), .(series, who, item, side, measure, freq, unit, first, last, n, description, sector_code, sector, instrument_code, instrument,
   measure_code, series_type, tables, source_series, source_type, source, guide_url)], file.path(out, "z1_household_codebook.csv"))
 cat(nrow(d), "rows,", nrow(m), "series,", sum(is.na(m$source)), "without source text,", sum(is.na(m$tables)), "not printed in a table\n")
