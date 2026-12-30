@@ -1,0 +1,54 @@
+column,label,codes,first_month,last_month,p1984_1989,p1990_1993,p1996_2008,p2014_2025
+panel,SIPP panel (year the sample was first interviewed),"",1983-06,2024-12,,,,
+wave,Interview wave within the panel,"",1983-06,2024-12,file,WAVE,SWAVE,SWAVE
+rotation,"Rotation group: a quarter of the sample, interviewed in the same month (1984-2008 panels)","",1983-06,2013-11,SU-ROT,ROT,SROTATON,""
+refmonth,"Reference month within the wave (1-4 through the 2008 panel, 1-12 after)","",1983-06,2024-12,month 1-4,REFMTH,SREFMON,MONTHCODE
+date,Month described (first day),"",1983-06,2024-12,"H#-MONTH, H#-YEAR","MONTH, YEAR","RHCALMN, RHCALYR","MONTHCODE, file year - 1"
+year,Calendar year described,"",1983-06,2024-12,,,,
+month,Calendar month described,"",1983-06,2024-12,,,,
+pid,"Person ID, constant across all waves of a panel","",1983-06,2024-12,"SU-ID, PP-ENTRY, PP-PNUM","SUID, ENTRY, PNUM","SSUID, EENTAID, EPPPNUM","SPANEL, SSUID, PNUM"
+hhid,Household ID (sample unit and address); same value = same household that month,"",1983-06,2024-12,"SU-ID, H#-ADDID","SUID, ADDID","SSUID, SHHADID","SPANEL, SSUID, ERESIDENCEID"
+weight,Person weight for the month (Census). 0 = no weight for that month,"",1983-06,2024-12,FNLWGT-# (1989: FINALWGT),FNLWGT,WPFINWGT,WPFINWGT
+pool_adj,Multiply weight by this when panels or months are combined: evens out overlapping panels and missing rotation groups,"",1983-06,2024-12,,,,
+age,"Age in the month, years (top-coded at 85-90 depending on the panel)","",1983-06,2024-12,AGE-#,AGE,TAGE,TAGE_EHC
+sex,Sex,1 = Male; 2 = Female,1983-06,2024-12,SEX,SEX,ESEX,ESEX
+race,Race. Asian includes Pacific Islanders before the 2004 panel; Other includes multiracial from 2004,1 = White; 2 = Black; 3 = Asian; 4 = Other,1983-06,2024-12,RACE,RACE,ERACE,ERACE
+hispanic,Hispanic origin,0 = No; 1 = Yes,1983-06,2024-12,ETHNICTY,ETHNCTY,EORIGIN,EORIGIN
+educ,"Highest education, ages 15+",1 = Less than high school; 2 = High school; 3 = Some college or associate degree; 4 = Bachelor's degree or more,1983-06,2024-12,"HIGRADE, GRD-CMPL","HIGRADE, GRDCMPL",EEDUCATE,EEDUC
+marital,"Marital status, ages 15+","1 = Married, spouse present; 2 = Married, spouse absent; 3 = Widowed; 4 = Divorced; 5 = Separated; 6 = Never married",1983-06,2024-12,MS-#,MS,EMS,EMS_EHC
+relate,Relationship to householder,"1 = Householder; 2 = Spouse; 3 = Child; 4 = Other relative; 5 = Nonrelative (incl. unmarried partner, foster child)",1983-06,2024-12,RRP-#,RRP,ERRP,ERELRPE
+born_us,Born in the United States (2004 panel on),0 = No; 1 = Yes,2003-10,2024-12,"","",EBORNUS (2004 on),EBORNUS
+citizen,U.S. citizen (2004 panel on),0 = No; 1 = Yes,2003-10,2024-12,"","",ECITIZEN (2004 on),ECITIZEN
+state,State of residence (FIPS); codes above 100 are states Census combined,"1 = Alabama; 2 = Alaska; 4 = Arizona; 5 = Arkansas; 6 = California; 8 = Colorado; 9 = Connecticut; 10 = Delaware; 11 = District of Columbia; 12 = Florida; 13 = Georgia; 15 = Hawaii; 16 = Idaho; 17 = Illinois; 18 = Indiana; 19 = Iowa; 20 = Kansas; 21 = Kentucky; 22 = Louisiana; 23 = Maine; 24 = Maryland; 25 = Massachusetts; 26 = Michigan; 27 = Minnesota; 28 = Mississippi; 29 = Missouri; 30 = Montana; 31 = Nebraska; 32 = Nevada; 33 = New Hampshire; 34 = New Jersey; 35 = New Mexico; 36 = New York; 37 = North Carolina; 38 = North Dakota; 39 = Ohio; 40 = Oklahoma; 41 = Oregon; 42 = Pennsylvania; 44 = Rhode Island; 45 = South Carolina; 46 = South Dakota; 47 = Tennessee; 48 = Texas; 49 = Utah; 50 = Vermont; 51 = Virginia; 53 = Washington; 54 = West Virginia; 55 = Wisconsin; 56 = Wyoming; 60 = Puerto Rico and Island Areas; 61 = Foreign country; 101 = ID, NM, SD or WY; 102 = MS or WV; 103 = ME or VT; 104 = IA, ND or SD; 105 = AK, ID, MT or WY; 106 = ND, SD or WY",1983-06,2024-12,H#-STATE,HSTATE,TFIPSST,TEHC_ST
+metro,Lives in a metropolitan area (2004 panel on),0 = No; 1 = Yes,2003-10,2024-12,"","",TMETRO (2004 on),TEHC_METRO
+tenure,Home: owned or rented,1 = Owned or being bought; 2 = Rented; 3 = Occupied without rent,1983-06,2024-12,H#-TENUR,HTENURE,ETENURE,EEHC_TEN
+group_quarters,"Lives in group quarters (1984-1996 panels, 2019 file on)",0 = No; 1 = Yes,1983-06,2024-12,H#-LVQTR 8+,HLVQTR 8+,ELIVQRT 8+ (1996),TLIVQTR 3 (2019 file on)
+hh_size,People in the household,"",1983-06,2024-12,H#-NP,HNP,EHHNUMPP,RHNUMPER
+hh_under18,People under 18 in the household,"",1983-06,2024-12,counted from age,counted from age,counted from age,RHNUMU18
+fam_size,People in the family,"",1983-06,2024-12,F#NUMPER,FNP,EFNP,RFPERSONS
+emp_status,"Employment status in the month, ages 15+","1 = Job all month, worked all weeks; 2 = Job all month, missed weeks, no layoff; 3 = Job all month, missed weeks, layoff; 4 = Job part of month, no layoff or looking; 5 = Job part of month, some layoff or looking; 6 = No job, looking or on layoff all month; 7 = No job, looking or on layoff part of month; 8 = No job, not looking or on layoff",1983-06,2024-12,ESR-#,ESR,RMESR,RMESR
+union,"Union or employee-association member, first job (asked of employees; not asked in the 1984 panel or 1985 wave 2)",0 = No; 1 = Yes,1984-10,2024-12,WS1-2044,WS12044,EUNION1,EJB1_UNION
+earnings,"Person's earnings in the month, dollars (ages 15+)","",1983-06,2024-12,PP-EARN#,EARN,TPEARN,TPEARN
+income,"Person's total income in the month, dollars (ages 15+)","",1983-06,2024-12,PPTOTIN#,TOTINC,TPTOTINC,TPTOTINC
+fam_income,"Family income in the month, dollars","",1983-06,2024-12,F#TOTINC,FTOTINC,TFTOTINC,TFTOTINC
+hh_income,"Household income in the month, dollars","",1983-06,2024-12,H#TOTINC,HTOTINC,THTOTINC,THTOTINC
+fam_poverty,"Family poverty threshold, monthly dollars","",1983-06,2024-12,F#-POV$ / 12,FPOV / 12,"TFPOV / 12 (1996), RFPOV",RFPOV
+fam_inc_pov,"Family income / poverty threshold, monthly (below 1 = poor)","",1983-06,2024-12,fam_income / fam_poverty,same,same,TFINCPOV
+hh_inc_pov,"Household income / poverty threshold, monthly (below 1 = poor)","",1983-06,2024-12,hh_income / (H#-POV$ / 12),HPOV,"THPOV / 12 (1996), RHPOV",THINCPOV
+snap,Covered by food stamps / SNAP,0 = No; 1 = Yes,1983-06,2024-12,FOODSTP#,FOODSTP,RCUTYP27,RSNAP_MNYN
+snap_amt,"Food stamps / SNAP, dollars in the month, on the record of the person who holds the benefit","",1983-06,2024-12,I27AMT#,S27AMT,T27AMT,TSNAP_AMT
+tanf,Covered by AFDC / TANF cash assistance,0 = No; 1 = Yes,1983-06,2024-12,AFDC#,AFDC,RCUTYP20,RTANF_MNYN
+tanf_amt,"AFDC / TANF, dollars in the month, on the record of the person who holds the benefit","",1983-06,2024-12,I20AMT#,S20AMT,T20AMT,TTANF_AMT
+wic,Covered by WIC,0 = No; 1 = Yes,1983-06,2024-12,WICCOV#,WICCOV,RCUTYP25,RWIC_MNYN
+ssi,"Received Supplemental Security Income, ages 15+",0 = No; 1 = Yes,1983-06,2024-12,I03REC#,R03,ER03A,RSSI_MNYN (2014: TSSI_AMT > 0)
+ssi_amt,"Supplemental Security Income, dollars in the month","",1983-06,2024-12,I03AMT#,S03AMT,T03AMTA,TSSI_AMT
+socsec,"Received Social Security for self, ages 15+",0 = No; 1 = Yes,1983-06,2024-12,I01REC#,R01A,ER01A,ESSSMNYN
+socsec_amt,"Social Security for self, dollars in the month","",1983-06,2024-12,I01AMT#,S01AMTA,T01AMTA,TSSSAMT
+ui,"Received regular unemployment insurance, ages 15+",0 = No; 1 = Yes,1983-06,2024-12,I05REC#,R05,ER05,EUC1MNYN
+ui_amt,"Regular unemployment insurance, dollars in the month","",1983-06,2024-12,I05AMT#,S05AMT,T05AMT,TUC1AMT
+private_ins,Private or military health insurance,0 = No; 1 = Yes,1983-06,2024-12,HIMNTH#,HIIND,RCUTYP58,RPRIMTH or EMLMTH
+medicaid,Medicaid,0 = No; 1 = Yes,1983-06,2024-12,CAIDCOV#,CAIDCOV,RCUTYP57,EMDMTH
+medicare,Medicare,0 = No; 1 = Yes,1983-06,2024-12,CARECOV#,CARECOV,ECRMTH,ECRMTH
+insured,"Any health insurance (private, military, Medicaid or Medicare)",0 = No; 1 = Yes,1983-06,2024-12,,,,
+net_worth,"Person's net worth at the end of the year, dollars (2013 on)","",2013-01,2024-12,"","","",TNETWORTH
+hh_net_worth,"Household net worth at the end of the year, dollars (2013 on)","",2013-01,2024-12,"","","",THNETWORTH
