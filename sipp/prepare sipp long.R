@@ -20,7 +20,7 @@
 # * No data exist for March-September 2000 and January-April 2008 (between panels). Only one rotation group covers December 2007.
 # * 1992 panel, wave 10: Census published no core file. Its rows come from the longitudinal file (three of the
 #   four rotation groups), with weight 0 because no monthly weights exist, so they only help when following people over time.
-# * The topical modules of 1984-2008 (wealth, disability, child care ...) are not used, so net worth starts in 2013.
+# * The topical modules of 1984-2008 (wealth, disability, child care ...) are in modules/, unmatched across years; join by pid. net_worth here starts in 2013.
 # * Panels before 2018 have only these columns. Hours, occupation, class of worker and everything else on the wave files were not
 #   matched across eras; for 2018-2025 many of them are in sipp_full_*.
 #
